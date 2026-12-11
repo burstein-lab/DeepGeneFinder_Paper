@@ -1,0 +1,144 @@
+{
+ "subset": "CAMI gsa strata=<1kb",
+ "n_contigs": 30000,
+ "contigs_identical": 29993,
+ "contigs_differ": 7,
+ "calls_py": {
+  "c": 762,
+  "total": 762
+ },
+ "calls_cpp": {
+  "c": 767,
+  "total": 767
+ },
+ "only_py": {
+  "c": 1,
+  "total": 1
+ },
+ "only_cpp": {
+  "c": 6,
+  "total": 6
+ },
+ "F1": {
+  "P0": {
+   "py": 0.6711051930758989,
+   "cpp": 0.6715328467153285,
+   "d": 0.0004276536394296482
+  },
+  "P1": {
+   "py": 0.6899383983572897,
+   "cpp": 0.6907849829351536,
+   "d": 0.000846584577863907
+  },
+  "P2": {
+   "py": 0.07641996557659207,
+   "cpp": 0.07680660701995871,
+   "d": 0.0003866414433666421
+  }
+ },
+ "py": {
+  "file": "data/cami/calls/gsa/dgf_lean_cl1_edge_v0.npz",
+  "model": "lean_cl1_edge",
+  "backend": "python"
+ },
+ "cpp": {
+  "file": "data/dgf_partial/backend_check/cami_gsa_lt1kb/dgf_lean_cl1_edge_v0.npz",
+  "model": "lean_cl1_edge",
+  "backend": "cpp",
+  "engine": "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json",
+  "cpp_reranker": "off"
+ },
+ "diff_examples": [
+  {
+   "contig": "S0C1118002",
+   "length": 635,
+   "only_py": [],
+   "only_cpp": [
+    [
+     7,
+     427,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "S0C244606",
+   "length": 292,
+   "only_py": [],
+   "only_cpp": [
+    [
+     104,
+     245,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "S0C329664",
+   "length": 593,
+   "only_py": [],
+   "only_cpp": [
+    [
+     314,
+     533,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "S0C652015",
+   "length": 540,
+   "only_py": [],
+   "only_cpp": [
+    [
+     2,
+     392,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "S0C765540",
+   "length": 420,
+   "only_py": [
+    [
+     81,
+     264,
+     -1,
+     "c"
+    ]
+   ],
+   "only_cpp": []
+  },
+  {
+   "contig": "S0C947570",
+   "length": 302,
+   "only_py": [],
+   "only_cpp": [
+    [
+     52,
+     211,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "S0C988369",
+   "length": 991,
+   "only_py": [],
+   "only_cpp": [
+    [
+     77,
+     485,
+     1,
+     "c"
+    ]
+   ]
+  }
+ ]
+}

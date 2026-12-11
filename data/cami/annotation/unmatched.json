@@ -1,0 +1,490 @@
+{
+ "NZ_LN554846.1": {
+  "genome_file": "Aliivibrio_wodanis_genomic.fasta",
+  "length": 3003353,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN554847.1": {
+  "genome_file": "Aliivibrio_wodanis_genomic.fasta",
+  "length": 1515310,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN554849.1": {
+  "genome_file": "Aliivibrio_wodanis_genomic.fasta",
+  "length": 15266,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN554851.1": {
+  "genome_file": "Aliivibrio_wodanis_genomic.fasta",
+  "length": 2069,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN554850.1": {
+  "genome_file": "Aliivibrio_wodanis_genomic.fasta",
+  "length": 7177,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN554848.1": {
+  "genome_file": "Aliivibrio_wodanis_genomic.fasta",
+  "length": 91951,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010912.1": {
+  "genome_file": "Alteromonas_australica_DE170_genomic.fasta",
+  "length": 4457472,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CM001158.1": {
+  "genome_file": "Candidatus_Nitrosoarchaeum_limnia_SFB1_genomic.fasta",
+  "length": 1772718,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP001101.1": {
+  "genome_file": "Chlorobium_phaeobacteroides_BS1_genomic.fasta",
+  "length": 2736403,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000607.1": {
+  "genome_file": "Chlorobium_phaeovibrioides_DSM_265_genomic.fasta",
+  "length": 1966858,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP016269.1": {
+  "genome_file": "Flavobacteriaceae_bacterium_UJ101_genomic.fasta",
+  "length": 3074209,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP011921.1": {
+  "genome_file": "Francisella_noatunensis_subsp_orientalis_FNO12_genomic.fasta",
+  "length": 1859720,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP011922.1": {
+  "genome_file": "Francisella_noatunensis_subsp_orientalis_FNO24_genomic.fasta",
+  "length": 1862322,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP012153.1": {
+  "genome_file": "Francisella_noatunensis_subsp_orientalis_strain_FNO01_genomic.fasta",
+  "length": 1859830,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP011923.1": {
+  "genome_file": "Francisella_noatunensis_subsp_orientalis_strain_FNO190_genomic.fasta",
+  "length": 1859595,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP011832.1": {
+  "genome_file": "Geobacillus_sp_12AMOR1_genomic.fasta",
+  "length": 3410035,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP011833.1": {
+  "genome_file": "Geobacillus_sp_12AMOR1_genomic.fasta",
+  "length": 32689,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN813019.1": {
+  "genome_file": "Halomonas_spR57-5_genomic.fasta",
+  "length": 5031573,
+  "linked": [
+   "725551"
+  ],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP017718.1": {
+  "genome_file": "Hyphomonas_sp_Mor2_genomic.fasta",
+  "length": 3628091,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000749.1": {
+  "genome_file": "Marinomonas_sp_MWYL1_genomic.fasta",
+  "length": 5100344,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010855.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 3727131,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010856.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 254955,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010865.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 52512,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010866.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 5812,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010857.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 239750,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010858.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 189941,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010859.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 187673,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010860.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 143401,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010861.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 126126,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010862.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 115171,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010863.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 111292,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP010864.1": {
+  "genome_file": "Marinovum_algicola_DG_898_genomic.fasta",
+  "length": 98626,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000867.1": {
+  "genome_file": "Methanococcus_maripaludis_C6_genomic.fasta",
+  "length": 1744193,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000745.1": {
+  "genome_file": "Methanococcus_maripaludis_C7_genomic.fasta",
+  "length": 1772694,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP002057.1": {
+  "genome_file": "Methanococcus_voltae_A3_genomic.fasta",
+  "length": 1936387,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP011001.1": {
+  "genome_file": "Methylophilales_bacterium_MBRSF5_genomic.fasta",
+  "length": 1352914,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP011003.1": {
+  "genome_file": "Methylophilales_bacterium_MBRSG12_genomic.fasta",
+  "length": 1352831,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP011002.1": {
+  "genome_file": "Methylophilales_bacterium_MBRSH7_genomic.fasta",
+  "length": 1352885,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP017708.1": {
+  "genome_file": "Moorea_producens_JHB_genomic.fasta",
+  "length": 9373345,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP017709.1": {
+  "genome_file": "Moorea_producens_JHB_genomic.fasta",
+  "length": 9474,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP017710.1": {
+  "genome_file": "Moorea_producens_JHB_genomic.fasta",
+  "length": 1944,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN554852.1": {
+  "genome_file": "Moritella_viscosa_06_09_139_genomic.fasta",
+  "length": 5086074,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN554854.1": {
+  "genome_file": "Moritella_viscosa_06_09_139_genomic.fasta",
+  "length": 3856,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN554853.1": {
+  "genome_file": "Moritella_viscosa_06_09_139_genomic.fasta",
+  "length": 4059,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_FO203512.1": {
+  "genome_file": "Oleispira_antarctica_RB-8_genomic.fasta",
+  "length": 4406383,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NC_016048.1": {
+  "genome_file": "Oscillibacter_valericigenes_Sjm18-20_genomic.fasta",
+  "length": 4410036,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NC_016046.1": {
+  "genome_file": "Oscillibacter_valericigenes_Sjm18-20_genomic.fasta",
+  "length": 60586,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP005973.1": {
+  "genome_file": "Photobacterium_gaetbulicola_Gung47_genomic.fasta",
+  "length": 2052529,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP005974.1": {
+  "genome_file": "Photobacterium_gaetbulicola_Gung47_genomic.fasta",
+  "length": 3856884,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP013768.1": {
+  "genome_file": "Piscirickettsia_salmonis_strain_PM23019A_genomic.fasta",
+  "length": 3054745,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP013769.1": {
+  "genome_file": "Piscirickettsia_salmonis_strain_PM23019A_genomic.fasta",
+  "length": 153216,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP013770.1": {
+  "genome_file": "Piscirickettsia_salmonis_strain_PM23019A_genomic.fasta",
+  "length": 36218,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP013771.1": {
+  "genome_file": "Piscirickettsia_salmonis_strain_PM23019A_genomic.fasta",
+  "length": 36063,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP013772.1": {
+  "genome_file": "Piscirickettsia_salmonis_strain_PM23019A_genomic.fasta",
+  "length": 27957,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP016534.1": {
+  "genome_file": "Planococcus_antarcticus_DSM_14505_genomic.fasta",
+  "length": 3782009,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP016535.1": {
+  "genome_file": "Planococcus_antarcticus_DSM_14505_genomic.fasta",
+  "length": 39977,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP016543.1": {
+  "genome_file": "Planococcus_donghaensis_strain_DSM_22276_genomic.fasta",
+  "length": 3305371,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP016538.1": {
+  "genome_file": "Planococcus_maritimus_strain_DSM_17275_genomic.fasta",
+  "length": 3294581,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP016539.1": {
+  "genome_file": "Planococcus_plakortidis_strain_DSM_23997_genomic.fasta",
+  "length": 3275843,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_GL947594.1": {
+  "genome_file": "Prochlorococcus_marinus_bv_HNLC1_genomic.fasta",
+  "length": 1569623,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_GL947595.1": {
+  "genome_file": "Prochlorococcus_marinus_bv_HNLC2_genomic.fasta",
+  "length": 1484494,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000713.1": {
+  "genome_file": "Psychrobacter_sp_PRwf-1_genomic.fasta",
+  "length": 2978976,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000714.1": {
+  "genome_file": "Psychrobacter_sp_PRwf-1_genomic.fasta",
+  "length": 13956,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000715.1": {
+  "genome_file": "Psychrobacter_sp_PRwf-1_genomic.fasta",
+  "length": 2117,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_DF260912.1": {
+  "genome_file": "Rhodovulum_sulfidophilum_DSM_1374_genomic.fasta",
+  "length": 4130470,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_DF260913.1": {
+  "genome_file": "Rhodovulum_sulfidophilum_DSM_1374_genomic.fasta",
+  "length": 113621,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_DF260914.1": {
+  "genome_file": "Rhodovulum_sulfidophilum_DSM_1374_genomic.fasta",
+  "length": 102213,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000850.1": {
+  "genome_file": "Salinispora_arenicola_CNS-205_genomic.fasta",
+  "length": 5786361,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000444.1": {
+  "genome_file": "Shewanella_sp_MR-7_genomic.fasta",
+  "length": 4792610,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000445.1": {
+  "genome_file": "Shewanella_sp_MR-7_genomic.fasta",
+  "length": 6499,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP016795.1": {
+  "genome_file": "Streptomyces_pactum_strain_KLBMP_5084_genomic.fasta",
+  "length": 8180260,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CM002271.1": {
+  "genome_file": "Streptomyces_sp_GBA_94-10_genomic.fasta",
+  "length": 7026038,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CM002272.1": {
+  "genome_file": "Streptomyces_sp_GBA_94-10_genomic.fasta",
+  "length": 198437,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_LN847356.1": {
+  "genome_file": "Synechococcus_sp_WH_8103_genomic.fasta",
+  "length": 2429688,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP013671.1": {
+  "genome_file": "Tenacibaculum_dicentrarchi_strain_AY7486TD_genomic.fasta",
+  "length": 2918253,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "CP000109.2": {
+  "genome_file": "Thiomicrospira_crunogena_XCL-2_genomic.fasta",
+  "length": 2427734,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP018680.1": {
+  "genome_file": "Vibrio_harveyi_strain_QT520_genomic.fasta",
+  "length": 3571617,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP018681.1": {
+  "genome_file": "Vibrio_harveyi_strain_QT520_genomic.fasta",
+  "length": 2274353,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP018682.1": {
+  "genome_file": "Vibrio_harveyi_strain_QT520_genomic.fasta",
+  "length": 124998,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP018683.1": {
+  "genome_file": "Vibrio_harveyi_strain_QT520_genomic.fasta",
+  "length": 85008,
+  "linked": [],
+  "reason": "no identical sequence"
+ },
+ "NZ_CP018684.1": {
+  "genome_file": "Vibrio_harveyi_strain_QT520_genomic.fasta",
+  "length": 74313,
+  "linked": [],
+  "reason": "no identical sequence"
+ }
+}

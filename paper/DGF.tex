@@ -1,0 +1,622 @@
+% =================================================================================================
+% DeepGeneFinder - manuscript
+% Build: bash build.sh (regenerates numbers*.tex and tab_*.tex from the result JSONs under data/,
+%        redraws the figures, then compiles the manuscript, its Supplementary Information and display items with pdflatex/bibtex)
+%
+% Every measured value is a macro from a generated numbers*.tex (numbers_article.tex keeps the few
+% documentation-sourced constants, each with its source). Do not type a number into the prose.
+% =================================================================================================
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{authblk}
+\usepackage{xr-hyper}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes},
+  pdfauthor={Asaf Zorea, David Burstein}}
+\externaldocument[S-]{DGF_Supplementary}
+% \extref{text}{label}: "text N" as one link into the other PDF (xr-hyper records its file and anchor)
+\makeatletter
+\DeclareRobustCommand{\extref}[2]{\hyper@@link{\getrefbykeydefault{#2}{url}{}}{\getrefbykeydefault{#2}{anchor}{}}{#1~\ref*{#2}}}
+\makeatother
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{microtype}
+\usepackage[super,sort&compress]{natbib}
+\bibliographystyle{unsrtnat}
+\setcitestyle{citesep={,}}
+\newcommand{\numword}[1]{\ifcase#1 zero\or one\or two\or three\or four\or five\or six\or seven\or eight\or nine\else #1\fi}
+
+\input{numbers}
+\input{numbers_article}
+\input{numbers_genus}   % genus-disjoint, table-11 primary-panel values (g-prefixed macros)
+\input{numbers_windowgrid}% the full window grid (make_window_grid.py)
+\input{numbers_archaea_f1}
+\input{numbers_gpuproj}% projected throughput on other GPUs (code/make_gpu_projection.py)
+
+\newcommand{\dgf}{DeepGeneFinder}
+\title{\vspace{-2em}\bfseries DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes}
+\author[1]{Asaf Zorea}
+\author[1,*]{David Burstein}
+\affil[1]{\small The Shmunis School of Biomedicine and Cancer Research, The George S. Wise Faculty
+of Life Sciences, Tel Aviv University, Tel Aviv, Israel}
+\date{\small *Correspondence: \href{mailto:davidbur@tauex.tau.ac.il}{davidbur@tauex.tau.ac.il}}
+
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+
+% =================================================================================================
+% Abstract: one bold paragraph without a heading; the unheaded Introduction follows as ordinary text.
+% =================================================================================================
+\noindent\textbf{Identifying protein-coding genes in DNA is a key step in analyzing
+prokaryotic genomes and metagenomes. As sequencing expands, accurate, high-throughput gene prediction becomes increasingly
+important. We present
+DeepGeneFinder, a gene caller based on a compact neural network. It uses only short windows around each
+start codon and shares upstream features across overlapping candidates. Across \gN\ held-out bacterial genomes,
+it predicted start sites of curated Swiss-Prot proteins more accurately than Prodigal and GeneMarkS-2. It also achieved the highest accuracy on starts mapped
+experimentally in \emph{Escherichia coli}. On
+the CAMI~II metagenomic benchmark, F$_1$ reached \camiMhPoneDgf, versus \camiMhPoneBest\ for
+MetaGeneMark-2 and \camiMhProdMPone\ for metagenomic Prodigal. DeepGeneFinder's throughput was
+\mtMhVsProdMfine\ and \mtMhVsMgm\ times that of Prodigal and MetaGeneMark-2, respectively. A faster variant, with
+accuracy comparable to MetaGeneMark-2, reached \mtMhSixteenMbps\,Mbp per second, \mtMhSixteenVsProdM\ times that of
+Prodigal. Although trained only on bacteria, the model generalized to archaea. DeepGeneFinder enables accurate annotation and re-annotation of large
+prokaryotic genome and metagenome collections on a single laptop GPU.}
+
+\vspace{1.2em}
+
+% =================================================================================================
+% Introduction - no heading.
+% =================================================================================================
+The identification of protein-coding genes is the starting point for most analyses of
+prokaryotic genomes and metagenomic assemblies, from functional annotation to comparative and evolutionary studies.
+As sequencing becomes increasingly accessible, the rapid growth in the number and diversity of prokaryotic genomes and
+metagenomes demands accurate, high-throughput identification of genes and their exact
+boundaries\citep{gurbich2023mgnify}.
+
+Gene calling in prokaryotes faces several specific challenges. Codon usage varies among genes and
+genomes\citep{lomsadze2018genemarks2}, and alternative genetic codes in some bacterial lineages change which codons
+terminate an open reading frame (ORF)\citep{gemayel2022metagenemark2}. Many genome assemblies are fragmented into
+numerous contigs, whose boundaries can interrupt genes, removing a start, stop or surrounding sequence. The problem is
+even more acute in metagenomes, where short contigs may also contain too little sequence to reliably estimate
+genome-specific coding statistics or translation-initiation signals\citep{gemayel2022metagenemark2,hyatt2012metaprodigal}.
+
+Existing callers address these challenges with different strategies. GeneMarkS-2 fits genome-specific coding and
+initiation models, whereas MetaGeneMark-2 applies GC-dependent models to metagenomic
+fragments\citep{lomsadze2018genemarks2,gemayel2022metagenemark2}. Prodigal trains on the input genome or, in
+metagenomic mode, selects among pretrained parameter sets\citep{hyatt2012metaprodigal,hyatt2010prodigal}. Glimmer3
+estimates coding statistics and initiation signals from the genomic sequence\citep{delcher2007glimmer3}, and
+FragGeneScan accounts for incomplete genes and sequencing errors\citep{rho2010fraggenescan}. Self-trained callers
+require enough sequence to estimate genome-specific statistics, whereas pretrained metagenomic models apply to short
+fragments at the cost of genome specificity. Deep-learning-based gene callers such as Balrog\citep{sommer2021balrog}
+and GeneLM\citep{akotenou2025genelm} learn sequence representations across genomes, but their low throughput makes
+them impractical for large datasets. Moreover, no single caller performs best across organisms\citep{dimonaco2022notool}.
+
+Identifying a coding region does not determine its translation start, because several in-frame start codons can share one stop codon,
+creating alternative ORFs with different protein N termini. Choosing the correct start therefore requires
+distinguishing between closely related, overlapping candidates. Moreover, many sets of candidates sharing a stop codon
+contain no gene, so the caller must also determine whether any candidate is coding. Gene prediction must resolve
+overlaps between neighboring candidates while allowing the short overlaps commonly observed between prokaryotic
+genes\citep{johnson2004overlapping}. Finally, only about 1\% of potential ORFs exactly match an annotated gene, making
+this a strongly imbalanced classification problem.
+
+We developed \dgf\ (DGF)\renewcommand{\dgf}{DGF}, a gene caller that combines accurate gene prediction
+with high-throughput inference. For each stop codon, DGF considers all
+in-frame start codons as candidates. Rather than encoding the full ORF sequence, it reads only fixed-length windows
+upstream of and at each start, complemented by ORF length and GC content. DGF was more accurate than
+existing callers on curated and experimentally mapped translation starts and on metagenomic assemblies. It was also
+considerably faster and generalized to archaeal genomes.
+
+\begin{figure}[!htbp]
+\centering
+\makebox[\textwidth][c]{\includegraphics{diagrams/fig1_method_v7.pdf}}% native 172-mm size: labels stay >= 5 pt
+\caption{\textbf{DeepGeneFinder architecture and gene prediction.} \textbf{a},~Upstream and start-region encoders combine local sequence with ORF length and codon-position GC content. Upstream features are pooled over positions $-90$ to $-1$. Because the convolutions are dilated, these features depend on bases $-153$ to $+62$ relative to the start codon. The start-region encoder spans the first \ckptStartBp\,bp. \textbf{b},~Shared upstream encoding is followed by candidate scoring, start selection, overlap resolution and length-dependent thresholds. Conv, convolution; MLP, multilayer perceptron.}
+\label{fig:method}
+\end{figure}
+
+% =================================================================================================
+\section*{Results}
+% =================================================================================================
+
+\subsection*{Model design and ablation}
+
+% Window-grid ranges from numbers_windowgrid.tex
+% (make_window_grid.py), decoding steps from numbers_article_gen.tex (\decDev*).
+DGF first selects the translation table (11, 4 or 25) from statistics of long ORFs and then identifies all
+candidate ORFs on both strands in parallel on a GPU. Alternative starts of one stop share most of their
+upstream sequence. To avoid recomputing it, the upstream encoder generates a single feature map
+per contig strand, from which every candidate reads its upstream features
+(\hyperref[fig:method]{Fig.~\ref*{fig:method}}).
+
+DGF scores each candidate ORF with two convolutional encoders, which model the upstream region (\ckptUpBp\,bp before
+the start codon) and the start region (the first \ckptStartBp\,bp of the ORF), combined with ORF length and
+codon-position GC content into a single coding score
+(\hyperref[fig:method]{Fig.~\ref*{fig:method}a}; \hyperref[meth:arch]{Methods}). We further developed three faster variants with narrower
+encoders (widths of 48, 16 and 4, compared with \ckptTowerDim\ in the default model); the latter two also use shorter upstream and start-region
+windows (24/16 and 16/8\,bp).
+
+To assess the contribution of each sequence region, we compared models using all 15 possible combinations of four
+sequence windows: upstream, start region, 3$'$ end and downstream. All were trained under a common budget and evaluated
+across development genomes
+(\hyperref[edfig:ablation]{Extended Data Fig.~\ref*{edfig:ablation}a}). Models with both upstream and start-region windows achieved the highest exact-match F$_1$
+(\gridBothLo--\gridBothHi). The best model without a start-region window reached F$_1$ of \gridUpOnlyHi, and the best without an
+upstream window \gridStartOnlyHi. Adding 3$'$-end and downstream windows did not improve F$_1$,
+supporting the two-window design. We tuned the window lengths to improve F$_1$ while keeping them short to reduce
+runtime.
+
+After scoring, DGF turns candidate scores into gene calls in three steps (\hyperref[fig:method]{Fig.~\ref*{fig:method}b}):
+(i) it keeps the highest-scoring start for each stop codon, (ii) it resolves overlapping candidates by weighted interval
+scheduling, allowing overlaps of up to \wisBudget\,bp, and (iii) it reports a gene only if its score exceeds a
+threshold set separately for each ORF-length range. Separate thresholds are needed because the score that best
+separates genes from other candidates differs between short and long ORFs. They were tuned to maximize exact-match
+F$_1$ on 32 training and validation genomes. On \decDevN\ development genomes, which were not used for training
+or tuning and served to compare design choices, the default model reached F$_1$ of \decDevPre\ with a single score threshold, \decDevWis\ after
+overlap resolution and \decDevPost\ with length-specific thresholds. On contigs of 100\,kbp and larger, a rescoring step adds the
+coding potential of the ORF interior, measured by in-frame hexamer frequencies, which improved performance for short
+ORFs and narrower models
+(\hyperref[edfig:ablation]{Extended Data Fig.~\ref*{edfig:ablation}b}; \hyperref[meth:rescore]{Methods}).
+
+\subsection*{Whole-genome evaluation}
+
+We compared DGF with seven other gene callers: Prodigal\citep{hyatt2010prodigal,larralde2022pyrodigal},
+GeneMarkS-2, MetaGeneMark-2, GeneLM, Glimmer3, FragGeneScan and Balrog. We first evaluated all callers on \gN\
+bacterial genomes from \auditPanelGenera\ genera not used to train DGF. The other callers, used as distributed, may
+have been trained on these genera, which would favor them.
+
+To assess translation starts, we mapped \gSpN\ starts from reviewed Swiss-Prot proteins\citep{uniprot2023} onto the
+genomes. DGF achieved start F$_1$ of \gSpDgfF, compared with \gSpProdSF\ for Prodigal and \gSpGmsF\ for GeneMarkS-2
+(\hyperref[tab:starts]{Table~\ref*{tab:starts}}). The advantage persisted among \gPeN\ starts linked to proteins with
+experimental evidence of existence, with F$_1$ of \gPeDgf\ for DGF and \gPeProdS\ for Prodigal
+(\hyperref[edtab:pe1]{Extended Data Table~\ref*{edtab:pe1}}). At \gAdjGmsDis\ shared stops where DGF and GeneMarkS-2
+selected different starts, the Swiss-Prot reference supported DGF in \gAdjGmsDgf\% of cases and GeneMarkS-2 in
+\gAdjGmsRiv\%.
+
+Agreement with RefSeq gene annotations\citep{oleary2016refseq} was similar for DGF and GeneMarkS-2, with micro-F$_1$
+of \gDgfF\ and \gGmsF, respectively (\hyperref[edtab:refseq]{Extended Data Table~\ref*{edtab:refseq}};
+\hyperref[edfig:refseq]{Extended Data Fig.~\ref*{edfig:refseq}}). NCBI's Prokaryotic Genome Annotation Pipeline
+(PGAP) incorporates GeneMarkS-2+ predictions into these annotations, so GeneMarkS-2 is partly evaluated against its own
+output on these genomes\citep{tatusova2016pgap,li2021pgap}.
+
+\begin{table}[!tbp]
+\centering
+\caption{\textbf{Start-site prediction against start sites of curated Swiss-Prot proteins.} Precision, recall, micro-F$_1$ (F$_{1,\mu}$) and macro-F$_1$ (F$_{1,M}$) for start-site prediction across \gN\ genomes labeled using \gSpN\ start sites of curated Swiss-Prot proteins. Values are $\pm$ standard deviation (s.d.) over \ciNboot\ bootstrap resamples of genomes; for macro-F$_1$, $\pm$ s.d. among genomes.}
+\label{tab:starts}
+\small
+\input{tab_verified_starts_short}
+\end{table}
+
+We further evaluated DGF against two high-quality \emph{E.~coli} references: a curated annotation and experimentally
+determined start sites (\hyperref[tab:ecocyc]{Table~\ref*{tab:ecocyc}}). Against the EcoCyc-linked K-12 MG1655 annotation\citep{keseler2021ecocyc}, DGF achieved
+exact-match F$_1$ of \ecoDGF, compared with \ecoProdS\ for Prodigal. Against \rretN\ initiation sites mapped by retapamulin-assisted ribosome profiling (Ribo-RET) in
+\emph{E.~coli} BW25113\citep{meydan2019riboret}, start F$_1$ was \rretFDgf\ for DGF, \rretFGlm\ for GeneLM and
+\rretFProdS\ for Prodigal. DGF thus achieved the highest accuracy on all three independent references:
+start sites of curated Swiss-Prot proteins, the EcoCyc annotation and Ribo-RET-mapped initiation sites.
+
+\begin{table}[!tbp]
+\centering
+\caption{\textbf{Gene and start-site prediction in \emph{E.~coli}.} Precision, recall and F$_1$ for \emph{E.~coli} gene prediction using two references: \ecoNgt\ EcoCyc-annotated genes in K-12 MG1655 and \rretN\ Ribo-RET-mapped initiation sites in BW25113. Values are $\pm$ s.d. over \ciNboot\ bootstrap resamples of genes (EcoCyc) or stops (Ribo-RET).}
+\label{tab:ecocyc}
+\footnotesize
+\setlength{\tabcolsep}{3pt}% P, R and F1 each +- s.d. in both blocks
+\input{tab_ecocyc_short}
+\end{table}
+
+
+\subsection*{Metagenomic evaluation}
+
+We evaluated DGF on the marine gold-standard and pooled MEGAHIT assemblies from the second Critical Assessment of
+Metagenome Interpretation (CAMI~II)\citep{meyer2022cami2}, restricting accuracy comparisons to genera absent from DGF's
+training data. On these assemblies, DGF also called partial genes, which run off a contig edge
+(\hyperref[meth:partial]{Methods}). We evaluated two protocols: P1 scored complete genes only, whereas P2 also credited
+genes truncated at one contig edge.
+
+DGF achieved complete-gene F$_1$ of \camiGsaPoneDgf\ and \camiMhPoneDgf\ on the gold-standard and MEGAHIT subsets,
+respectively, compared with \camiGsaPoneBest\ and \camiMhPoneBest\ for \camiMhPoneBestName, the best-performing other
+caller (\hyperref[tab:cami]{Table~\ref*{tab:cami}}). Under P2, DGF reached \camiGsaDgf\ and \camiMhDgf. The highest values among the other
+callers were \camiGsaBest\ for Prodigal in metagenomic mode and \camiMhBest\ for \camiMhBestName, respectively
+(\hyperref[tab:cami]{Table~\ref*{tab:cami}}; \hyperref[fig:speed]{Fig.~\ref*{fig:speed}}). DGF retained the highest F$_1$ across
+contig-length ranges (\hyperref[edfig:camilength]{Extended Data Fig.~\ref*{edfig:camilength}}).
+
+\begin{table}[!tbp]
+\centering
+\caption{\textbf{Accuracy and runtime on CAMI~II marine assemblies.} Gene-prediction F$_1$ and runtime on CAMI~II marine assemblies. P1 scores complete genes, and P2 also includes genes truncated at one contig edge. F$_1$ uses genus-disjoint gold-standard (\camiGsaNovelContigs\ contigs, \camiGsaNovelMbp\,Mbp) and MEGAHIT (\camiMhNovelContigs\ contigs, \camiMhNovelMbp\,Mbp) subsets. DGF's throughputs exclude its start-up, a constant \mtDgfStartupLo--\mtDgfStartupHi\,s per process (CUDA context and TensorRT engine loading). F$_1$ values are $\pm$ s.d. over 1,000 bootstrap resamples of source genomes.}
+\label{tab:cami}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\input{../data/cami/tab_cami_main_tp}
+\end{table}
+
+DGF was considerably faster than all other callers. On the MEGAHIT subsample, it processed \mtMhDgfMbps\,Mbp
+per second on one laptop GPU (\thrGpu, 12\,GB), with peak GPU memory use of at most \gpuDgfPeakGB\,GiB on either assembly. This was
+\mtMhVsProdMfine\ times the throughput of Prodigal in metagenomic mode (the fastest other caller), \mtMhVsProdS\ times that
+of Prodigal in single-genome mode and \mtMhVsMgm\ times that of MetaGeneMark-2
+(\hyperref[fig:speed]{Fig.~\ref*{fig:speed}a}; \hyperref[tab:cami]{Table~\ref*{tab:cami}};
+\hyperref[edfig:profile]{Extended Data Fig.~\ref*{edfig:profile}};
+\hyperref[edtab:resources]{Extended Data Table~\ref*{edtab:resources}}). Narrower models further increased throughput
+at the cost of accuracy. The width-16 variant reached P1 and P2 F$_1$ of \camiMhSixteenPone\ and \camiMhSixteenPtwo,
+comparable to MetaGeneMark-2 (\camiMhPoneBest\ and \camiMhBest) and above metagenomic Prodigal, while running
+\mtMhSixteenVsProdM\ and \mtMhSixteenVsMgm\ times faster than metagenomic Prodigal and MetaGeneMark-2, respectively.
+Precision--recall curves for the whole-genome, \emph{E.~coli} and CAMI~II benchmarks are shown in
+\hyperref[edfig:pr]{Extended Data Fig.~\ref*{edfig:pr}}.
+
+\begin{figure}[!tbp]
+\centering
+\includegraphics{figures/megahit_p2_short.pdf}
+\caption{\textbf{Accuracy and throughput on CAMI~II marine assemblies.} \textbf{a},~F$_1$ on MEGAHIT contigs from genera absent from DGF's training data, versus throughput on all contigs. Scores include genes truncated at one contig edge (protocol P2). The star marks the default model, and connected points show variants labeled by encoder width. \textbf{b},~Precision and recall on the same contigs, with F$_1$ contours.}
+\label{fig:speed}
+\end{figure}
+
+\subsection*{Learned translation-initiation signals}
+
+% Control directions checked in make_numbers_article.py.
+We examined the sequence signals underlying model predictions in the \decDevN\ development genomes by masking
+individual bases around \occlDevN\ annotated starts and measuring the change in coding score (\hyperref[fig:mechanism]{Fig.~\ref*{fig:mechanism}a}). Masking revealed sensitivity at the start
+codon and in the upstream Shine--Dalgarno region\citep{shine1974dalgarno}, which accounted for \occlDevShare\% of the
+summed positive mean upstream masking effect. To assess motif identity and spacing, we inserted AGGAGG and two controls,
+a scrambled AGGAGG and its reverse complement (CCTCCT), into the upstream regions of \mechImplN\ genes (\hyperref[fig:mechanism]{Fig.~\ref*{fig:mechanism}b}). AGGAGG
+produced the largest increase in coding log-odds at a \mechSdOpt-nt spacer, measured from the motif's 3$'$ end to the
+start codon. At this spacing, the scrambled control produced a smaller increase, whereas the reverse-complement control
+reduced support for the candidate start, decreasing coding log-odds. Responses also varied with the start codon and
+bacterial lineage (\hyperref[edfig:mechanism]{Extended Data Fig.~\ref*{edfig:mechanism}}).
+
+\begin{figure}[!tbp]
+\centering
+\includegraphics{figures/mechanism_short.pdf}
+\caption{\textbf{Model responses to initiation-site perturbations.} \textbf{a},~Mean coding-score decrease after masking individual bases around \occlDevN\ annotated starts. Shading marks the Shine--Dalgarno region and start codon. \textbf{b},~Coding log-odds changes after motif insertion in \mechImplN\ genes. Spacing is measured from the motif's 3$'$ end to the start codon. The upper track shows how often annotated genes carry GGAGG at each spacing, relative to non-gene candidates.}
+\label{fig:mechanism}
+\end{figure}
+
+\subsection*{Generalization to archaea}
+
+DGF was trained exclusively on bacterial genomes, and we sought to test how well it would generalize to archaea. We
+therefore evaluated it on \arcN\ complete archaeal genomes, each from a different genus. DGF reached a mean exact-boundary F$_1$ of \arcExactMacro\ against NCBI annotations
+(\hyperref[edtab:archaea]{Extended Data Table~\ref*{edtab:archaea}}). Performance was lowest in Thermoprotei
+(\arcThermoExact), in which many transcripts are leaderless:
+they begin at or near the start codon and lack the upstream region that would carry a Shine--Dalgarno
+sequence\citep{torarinsson2005divergent,wurtzel2010archaeal}. This
+is consistent with the model's reliance on the Shine--Dalgarno signal (\hyperref[fig:mechanism]{Fig.~\ref*{fig:mechanism}a}).
+
+
+% =================================================================================================
+
+\section*{Discussion}
+
+DGF combines accurate gene prediction with high throughput by reading only fixed-length windows around each start
+codon. Whereas candidate ORFs vary widely in length, these inputs have a fixed size. This allows overlapping candidates to
+share upstream features and makes the network a fixed-shape computation that can be batched and optimized efficiently
+on a GPU. DGF achieved the highest F$_1$ among evaluated callers
+on start sites of curated Swiss-Prot proteins, both \emph{E.~coli} references and the CAMI~II assemblies. Partial-gene models extend
+prediction to genes truncated at contig edges, which are common in fragmented metagenomic assemblies
+(\hyperref[tab:cami]{Table~\ref*{tab:cami}}; \extref{Supplementary Table}{S-suptab:cut}). On the MEGAHIT
+assembly, throughput ranged from \mtMhDgfMbps\,Mbp per second for the default model to \mtMhFastMbps\,Mbp per second
+for the fastest variant, considerably faster than Prodigal in metagenomic mode (\mtMhProdMMbps\,Mbp per second), the
+fastest of the other callers. Our narrower model variants trade accuracy for speed, allowing users to balance prediction quality and
+processing time.
+
+The ablation analyses highlight translation-start selection as a central challenge in gene prediction. Candidates sharing a
+stop have identical terminal and downstream windows, so these regions cannot distinguish their starts on their own.
+Upstream and start sequences provide information specific to each alternative, explaining their value in the tested
+architecture. DGF's predictions reflect interpretable initiation signals. Without being given any motif, DGF learned the
+Shine--Dalgarno sequence and its optimal spacing from the start codon.
+
+The start-site comparisons illustrate why agreement with existing annotations is an incomplete measure of prediction
+quality. DGF and GeneMarkS-2 agreed similarly with RefSeq, yet start sites of curated Swiss-Prot proteins more often supported DGF when
+their starts differed. Ribo-RET provided complementary evidence from experimentally mapped initiation sites in
+\emph{E.~coli}. DGF was trained directly on RefSeq annotations rather than on labels generated by another
+gene caller. These annotations can themselves incorporate computational predictions and
+homology\citep{oleary2016refseq,tatusova2016pgap}.
+
+The learned initiation signals generalized beyond the training domain, with a mean F$_1$ of \arcExactMacro\ on
+archaeal genomes, but reliance on them likely explains the lower accuracy in Thermoprotei, whose transcripts often lack a
+5$'$ untranslated region and Shine--Dalgarno sequence. Further development should improve the detection of short genes and extend
+prediction across a broader range of initiation mechanisms. A dedicated exploration mode could use models adapted to
+individual genomes or lineages and trained to rank unannotated ORFs. These rankings would complement standard gene
+calls by prioritizing overlooked coding candidates for proteogenomic analysis and experimental characterization.
+By combining accuracy with throughput achieved on a single laptop GPU, DGF makes it practical to annotate and
+re-annotate large collections of prokaryotic genomes and metagenomes.
+
+% =================================================================================================
+\section*{Methods}
+
+\subsection*{Architecture}\phantomsection\label{meth:arch}
+
+Complete candidates extend from each ATG, GTG or TTG to the next in-frame stop on either strand. Because candidate ORFs vary in length and are difficult to batch efficiently, we chose to encode
+fixed-length upstream and start-region windows. Nucleotides are embedded in \ckptEmbDim\ dimensions. The upstream encoder has \numword{\ckptUpLayers} residual
+convolutional layers with kernel width \ckptUpKernel\ and dilations 1, 4 and 16. Features pooled over positions
+$-\ckptUpBp$ to $-1$ depend on input bases $-153$ to $+62$, relative to the first start-codon base. A width-\ckptStartKernel,
+stride-\ckptStartStride\ convolution encodes positions 0 to $+\ckptStartBpMinusOne$ as \ckptStartCodons\
+codon-aligned positions. The output of each encoder is transformed into a
+\ckptTowerDim-dimensional embedding by attention pooling with \numword{\ckptPoolHeads} heads (four in the width-4 variant). GC fractions at the three codon positions and the natural logarithm of ORF
+length are projected to \ckptFeatDim\ dimensions and concatenated with these embeddings. A
+fully connected classifier with layer widths \ckptClsIn, \ckptClsHidden, \ckptClsHiddenTwo\ and \ckptClsOut\ produces a softmax score for the positive
+candidate class. The network has
+\ckptParams\ parameters, ReLU activations, dropout \ckptDropout\ and no encoder normalization, with
+PyTorch\citep{paszke2019pytorch} and C++/TensorRT\citep{tensorrt} implementations.
+
+\subsection*{Training}
+
+The default model was trained on \NoptTotal\ bacterial genomes: \Ntrain\ using
+translation table 11, \tfSliceFourN\ using table 4 and \tfSliceTwentyFiveN\ using table 25. An additional \Nval\ table-11 genomes supported checkpoint selection and threshold tuning,
+rather than independent evaluation. Accessions of all genomes and the sets they belong to are listed in Supplementary
+Data~1.
+
+Candidates were labeled positive only when their start, stop and strand exactly matched a
+RefSeq coding-sequence (CDS) annotation\citep{oleary2016refseq} on the same contig, or a GenBank annotation\citep{sayers2024genbank} for the
+\tfSliceTwentyFiveN\ table-25 genomes, which have no RefSeq record. All other candidates were negative. Among \corpNrec\ table-11 corpus genomes with recorded counts, \corpPos\ of \corpCand\ candidates were
+positive (\corpPosPct\%).
+
+Training first optimized a focal classification loss\citep{lin2017focal} and then added a ranking loss over
+candidates sharing a stop\citep{cao2007listnet}:
+\begin{equation}
+\mathcal{L} = \mathcal{L}_{\mathrm{focal}} + \lambda\,\mathcal{L}_{\mathrm{rank}},\qquad
+\mathcal{L}_{\mathrm{rank}} = -\frac{1}{|\mathcal{G}|}\sum_{g\in\mathcal{G}}\frac{1}{|P_g|}\sum_{i\in P_g}
+\log\frac{e^{s_i}}{\sum_{j\in g}e^{s_j}}.
+\end{equation}
+$\mathcal{L}_{\mathrm{focal}}$ is the mean over candidates of $-\alpha_t(1-p_t)^{\gamma}\log p_t$, where $p_t$ is the
+softmax probability of the true class, $\alpha_t = 0.75$ for positives and 0.25 for negatives, and $\gamma = 2.0$.
+In $\mathcal{L}_{\mathrm{rank}}$, $\mathcal{G}$ contains the stop groups of a batch, candidates on the same contig and
+strand that share a stop, with at least two candidates and an annotated start. Here $P_g$ is the set of annotated starts in
+group $g$ and $s_i$ the difference between a candidate's positive and negative logits. Phase~1 used $\lambda = 0$
+and one positive per eight negatives. Phase~2 used $\lambda = 0.5$, retaining whole stop groups and adding at most
+eight single-candidate negatives per group within a fixed per-contig candidate budget, for approximately one positive
+per 18 negatives.
+
+AdamW\citep{loshchilov2019adamw} used $\beta_1 = 0.9$, $\beta_2 = 0.95$ and weight decay 0.05. Phase~1 drew batches of
+2,048 candidates for 14 epochs at an initial learning rate of $3\times10^{-4}$, and phase~2 packed whole stop groups into
+batches of at least 2,048 candidates for six epochs at $10^{-4}$. Both phases used cosine learning-rate decay and
+exponential moving-average weights (decay 0.999). After each phase-2 epoch, the averaged weights were scored by
+exact-match F$_1$ on eight validation genomes, with selection thresholds tuned on the other eight, and the best epoch
+was retained. As data augmentation, upstream windows were truncated and padded with probability 0.15, mimicking genes that
+start near a contig edge. Speed variants used the same procedure with encoder widths of 48, 16 and 4. The 16- and
+4-width variants used upstream and start-region windows of 24/16 and 16/8\,bp, respectively.
+
+\subsection*{Inference pipeline}
+
+In the C++ engine,
+ORF extraction runs in parallel on the GPU. CUDA kernels scan every codon position of both strands of all contigs in parallel.
+Before extraction, automatic selection among translation tables 11, 4 and 25 uses a decision tree over long-ORF
+statistics computed with and without TGA as a stop, and a TGA read-through likelihood test then confirms or
+overrides a call of table 4 or 25 (\extref{Supplementary Table}{S-suptab:gcode}).
+
+The shared upstream feature map is computed in memory-bounded segments of each contig strand, and the C++ engine
+also runs encoding and scoring on the GPU.
+
+\subsection*{Coding-potential rescoring}\phantomsection\label{meth:rescore}
+
+After scoring, DGF retains the highest-scoring candidate for each contig, strand and stop. On contigs of at least
+100\,kbp, rescoring replaces its score using a fixed scikit-learn
+HistGradientBoostingClassifier\citep{pedregosa2011sklearn}. Its six inputs are the network score, GC$_1$, GC$_2$ and
+GC$_3$ (GC content at the first, second and third codon positions), natural log ORF length and the mean in-frame hexamer log-likelihood ratio. The classifier was fitted to
+retained candidates on contigs of at least 20\,kbp from 50 network-training genomes, using exact-match labels,
+400 iterations, learning rate 0.05, maximum depth 4 and L2 regularization 1.0, with other settings at their defaults.
+
+The hexamer feature is the in-frame hexamer log-likelihood ratio\citep{fickett1992coding,hyatt2010prodigal},
+estimated separately on each rescored contig without annotations. Coding frequencies come from all ORFs of at least
+900\,bp on both strands, and background frequencies from every position on both strands, both with add-one
+smoothing. Contigs with fewer than 1,000 coding hexamers receive a zero score.
+
+\subsection*{Overlap resolution and thresholds}
+
+For complete candidates retained after per-stop selection and rescoring, weighted interval
+scheduling\citep{kleinberg2006algorithm} selects
+\begin{equation}
+S^{\star} = \underset{S \in \mathcal{F}_{\wisBudget}}{\arg\max} \sum_{i \in S} q_i\, l_i,
+\end{equation}
+where $q_i$ is the network or rescored value, $l_i$ is ORF length including the stop, and $\mathcal{F}_{\wisBudget}$
+contains the candidate sets in which no two candidates overlap by more than \wisBudget\,bp, regardless of strand. The
+optimum is found by dynamic programming over candidates sorted by their right end. Scheduled candidates are then
+filtered by score in left-closed length bins with edges 0, 150, 240, 360, 600 and $\infty$\,bp.
+Thresholds for network and rescored scores were tuned on 32 table-11 genomes (16 training and the 16 validation
+genomes).
+
+\subsection*{Partial gene prediction}\phantomsection\label{meth:partial}
+
+Optional partial calling adds candidates of at least 90\,bp that run off a contig edge. A 5$'$-open candidate runs
+from the edge to the first in-frame stop, a 3$'$-open candidate runs from an ATG, GTG or TTG to the edge without an
+in-frame stop, and a both-open candidate spans the contig in a frame without stops. The network scores each 3$'$-open
+candidate as an ORF ending at the edge and retains the best start per strand and frame.
+
+Separate gradient-boosted classifiers estimate the probability that 5$'$-, 3$'$- and both-open candidates are genes.
+All three use candidate and contig length, contig GC content and
+four hexamer statistics: the mean in-frame hexamer log-likelihood ratio in the candidate's frame, the highest value
+among the other five frames, their difference and the rank of the candidate's frame. The 5$'$-open classifier adds
+the reading-frame offset from the edge, the GC content of the candidate and of its third codon positions, the mean
+ratio of the other five frames, the number of in-frame start codons and four network features: the score of the
+complete candidate retained at the same stop, the relative position of its start, and the highest scores of
+overlapping complete and 3$'$-open candidates. The 3$'$-open classifier adds the distances of the start from the edge
+and from the nearest upstream in-frame stop, whether such a stop exists, the number of upstream alternative starts and
+the candidate's own network score. The both-open classifier adds the highest network score of 3$'$-open candidates on
+the same strand and frame. Because the network encodes the sequence around a start codon, it scores 3$'$-open
+candidates directly. 5$'$-open and both-open candidates begin beyond the contig edge and have no start to score, so
+their classifiers use network scores of overlapping candidates instead. Hexamer ratios use
+fixed tables selected by contig GC content, estimated from annotated coding sequences and all hexamers on both
+strands of \partHexGenomes\ training genomes with add-one smoothing. The classifiers were fitted on candidates from
+fragments of 1, 2, 5, 20 and 100\,kbp cut from the 16 validation genomes and labeled by their reference annotations,
+and their cutoffs were tuned on out-of-fold probabilities (four folds by genome) for the highest mean P2 F$_1$ across
+fragment lengths.
+
+Partial candidates that pass a classifier cutoff join complete candidates in weighted interval scheduling. A
+5$'$-open candidate is considered only when the complete candidate at its stop fails its length threshold or none
+exists, and it then takes that candidate's place.
+
+\subsection*{Evaluation datasets}
+
+The whole-genome panel contained \gN\ RefSeq genomes\citep{oleary2016refseq} from genera absent from DGF's training
+data. For start-site evaluation, reviewed Swiss-Prot proteins\citep{uniprot2023} from all
+strains of each panel species were mapped onto the genomes with tblastn\citep{camacho2009blast} (genetic code 11, E-value $\leq 10^{-10}$,
+no low-complexity filter, at most five target sequences). Mapping required a
+full-length alignment with at least 98\% identity and an ORF compatible with DGF enumeration whose translation also
+matched at least 98\% of the protein. Retaining one start per stop yielded \gSpN\ reference starts, including \gPeN\
+supported by proteins with experimental evidence of existence (UniProt PE=1).
+
+Two \emph{E.~coli} references assessed gene boundaries and initiation sites. The EcoCyc-linked K-12 MG1655
+annotation supplied \ecoNgt\ CDS\citep{keseler2021ecocyc}.
+Reanalysis of Ribo-RET data from BW25113~$\Delta$\emph{tolC}\citep{meydan2019riboret} yielded \rretN\ initiation
+sites. At stops with at least two candidate starts encoding proteins of at least 30 amino acids, a start was resolved
+when at least \rretMinReads\ inferred ribosomal P-sites within $\pm\rretWin$\,nt of its first nucleotide accounted for
+at least \rretDomPct\% of the signal across candidates.
+
+Metagenomic evaluation used contigs from the CAMI~II marine dataset\citep{meyer2022cami2}. From the gold-standard
+assembly of sample~0, restricted to contigs of annotated source genomes, we sampled at random 30,000 contigs shorter
+than 1\,kbp, 20,000 of 1--2\,kbp and 15,000 of 2--5\,kbp, and kept all longer contigs (\camiGsaMbp\,Mbp). From the
+pooled MEGAHIT assembly\citep{li2015megahit} (contigs of at least 1\,kbp, \camiMhAllMbp\,Mbp), we sampled 40,000
+contigs of 1--2\,kbp and 30,000 of 2--5\,kbp, kept all longer contigs, and retained those with a primary alignment of
+at least 99\% identity over at least 90\% of their length to an annotated source genome (\camiMhMbp\,Mbp). References
+came from annotations of \camiNgenomes\ source genomes.
+Run times were measured on one laptop computer with an \thrGpu\ GPU (12\,GB), an Intel Core i9-14900HX CPU
+(\mtMhDgfThreads\ logical CPUs) and 32\,GB of RAM. \extref{Supplementary Table}{S-suptab:callers} lists the settings of
+the other callers.
+
+\subsection*{Archaeal genomes}
+
+Complete RefSeq archaeal genomes annotated by the NCBI pipeline\citep{tatusova2016pgap} were reduced to one per genus,
+giving \arcN\ genomes with \arcGt\ annotated coding sequences.
+
+\subsection*{Use of large language models}
+
+The manuscript was drafted with assistance from Claude Opus 5.5 (Anthropic), which also helped draft code
+revisions. All outputs were reviewed and substantially revised by the authors, who take full responsibility for the
+accuracy of the content.
+
+\section*{Data availability}
+
+\begin{sloppypar}
+Genomes were obtained from NCBI RefSeq and GenBank (accessions in Supplementary Data~1), protein sequences from UniProt, Ribo-RET reads
+from the Sequence Read Archive (PRJNA503765) and metagenomic benchmark data from
+CAMI~II\citep{meyer2022cami2}.
+Software, model and database versions, releases and download dates are in \extref{Supplementary
+Table}{S-suptab:versions}. The genomes and reference annotations as used, the predictions of all callers, the
+result files and the source data are archived at Zenodo (\url{https://doi.org/10.5281/zenodo.25100477}).
+\end{sloppypar}
+
+\section*{Code availability}
+
+\begin{sloppypar}
+\dgf\ release 0.2.4 is available at \url{https://github.com/burstein-lab/DeepGeneFinder} under the GNU General Public License v3.0
+or later, with the model weights under the Creative Commons Attribution-NonCommercial 4.0 license. The model
+checkpoints are archived in the same Zenodo record (\url{https://doi.org/10.5281/zenodo.25100477}), and the analysis scripts are available at \url{https://github.com/burstein-lab/DeepGeneFinder_Paper}.
+\end{sloppypar}
+
+\section*{Acknowledgements}
+We thank Ella Rannon for critically reading the manuscript. This work has been supported in part by the Israel
+Science Foundation (grant number 355/23).
+
+\section*{Author contributions}
+A.Z. conceived the study, developed the method and software, performed all analyses and wrote the manuscript. D.B.
+supervised the project, contributed to the interpretation of the results and revised the manuscript.
+
+\section*{Competing interests}
+
+The authors declare no competing interests.
+
+\bibliography{references}
+
+% =================================================================================================
+\clearpage
+% Supporting analyses, numbered in order of first citation. Each is regenerated from a recorded JSON
+% artifact by build.sh (REPRODUCE.md maps every item to its producer).
+% =================================================================================================
+
+\section*{Extended Data}
+\setcounter{figure}{0}
+\renewcommand{\figurename}{Extended Data Fig.}
+
+\begin{figure}[!h]% under the Extended Data heading, not on a float page of its own
+\centering
+% Panel a: code/figures/fig_ablation_ab.py; panel b: code/figures/fig_ablation_ed.py. Side by side at native size
+% (labels stay >= 5 pt), tops aligned.
+\makebox[\textwidth][s]{\raisebox{-\height}{\includegraphics{figures/ablation_ed_ab.pdf}}\hfill
+\raisebox{-\height}{\includegraphics{figures/ablation_ed.pdf}}}
+\caption{\textbf{Design ablations evaluated by micro-F$_1$ against RefSeq.} \textbf{a},~All 15 combinations of the four encoder windows, trained with common settings and evaluated on 40 development genomes. \textbf{b},~F$_1$ gain from coding-potential rescoring on the \gN\ genus-disjoint genomes, by ORF length, by encoder width and window lengths.}
+\label{edfig:ablation}
+\end{figure}
+
+\begin{figure}[!h]% on the page of Extended Data Fig. 1
+\centering
+\includegraphics{figures/pr_supp_genus.pdf}
+\caption{\textbf{Precision--recall curves against RefSeq annotations.} Evaluation on \gN\ genomes from genera absent from DGF training (exact matches, values in \hyperref[edtab:refseq]{Extended Data Table~\ref*{edtab:refseq}}). Each caller's curve ranks its calls by its own score and ends at its operating point (dot). The DeepGeneFinder curve (scores only) ranks candidates by DGF's score after selecting the best start per stop, including rescoring on contigs of 100\,kbp and larger, but before overlap resolution and length-dependent thresholds. The star marks DGF's final calls (full pipeline).}
+\label{edfig:refseq}
+\end{figure}
+
+
+
+
+
+
+\begin{figure}[p]
+\centering
+\includegraphics{figures/cami_length_ed.pdf}
+\caption{\textbf{CAMI~II performance by contig length.} F$_1$ on the gold-standard (\textbf{a},\,\textbf{b}) and MEGAHIT (\textbf{c},\,\textbf{d}) subsets for complete genes only (protocol P1; \textbf{a},\,\textbf{c}) and including genes truncated at one contig edge (protocol P2; \textbf{b},\,\textbf{d}). The vertical axis is logarithmic in 1\,$-$\,F$_1$. Numbers under the length labels give the contigs in each stratum. Evaluation follows \hyperref[tab:cami]{Table~\ref*{tab:cami}}.}
+\label{edfig:camilength}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics{figures/runtime_ed_mh.pdf}
+\caption{\textbf{Runtime by processing stage.} Stage contributions to median process time over five runs on the MEGAHIT subsample. Partial-gene calling, coding-potential rescoring and automatic genetic-code selection are enabled.}
+\label{edfig:profile}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics{figures/pr_ed.pdf}
+\caption{\textbf{Precision--recall curves.} \textbf{a},~Start sites of curated Swiss-Prot proteins in the \gN\ genus-disjoint genomes. \textbf{b},~The subset of starts linked to proteins with experimental evidence of existence. \textbf{c},~\emph{E.~coli} K-12 against the EcoCyc-linked annotation. \textbf{d},~Ribo-RET initiation sites in \emph{E.~coli} BW25113. \textbf{e},\,\textbf{f},~CAMI~II gold-standard and MEGAHIT assemblies, genus-disjoint subsets, P1. Panels a, b and d use the start-site metric and c, e and f exact gene matches. Each caller's curve ranks its calls by its own score and ends at its operating point (dot). The DeepGeneFinder curve (scores only) ranks candidates by DGF's score after selecting the best start per stop, including rescoring on contigs of 100\,kbp and larger, but before overlap resolution and length-dependent thresholds. The star marks DGF's final calls (full pipeline).}
+\label{edfig:pr}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics{figures/mechanism_ed.pdf}
+\caption{\textbf{Start-codon and lineage effects on model scores.} \textbf{a},~Coding log-odds after setting the start codon to ATG, GTG or TTG in the \mechImplN\ genes from \hyperref[fig:mechanism]{Fig.~\ref*{fig:mechanism}b}, with or without AGGAGG at a \mechCodSpacer-nt spacer. Numbers give the motif's gain in log-odds. \textbf{b},~Upstream masking effects in \numword{\mechBactN} Bacteroidota genomes and \mechOtherGenomesN\ genomes from \numword{\mechOtherPhylaN} other phyla, with shaded 95\% bootstrap intervals (Bacteroidota) and ranges across phyla (other phyla). The bar marks the Shine--Dalgarno (SD) region.}
+\label{edfig:mechanism}
+\end{figure}
+
+% no \clearpage here: Extended Data Table 1 shares the page of Extended Data Fig. 6
+\setcounter{table}{0}
+\renewcommand{\tablename}{Extended Data Table}
+
+
+
+% The PE=1 subset of Table 1 (make_paper_genus.py -> tab_pe1_starts.tex)
+\begin{table}[p]
+\centering
+\caption{\textbf{Start-site accuracy for proteins with experimental evidence.} Start-site precision, recall and micro-F$_1$ for \gPeN\ start sites of curated Swiss-Prot proteins with experimental evidence of existence (UniProt PE=1), spanning \gPeGenN\ genomes from \hyperref[tab:starts]{Table~\ref*{tab:starts}}. PE=1 supports protein existence, not necessarily the initiating residue. Values are $\pm$ s.d. over \ciNboot\ bootstrap resamples of genomes, as in \hyperref[tab:starts]{Table~\ref*{tab:starts}}.}
+\label{edtab:pe1}
+\small
+\input{tab_pe1_starts}
+\end{table}
+\clearpage% Extended Data Tables 2-4 share the next page
+
+\begin{table}[p]
+\centering
+\caption{\textbf{Agreement with RefSeq annotations.} Exact-match precision, recall, micro-F$_1$ (F$_{1,\mu}$) and macro-F$_1$ (F$_{1,M}$) on \gN\ genomes from genera absent from DGF training, $\pm$ s.d. as in \hyperref[tab:starts]{Table~\ref*{tab:starts}}. RefSeq uses NCBI's annotation pipeline (PGAP)\citep{tatusova2016pgap}, which combines protein homology with GeneMarkS-2+ predictions.}
+\label{edtab:refseq}
+\footnotesize% as Extended Data Table 4, so Tables 2-4 fit one page
+\input{tab_gene_sets}
+\end{table}
+
+
+% Extended Data Table 3: computational resources of the Table 3 runs (CPUs, RAM, GPU; code/cami/build_tables.py,
+% write_resources_tex)
+\begin{table}[p]
+\centering
+\caption{\textbf{Computational resources on CAMI~II.} Mean number of logical CPUs in use (CPU time divided by wall time), peak resident memory (RAM) and peak GPU memory (--, no GPU) in the runs of \hyperref[tab:cami]{Table~\ref*{tab:cami}}. Callers that take a thread count were given all \mtMhDgfThreads\ logical CPUs. DGF's peak GPU memory was sampled every 20\,ms. Parameters, number of network parameters (--, no neural network).}
+\label{edtab:resources}
+\footnotesize% as Extended Data Table 4, so Tables 2-4 fit one page
+\input{../data/cami/tab_cami_resources}
+\end{table}
+
+% Archaea (code/archaea/make_ed_table.py -> tab_aoa_ed_short.tex)
+\begin{table}[p]
+\centering
+\caption{\textbf{Generalization to archaea.} Mean exact-boundary F$_1$ ($\pm$ s.d. among genomes) against NCBI annotations for \arcN\ archaeal genomes, each from a different genus, and by NCBI class.}
+\label{edtab:archaea}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tab_aoa_ed_short}
+\end{table}
+
+\end{document}

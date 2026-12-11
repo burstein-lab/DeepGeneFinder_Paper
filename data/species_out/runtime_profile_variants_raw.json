@@ -1,0 +1,6895 @@
+{
+ "started": "2026-10-29 14:35:12",
+ "gpu_at_start": {
+  "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "power.draw": "13.00 W",
+  "power.limit": "[N/A]",
+  "enforced.power.limit": "175.00 W",
+  "clocks.max.sm": "3105 MHz",
+  "clocks.sm": "510 MHz",
+  "temperature.gpu": "50",
+  "driver_version": "580.178.04",
+  "compute_apps": 0,
+  "compute_apps_dgf_teardown": 0,
+  "platform_profile": "performance"
+ },
+ "reps": 5,
+ "models": {
+  "cl1": {
+   "label": "released (128; 90/60 bp)",
+   "stem": "lean_cl1_edge",
+   "table3_cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $PAPER_REPO/data/dgf_partial/lean_cl1_edge $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json $PAPER_REPO/data/cami/work/runs_maxthreads/megahit/dgf_cpp_lean_cl1_edge_v3/dgf.gff3",
+   "table3_seconds": 6.07,
+   "profile_cmd": [
+    "$DGF_REPO/gene_finder_cpp/build/dgf_infer",
+    "-q",
+    "--pipelines",
+    "1",
+    "-f",
+    "gff3",
+    "--genetic-code",
+    "11",
+    "--meta",
+    "--partial-genes",
+    "--partial-assets",
+    "$PAPER_REPO/data/dgf_partial/lean_cl1_edge",
+    "$PAPER_REPO/data/cami/contigs/megahit.fa",
+    "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json",
+    "/tmp/dgf_rt_profile_var_117psebf/cl1.gff3"
+   ]
+  },
+  "c048": {
+   "label": "48; 90/60 bp",
+   "stem": "lean_cl1_edge_fast_c048",
+   "table3_cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c048/lean_cl1_edge_fast_c048.partial $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c048/lean_cl1_edge_fast_c048.singlepass.json $PAPER_REPO/data/cami/work/runs_maxthreads/megahit/dgf_cpp_lean_cl1_edge_fast_c048_v3/dgf.gff3",
+   "table3_seconds": 2.68,
+   "profile_cmd": [
+    "$DGF_REPO/gene_finder_cpp/build/dgf_infer",
+    "-q",
+    "--pipelines",
+    "1",
+    "-f",
+    "gff3",
+    "--genetic-code",
+    "11",
+    "--meta",
+    "--partial-genes",
+    "--partial-assets",
+    "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c048/lean_cl1_edge_fast_c048.partial",
+    "$PAPER_REPO/data/cami/contigs/megahit.fa",
+    "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c048/lean_cl1_edge_fast_c048.singlepass.json",
+    "/tmp/dgf_rt_profile_var_117psebf/c048.gff3"
+   ]
+  },
+  "c016w24": {
+   "label": "16; 24/16 bp",
+   "stem": "lean_cl1_edge_fast_c016w24",
+   "table3_cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c016w24/lean_cl1_edge_fast_c016w24.partial $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c016w24/lean_cl1_edge_fast_c016w24.singlepass.json $PAPER_REPO/data/cami/work/runs_maxthreads/megahit/dgf_cpp_lean_cl1_edge_fast_c016w24_v3/dgf.gff3",
+   "table3_seconds": 1.08,
+   "profile_cmd": [
+    "$DGF_REPO/gene_finder_cpp/build/dgf_infer",
+    "-q",
+    "--pipelines",
+    "1",
+    "-f",
+    "gff3",
+    "--genetic-code",
+    "11",
+    "--meta",
+    "--partial-genes",
+    "--partial-assets",
+    "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c016w24/lean_cl1_edge_fast_c016w24.partial",
+    "$PAPER_REPO/data/cami/contigs/megahit.fa",
+    "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c016w24/lean_cl1_edge_fast_c016w24.singlepass.json",
+    "/tmp/dgf_rt_profile_var_117psebf/c016w24.gff3"
+   ]
+  },
+  "c004w16": {
+   "label": "4; 16/8 bp",
+   "stem": "lean_cl1_edge_fast_c004w16",
+   "table3_cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c004w16/lean_cl1_edge_fast_c004w16.partial $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c004w16/lean_cl1_edge_fast_c004w16.singlepass.json $PAPER_REPO/data/cami/work/runs_maxthreads/megahit/dgf_cpp_lean_cl1_edge_fast_c004w16_v3/dgf.gff3",
+   "table3_seconds": 0.5,
+   "profile_cmd": [
+    "$DGF_REPO/gene_finder_cpp/build/dgf_infer",
+    "-q",
+    "--pipelines",
+    "1",
+    "-f",
+    "gff3",
+    "--genetic-code",
+    "11",
+    "--meta",
+    "--partial-genes",
+    "--partial-assets",
+    "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c004w16/lean_cl1_edge_fast_c004w16.partial",
+    "$PAPER_REPO/data/cami/contigs/megahit.fa",
+    "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c004w16/lean_cl1_edge_fast_c004w16.singlepass.json",
+    "/tmp/dgf_rt_profile_var_117psebf/c004w16.gff3"
+   ]
+  }
+ },
+ "runs": {
+  "cl1": [
+   {
+    "spawn_ms": 2994255321.233,
+    "wall_ms": 5778.964,
+    "maxrss_mb": 1219.2,
+    "lines": [
+     [
+      1.804,
+      "[trace] main 2994255322.979"
+     ],
+     [
+      60.094,
+      "[trace] cuinit_end 2994255381.210"
+     ],
+     [
+      144.107,
+      "[trace] ctx_warm_end 2994255465.190"
+     ],
+     [
+      144.285,
+      "[trace] ctx_warm_joined 2994255465.455"
+     ],
+     [
+      144.287,
+      "[trace] pipeline_ctor_begin 2994255465.460"
+     ],
+     [
+      144.287,
+      "[trace] pipe_cuda_begin 2994255465.468"
+     ],
+     [
+      144.287,
+      "[trace] pipe_cuda_set_device 2994255465.470"
+     ],
+     [
+      144.288,
+      "[trace] pipe_streams_created 2994255465.492"
+     ],
+     [
+      144.458,
+      "[trace] sp_cuda_init_begin 2994255465.639"
+     ],
+     [
+      144.459,
+      "[trace] sp_cuda_init_end 2994255465.642"
+     ],
+     [
+      147.13,
+      "[trace] sp_runtime_created 2994255468.271"
+     ],
+     [
+      161.52,
+      "[trace] sp_enc_deserialized 2994255482.641"
+     ],
+     [
+      162.708,
+      "[trace] sp_enc_ctx 2994255483.846"
+     ],
+     [
+      162.715,
+      "[trace] sp_engines_loaded 2994255483.850"
+     ],
+     [
+      164.442,
+      "[trace] pipe_components 2994255485.574"
+     ],
+     [
+      164.906,
+      "[trace] pipe_buffers 2994255486.022"
+     ],
+     [
+      164.914,
+      "[trace] pipeline_ctor_end 2994255486.024"
+     ],
+     [
+      165.036,
+      "[trace] warmup_seq_built 2994255486.184"
+     ],
+     [
+      165.701,
+      "[stage+] seq2bit_encode 0.725921 ms"
+     ],
+     [
+      166.425,
+      "[stage+] orf_find_upload_d2h 0.328609 ms"
+     ],
+     [
+      166.435,
+      "[stage] n_filter 0.000124 ms"
+     ],
+     [
+      166.71,
+      "[stage+] canon.count 0.291641 ms"
+     ],
+     [
+      167.228,
+      "[stage+] canon.scatter 0.584356 ms"
+     ],
+     [
+      167.466,
+      "[stage+] canon.bucket_sort 0.226121 ms"
+     ],
+     [
+      167.856,
+      "[stage+] canon.decode 0.383283 ms"
+     ],
+     [
+      167.861,
+      "[stage+] canonical_sort 1.53668 ms"
+     ],
+     [
+      167.906,
+      "[stage+] sp_grouping 0.0339322 ms"
+     ],
+     [
+      167.91,
+      "[stage] sp_tokens host"
+     ],
+     [
+      176.972,
+      "[stage+] sp_prep_wait 0.120105 ms  sp_score 8.54845 ms  (1 units)"
+     ],
+     [
+      176.975,
+      "[stage+] score_single_pass_total 8.98933 ms"
+     ],
+     [
+      176.975,
+      "[stage] scores_to_predictions 0.045318 ms  (1639 preds / 3293 cand)"
+     ],
+     [
+      176.975,
+      "[trace] warmup_end 2994255498.137"
+     ],
+     [
+      176.976,
+      "[trace] prefetch_joined 2994255498.141"
+     ],
+     [
+      176.976,
+      "[trace] preclassify_end 2994255498.141"
+     ],
+     [
+      177.109,
+      "[trace] presize_end 2994255498.243"
+     ],
+     [
+      177.111,
+      "[trace] run_start 2994255498.245"
+     ],
+     [
+      177.111,
+      "[stage] clean_sequences 51.2416 ms"
+     ],
+     [
+      194.491,
+      "[stage+] seq2bit_encode 11.4119 ms"
+     ],
+     [
+      233.198,
+      "[stage+] canon.gpu_sort 21.4125 ms"
+     ],
+     [
+      235.882,
+      "[stage+] orf_find_upload_d2h 39.1505 ms"
+     ],
+     [
+      235.89,
+      "[stage] n_filter 0.000195 ms"
+     ],
+     [
+      249.656,
+      "[stage+] canon.copy 13.8569 ms"
+     ],
+     [
+      249.67,
+      "[stage+] canonical_sort 13.91 ms"
+     ],
+     [
+      273.476,
+      "[stage+] sp_grouping 8.41771 ms"
+     ],
+     [
+      273.626,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      5743.32,
+      "[stage+] sp_prep_wait 0.0967689 ms  sp_score 5464.14 ms  (157 units)"
+     ],
+     [
+      5743.332,
+      "[stage+] score_single_pass_total 5478.15 ms"
+     ],
+     [
+      5748.154,
+      "[stage] scores_to_predictions 4.81441 ms  (partial-gene stream: join 4.74629 ms, tail 0.0627422 ms [rerank 0.0418496, partial 4.00543e-05], worker 310.674 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      5778.44,
+      "[trace] run_end 2994261099.561"
+     ],
+     [
+      5778.446,
+      "[run] load_ms 32.786"
+     ],
+     [
+      5778.447,
+      "[run] run_ms 5601.326"
+     ],
+     [
+      5778.447,
+      "[pp] post_processing_ms 7.737"
+     ],
+     [
+      5778.447,
+      "[partial] open3_enum_ms 3.690"
+     ],
+     [
+      5778.448,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      5778.449,
+      "[partial] stream_worker_ms 310.674"
+     ],
+     [
+      5778.449,
+      "[partial] stream_join_ms 4.746"
+     ],
+     [
+      5778.449,
+      "[partial] stream_tail_ms 0.063"
+     ],
+     [
+      5778.45,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      5778.45,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      5778.451,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      5778.451,
+      "[partial] split_ms 10.441"
+     ],
+     [
+      5778.451,
+      "[partial] contigs_wall_ms 221.705"
+     ],
+     [
+      5778.452,
+      "[partial] feat_wall_ms 99.704"
+     ],
+     [
+      5778.452,
+      "[partial] gbm_wall_ms 0.492"
+     ],
+     [
+      5778.452,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      5778.454,
+      "[partial] call_wall_ms 121.470"
+     ],
+     [
+      5778.454,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      5778.454,
+      "[partial] cpu_prep_ms 73.568"
+     ],
+     [
+      5778.455,
+      "[partial] cpu_groups_ms 50.731"
+     ],
+     [
+      5778.455,
+      "[partial] cpu_feat5_ms 198.861"
+     ],
+     [
+      5778.455,
+      "[partial] cpu_feat3_ms 99.887"
+     ],
+     [
+      5778.456,
+      "[partial] cpu_full_ms 6.465"
+     ],
+     [
+      5778.456,
+      "[partial] cpu_gbm_ms 669.359"
+     ],
+     [
+      5778.456,
+      "[partial] cpu_call_ms 213.425"
+     ],
+     [
+      5778.457,
+      "[partial] cpu_v0_ms 223.617"
+     ],
+     [
+      5778.457,
+      "[partial] assemble_ms 7.726"
+     ],
+     [
+      5778.457,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      5778.458,
+      "[partial] total_ms 240.021"
+     ],
+     [
+      5778.458,
+      "[partial] counts contigs=36677 lock=2542 changed=31694 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=253738 calls_p5=23450 calls_p3=21674 calls_p53=857 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      5778.644,
+      "[trace] exit 2994261099.790"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "86.56 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.03 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "58",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 128.8
+   },
+   {
+    "spawn_ms": 2994266221.623,
+    "wall_ms": 5838.762,
+    "maxrss_mb": 1219.0,
+    "lines": [
+     [
+      2.992,
+      "[trace] main 2994266224.509"
+     ],
+     [
+      78.035,
+      "[trace] cuinit_end 2994266299.610"
+     ],
+     [
+      144.154,
+      "[trace] ctx_warm_end 2994266365.669"
+     ],
+     [
+      144.168,
+      "[trace] ctx_warm_joined 2994266365.778"
+     ],
+     [
+      144.173,
+      "[trace] pipeline_ctor_begin 2994266365.793"
+     ],
+     [
+      144.187,
+      "[trace] pipe_cuda_begin 2994266365.802"
+     ],
+     [
+      144.188,
+      "[trace] pipe_cuda_set_device 2994266365.806"
+     ],
+     [
+      144.295,
+      "[trace] pipe_streams_created 2994266365.828"
+     ],
+     [
+      144.454,
+      "[trace] sp_cuda_init_begin 2994266366.006"
+     ],
+     [
+      144.455,
+      "[trace] sp_cuda_init_end 2994266366.009"
+     ],
+     [
+      147.171,
+      "[trace] sp_runtime_created 2994266368.694"
+     ],
+     [
+      162.13,
+      "[trace] sp_enc_deserialized 2994266383.696"
+     ],
+     [
+      163.516,
+      "[trace] sp_enc_ctx 2994266385.013"
+     ],
+     [
+      163.524,
+      "[trace] sp_engines_loaded 2994266385.017"
+     ],
+     [
+      165.243,
+      "[trace] pipe_components 2994266386.774"
+     ],
+     [
+      165.654,
+      "[trace] pipe_buffers 2994266387.187"
+     ],
+     [
+      165.659,
+      "[trace] pipeline_ctor_end 2994266387.189"
+     ],
+     [
+      165.772,
+      "[trace] warmup_seq_built 2994266387.349"
+     ],
+     [
+      166.923,
+      "[stage+] seq2bit_encode 0.95948 ms"
+     ],
+     [
+      167.879,
+      "[stage+] orf_find_upload_d2h 0.535635 ms"
+     ],
+     [
+      167.88,
+      "[stage] n_filter 0.000191 ms"
+     ],
+     [
+      168.022,
+      "[stage+] canon.count 0.308382 ms"
+     ],
+     [
+      168.59,
+      "[stage+] canon.scatter 0.560743 ms"
+     ],
+     [
+      168.99,
+      "[stage+] canon.bucket_sort 0.394914 ms"
+     ],
+     [
+      169.327,
+      "[stage+] canon.decode 0.324003 ms"
+     ],
+     [
+      169.332,
+      "[stage+] canonical_sort 1.62688 ms"
+     ],
+     [
+      169.369,
+      "[stage+] sp_grouping 0.0262132 ms"
+     ],
+     [
+      169.371,
+      "[stage] sp_tokens host"
+     ],
+     [
+      180.026,
+      "[stage+] sp_prep_wait 0.000892162 ms  sp_score 10.2802 ms  (1 units)"
+     ],
+     [
+      180.033,
+      "[stage+] score_single_pass_total 10.598 ms"
+     ],
+     [
+      180.033,
+      "[stage] scores_to_predictions 0.048525 ms  (1639 preds / 3293 cand)"
+     ],
+     [
+      180.033,
+      "[trace] warmup_end 2994266401.614"
+     ],
+     [
+      180.033,
+      "[trace] prefetch_joined 2994266401.617"
+     ],
+     [
+      180.034,
+      "[trace] preclassify_end 2994266401.618"
+     ],
+     [
+      180.146,
+      "[trace] presize_end 2994266401.721"
+     ],
+     [
+      180.148,
+      "[trace] run_start 2994266401.722"
+     ],
+     [
+      180.148,
+      "[stage] clean_sequences 48.1442 ms"
+     ],
+     [
+      198.873,
+      "[stage+] seq2bit_encode 12.0176 ms"
+     ],
+     [
+      237.225,
+      "[stage+] canon.gpu_sort 19.8922 ms"
+     ],
+     [
+      239.67,
+      "[stage+] orf_find_upload_d2h 38.5622 ms"
+     ],
+     [
+      239.678,
+      "[stage] n_filter 0.000124 ms"
+     ],
+     [
+      257.615,
+      "[stage+] canon.copy 17.9538 ms"
+     ],
+     [
+      257.622,
+      "[stage+] canonical_sort 18.0059 ms"
+     ],
+     [
+      281.991,
+      "[stage+] sp_grouping 8.34957 ms"
+     ],
+     [
+      281.996,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      5789.755,
+      "[stage+] sp_prep_wait 0.114266 ms  sp_score 5502.01 ms  (157 units)"
+     ],
+     [
+      5789.761,
+      "[stage+] score_single_pass_total 5516.28 ms"
+     ],
+     [
+      5794.667,
+      "[stage] scores_to_predictions 4.93676 ms  (partial-gene stream: join 4.86166 ms, tail 0.0698328 ms [rerank 0.0466003, partial 4.48227e-05], worker 308.85 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      5837.863,
+      "[trace] run_end 2994272059.435"
+     ],
+     [
+      5837.874,
+      "[run] load_ms 35.931"
+     ],
+     [
+      5837.875,
+      "[run] run_ms 5657.721"
+     ],
+     [
+      5837.876,
+      "[pp] post_processing_ms 9.295"
+     ],
+     [
+      5837.878,
+      "[partial] open3_enum_ms 3.350"
+     ],
+     [
+      5837.88,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      5837.881,
+      "[partial] stream_worker_ms 308.850"
+     ],
+     [
+      5837.882,
+      "[partial] stream_join_ms 4.862"
+     ],
+     [
+      5837.883,
+      "[partial] stream_tail_ms 0.070"
+     ],
+     [
+      5837.884,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      5837.886,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      5837.887,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      5837.887,
+      "[partial] split_ms 11.170"
+     ],
+     [
+      5837.887,
+      "[partial] contigs_wall_ms 218.929"
+     ],
+     [
+      5837.892,
+      "[partial] feat_wall_ms 99.363"
+     ],
+     [
+      5837.892,
+      "[partial] gbm_wall_ms 0.466"
+     ],
+     [
+      5837.892,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      5837.894,
+      "[partial] call_wall_ms 119.064"
+     ],
+     [
+      5837.894,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      5837.899,
+      "[partial] cpu_prep_ms 74.438"
+     ],
+     [
+      5837.899,
+      "[partial] cpu_groups_ms 50.811"
+     ],
+     [
+      5837.9,
+      "[partial] cpu_feat5_ms 201.668"
+     ],
+     [
+      5837.9,
+      "[partial] cpu_feat3_ms 100.696"
+     ],
+     [
+      5837.9,
+      "[partial] cpu_full_ms 6.581"
+     ],
+     [
+      5837.9,
+      "[partial] cpu_gbm_ms 672.084"
+     ],
+     [
+      5837.9,
+      "[partial] cpu_call_ms 212.138"
+     ],
+     [
+      5837.901,
+      "[partial] cpu_v0_ms 224.877"
+     ],
+     [
+      5837.901,
+      "[partial] assemble_ms 9.282"
+     ],
+     [
+      5837.901,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      5837.902,
+      "[partial] total_ms 239.508"
+     ],
+     [
+      5837.902,
+      "[partial] counts contigs=36677 lock=2542 changed=31694 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=253738 calls_p5=23450 calls_p3=21674 calls_p53=857 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      5838.017,
+      "[trace] exit 2994272059.636"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "76.29 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "62",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 181.6
+   },
+   {
+    "spawn_ms": 2994279198.951,
+    "wall_ms": 5900.729,
+    "maxrss_mb": 1219.1,
+    "lines": [
+     [
+      1.708,
+      "[trace] main 2994279200.634"
+     ],
+     [
+      60.081,
+      "[trace] cuinit_end 2994279258.323"
+     ],
+     [
+      165.678,
+      "[trace] ctx_warm_end 2994279364.500"
+     ],
+     [
+      165.925,
+      "[trace] ctx_warm_joined 2994279364.778"
+     ],
+     [
+      165.927,
+      "[trace] pipeline_ctor_begin 2994279364.784"
+     ],
+     [
+      165.928,
+      "[trace] pipe_cuda_begin 2994279364.796"
+     ],
+     [
+      165.928,
+      "[trace] pipe_cuda_set_device 2994279364.799"
+     ],
+     [
+      165.928,
+      "[trace] pipe_streams_created 2994279364.824"
+     ],
+     [
+      166.077,
+      "[trace] sp_cuda_init_begin 2994279364.978"
+     ],
+     [
+      166.079,
+      "[trace] sp_cuda_init_end 2994279364.980"
+     ],
+     [
+      168.899,
+      "[trace] sp_runtime_created 2994279367.753"
+     ],
+     [
+      183.639,
+      "[trace] sp_enc_deserialized 2994279382.468"
+     ],
+     [
+      184.899,
+      "[trace] sp_enc_ctx 2994279383.758"
+     ],
+     [
+      184.906,
+      "[trace] sp_engines_loaded 2994279383.762"
+     ],
+     [
+      186.655,
+      "[trace] pipe_components 2994279385.492"
+     ],
+     [
+      187.118,
+      "[trace] pipe_buffers 2994279385.971"
+     ],
+     [
+      187.125,
+      "[trace] pipeline_ctor_end 2994279385.973"
+     ],
+     [
+      187.256,
+      "[trace] warmup_seq_built 2994279386.146"
+     ],
+     [
+      187.952,
+      "[stage+] seq2bit_encode 0.697048 ms"
+     ],
+     [
+      188.68,
+      "[stage+] orf_find_upload_d2h 0.32556 ms"
+     ],
+     [
+      188.689,
+      "[stage] n_filter 0.000247 ms"
+     ],
+     [
+      188.764,
+      "[stage+] canon.count 0.223504 ms"
+     ],
+     [
+      189.23,
+      "[stage+] canon.scatter 0.478783 ms"
+     ],
+     [
+      189.788,
+      "[stage+] canon.bucket_sort 0.55726 ms"
+     ],
+     [
+      190.237,
+      "[stage+] canon.decode 0.432593 ms"
+     ],
+     [
+      190.246,
+      "[stage+] canonical_sort 1.70915 ms"
+     ],
+     [
+      190.279,
+      "[stage+] sp_grouping 0.0292726 ms"
+     ],
+     [
+      190.281,
+      "[stage] sp_tokens host"
+     ],
+     [
+      200.52,
+      "[stage+] sp_prep_wait 0.000883102 ms  sp_score 9.95321 ms  (1 units)"
+     ],
+     [
+      200.523,
+      "[stage+] score_single_pass_total 10.2666 ms"
+     ],
+     [
+      200.569,
+      "[stage] scores_to_predictions 0.05244 ms  (1639 preds / 3293 cand)"
+     ],
+     [
+      200.575,
+      "[trace] warmup_end 2994279399.523"
+     ],
+     [
+      200.579,
+      "[trace] prefetch_joined 2994279399.527"
+     ],
+     [
+      200.581,
+      "[trace] preclassify_end 2994279399.528"
+     ],
+     [
+      200.679,
+      "[trace] presize_end 2994279399.628"
+     ],
+     [
+      200.68,
+      "[trace] run_start 2994279399.630"
+     ],
+     [
+      200.715,
+      "[stage] clean_sequences 53.7712 ms"
+     ],
+     [
+      217.372,
+      "[stage+] seq2bit_encode 9.92629 ms"
+     ],
+     [
+      252.703,
+      "[stage+] canon.gpu_sort 16.6274 ms"
+     ],
+     [
+      255.008,
+      "[stage+] orf_find_upload_d2h 35.5038 ms"
+     ],
+     [
+      255.012,
+      "[stage] n_filter 0.000116 ms"
+     ],
+     [
+      272.096,
+      "[stage+] canon.copy 17.0957 ms"
+     ],
+     [
+      272.11,
+      "[stage+] canonical_sort 17.1255 ms"
+     ],
+     [
+      301.846,
+      "[stage+] sp_grouping 9.07604 ms"
+     ],
+     [
+      302.017,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      5853.612,
+      "[stage+] sp_prep_wait 0.104353 ms  sp_score 5545.89 ms  (157 units)"
+     ],
+     [
+      5853.617,
+      "[stage+] score_single_pass_total 5560.89 ms"
+     ],
+     [
+      5858.75,
+      "[stage] scores_to_predictions 5.22116 ms  (partial-gene stream: join 5.13767 ms, tail 0.0793591 ms [rerank 0.035141, partial 3.48091e-05], worker 311.702 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      5900.205,
+      "[trace] run_end 2994285099.040"
+     ],
+     [
+      5900.215,
+      "[run] load_ms 34.847"
+     ],
+     [
+      5900.215,
+      "[run] run_ms 5699.417"
+     ],
+     [
+      5900.216,
+      "[pp] post_processing_ms 6.881"
+     ],
+     [
+      5900.216,
+      "[partial] open3_enum_ms 3.973"
+     ],
+     [
+      5900.217,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      5900.217,
+      "[partial] stream_worker_ms 311.702"
+     ],
+     [
+      5900.217,
+      "[partial] stream_join_ms 5.138"
+     ],
+     [
+      5900.217,
+      "[partial] stream_tail_ms 0.079"
+     ],
+     [
+      5900.218,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      5900.218,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      5900.219,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      5900.219,
+      "[partial] split_ms 10.692"
+     ],
+     [
+      5900.219,
+      "[partial] contigs_wall_ms 220.392"
+     ],
+     [
+      5900.219,
+      "[partial] feat_wall_ms 99.501"
+     ],
+     [
+      5900.22,
+      "[partial] gbm_wall_ms 0.446"
+     ],
+     [
+      5900.22,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      5900.221,
+      "[partial] call_wall_ms 120.413"
+     ],
+     [
+      5900.221,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      5900.221,
+      "[partial] cpu_prep_ms 74.847"
+     ],
+     [
+      5900.221,
+      "[partial] cpu_groups_ms 48.930"
+     ],
+     [
+      5900.221,
+      "[partial] cpu_feat5_ms 195.483"
+     ],
+     [
+      5900.222,
+      "[partial] cpu_feat3_ms 96.809"
+     ],
+     [
+      5900.222,
+      "[partial] cpu_full_ms 6.401"
+     ],
+     [
+      5900.227,
+      "[partial] cpu_gbm_ms 646.569"
+     ],
+     [
+      5900.227,
+      "[partial] cpu_call_ms 207.780"
+     ],
+     [
+      5900.228,
+      "[partial] cpu_v0_ms 217.139"
+     ],
+     [
+      5900.228,
+      "[partial] assemble_ms 6.864"
+     ],
+     [
+      5900.228,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      5900.229,
+      "[partial] total_ms 238.061"
+     ],
+     [
+      5900.229,
+      "[partial] counts contigs=36677 lock=2542 changed=31694 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=253738 calls_p5=23450 calls_p3=21674 calls_p53=857 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      5900.458,
+      "[trace] exit 2994285099.206"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "75.55 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "65",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 173.9
+   },
+   {
+    "spawn_ms": 2994292348.319,
+    "wall_ms": 5802.14,
+    "maxrss_mb": 1219.8,
+    "lines": [
+     [
+      2.985,
+      "[trace] main 2994292351.191"
+     ],
+     [
+      59.342,
+      "[trace] cuinit_end 2994292407.540"
+     ],
+     [
+      139.772,
+      "[trace] ctx_warm_end 2994292487.973"
+     ],
+     [
+      139.999,
+      "[trace] ctx_warm_joined 2994292488.226"
+     ],
+     [
+      140.001,
+      "[trace] pipeline_ctor_begin 2994292488.232"
+     ],
+     [
+      140.001,
+      "[trace] pipe_cuda_begin 2994292488.242"
+     ],
+     [
+      140.002,
+      "[trace] pipe_cuda_set_device 2994292488.249"
+     ],
+     [
+      140.002,
+      "[trace] pipe_streams_created 2994292488.272"
+     ],
+     [
+      140.189,
+      "[trace] sp_cuda_init_begin 2994292488.435"
+     ],
+     [
+      140.191,
+      "[trace] sp_cuda_init_end 2994292488.438"
+     ],
+     [
+      142.868,
+      "[trace] sp_runtime_created 2994292491.073"
+     ],
+     [
+      158.181,
+      "[trace] sp_enc_deserialized 2994292506.393"
+     ],
+     [
+      159.421,
+      "[trace] sp_enc_ctx 2994292507.644"
+     ],
+     [
+      159.425,
+      "[trace] sp_engines_loaded 2994292507.647"
+     ],
+     [
+      161.164,
+      "[trace] pipe_components 2994292509.386"
+     ],
+     [
+      161.595,
+      "[trace] pipe_buffers 2994292509.820"
+     ],
+     [
+      161.602,
+      "[trace] pipeline_ctor_end 2994292509.823"
+     ],
+     [
+      161.718,
+      "[trace] warmup_seq_built 2994292509.989"
+     ],
+     [
+      162.708,
+      "[stage+] seq2bit_encode 0.905689 ms"
+     ],
+     [
+      163.665,
+      "[stage+] orf_find_upload_d2h 0.530711 ms"
+     ],
+     [
+      163.667,
+      "[stage] n_filter 0.000324 ms"
+     ],
+     [
+      163.959,
+      "[stage+] canon.count 0.365763 ms"
+     ],
+     [
+      164.55,
+      "[stage+] canon.scatter 0.490443 ms"
+     ],
+     [
+      164.835,
+      "[stage+] canon.bucket_sort 0.189382 ms"
+     ],
+     [
+      165.3,
+      "[stage+] canon.decode 0.459642 ms"
+     ],
+     [
+      165.302,
+      "[stage+] canonical_sort 1.54014 ms"
+     ],
+     [
+      165.303,
+      "[stage+] sp_grouping 0.033762 ms"
+     ],
+     [
+      165.303,
+      "[stage] sp_tokens host"
+     ],
+     [
+      178.366,
+      "[stage+] sp_prep_wait 0.079042 ms  sp_score 12.7849 ms  (1 units)"
+     ],
+     [
+      178.37,
+      "[stage+] score_single_pass_total 13.1973 ms"
+     ],
+     [
+      178.48,
+      "[stage] scores_to_predictions 0.099988 ms  (1639 preds / 3293 cand)"
+     ],
+     [
+      178.481,
+      "[trace] warmup_end 2994292526.761"
+     ],
+     [
+      178.482,
+      "[trace] prefetch_joined 2994292526.766"
+     ],
+     [
+      178.483,
+      "[trace] preclassify_end 2994292526.768"
+     ],
+     [
+      178.672,
+      "[trace] presize_end 2994292526.951"
+     ],
+     [
+      178.674,
+      "[trace] run_start 2994292526.957"
+     ],
+     [
+      178.688,
+      "[stage] clean_sequences 53.7021 ms"
+     ],
+     [
+      199.873,
+      "[stage+] seq2bit_encode 10.2791 ms"
+     ],
+     [
+      243.486,
+      "[stage+] canon.gpu_sort 26.3025 ms"
+     ],
+     [
+      247.066,
+      "[stage+] orf_find_upload_d2h 45.0552 ms"
+     ],
+     [
+      247.069,
+      "[stage] n_filter 0.000161 ms"
+     ],
+     [
+      264.625,
+      "[stage+] canon.copy 17.4977 ms"
+     ],
+     [
+      264.638,
+      "[stage+] canonical_sort 17.5512 ms"
+     ],
+     [
+      290.533,
+      "[stage+] sp_grouping 9.78498 ms"
+     ],
+     [
+      290.793,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      5771.494,
+      "[stage+] sp_prep_wait 0.109281 ms  sp_score 5474.94 ms  (157 units)"
+     ],
+     [
+      5771.508,
+      "[stage+] score_single_pass_total 5490.67 ms"
+     ],
+     [
+      5775.882,
+      "[stage] scores_to_predictions 4.4739 ms  (partial-gene stream: join 4.40473 ms, tail 0.0629382 ms [rerank 0.040832, partial 4.29153e-05], worker 313.557 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      5801.566,
+      "[trace] run_end 2994298149.838"
+     ],
+     [
+      5801.577,
+      "[run] load_ms 38.726"
+     ],
+     [
+      5801.578,
+      "[run] run_ms 5622.888"
+     ],
+     [
+      5801.58,
+      "[pp] post_processing_ms 7.775"
+     ],
+     [
+      5801.581,
+      "[partial] open3_enum_ms 4.506"
+     ],
+     [
+      5801.583,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      5801.585,
+      "[partial] stream_worker_ms 313.557"
+     ],
+     [
+      5801.586,
+      "[partial] stream_join_ms 4.405"
+     ],
+     [
+      5801.587,
+      "[partial] stream_tail_ms 0.063"
+     ],
+     [
+      5801.587,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      5801.587,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      5801.588,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      5801.588,
+      "[partial] split_ms 12.158"
+     ],
+     [
+      5801.588,
+      "[partial] contigs_wall_ms 222.092"
+     ],
+     [
+      5801.589,
+      "[partial] feat_wall_ms 101.705"
+     ],
+     [
+      5801.589,
+      "[partial] gbm_wall_ms 0.519"
+     ],
+     [
+      5801.593,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      5801.594,
+      "[partial] call_wall_ms 119.829"
+     ],
+     [
+      5801.594,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      5801.595,
+      "[partial] cpu_prep_ms 74.997"
+     ],
+     [
+      5801.595,
+      "[partial] cpu_groups_ms 53.866"
+     ],
+     [
+      5801.595,
+      "[partial] cpu_feat5_ms 211.114"
+     ],
+     [
+      5801.596,
+      "[partial] cpu_feat3_ms 106.511"
+     ],
+     [
+      5801.596,
+      "[partial] cpu_full_ms 7.016"
+     ],
+     [
+      5801.596,
+      "[partial] cpu_gbm_ms 695.270"
+     ],
+     [
+      5801.596,
+      "[partial] cpu_call_ms 224.451"
+     ],
+     [
+      5801.597,
+      "[partial] cpu_v0_ms 238.324"
+     ],
+     [
+      5801.597,
+      "[partial] assemble_ms 7.745"
+     ],
+     [
+      5801.597,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      5801.598,
+      "[partial] total_ms 242.147"
+     ],
+     [
+      5801.598,
+      "[partial] counts contigs=36677 lock=2542 changed=31694 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=253738 calls_p5=23450 calls_p3=21674 calls_p53=857 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      5801.723,
+      "[trace] exit 2994298150.038"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "132.67 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "68",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 119.1
+   },
+   {
+    "spawn_ms": 2994299159.081,
+    "wall_ms": 5876.856,
+    "maxrss_mb": 1218.4,
+    "lines": [
+     [
+      1.743,
+      "[trace] main 2994299160.791"
+     ],
+     [
+      67.174,
+      "[trace] cuinit_end 2994299226.142"
+     ],
+     [
+      158.258,
+      "[trace] ctx_warm_end 2994299317.275"
+     ],
+     [
+      158.554,
+      "[trace] ctx_warm_joined 2994299317.527"
+     ],
+     [
+      158.556,
+      "[trace] pipeline_ctor_begin 2994299317.533"
+     ],
+     [
+      158.557,
+      "[trace] pipe_cuda_begin 2994299317.543"
+     ],
+     [
+      158.557,
+      "[trace] pipe_cuda_set_device 2994299317.547"
+     ],
+     [
+      158.558,
+      "[trace] pipe_streams_created 2994299317.572"
+     ],
+     [
+      158.662,
+      "[trace] sp_cuda_init_begin 2994299317.740"
+     ],
+     [
+      158.667,
+      "[trace] sp_cuda_init_end 2994299317.744"
+     ],
+     [
+      161.872,
+      "[trace] sp_runtime_created 2994299320.854"
+     ],
+     [
+      178.511,
+      "[trace] sp_enc_deserialized 2994299337.497"
+     ],
+     [
+      180.041,
+      "[trace] sp_enc_ctx 2994299339.007"
+     ],
+     [
+      180.045,
+      "[trace] sp_engines_loaded 2994299339.011"
+     ],
+     [
+      181.819,
+      "[trace] pipe_components 2994299340.788"
+     ],
+     [
+      182.293,
+      "[trace] pipe_buffers 2994299341.280"
+     ],
+     [
+      182.3,
+      "[trace] pipeline_ctor_end 2994299341.283"
+     ],
+     [
+      182.441,
+      "[trace] warmup_seq_built 2994299341.476"
+     ],
+     [
+      183.194,
+      "[stage+] seq2bit_encode 0.761246 ms"
+     ],
+     [
+      184.017,
+      "[stage+] orf_find_upload_d2h 0.359644 ms"
+     ],
+     [
+      184.026,
+      "[stage] n_filter 0.000118 ms"
+     ],
+     [
+      184.08,
+      "[stage+] canon.count 0.238937 ms"
+     ],
+     [
+      184.508,
+      "[stage+] canon.scatter 0.329463 ms"
+     ],
+     [
+      184.917,
+      "[stage+] canon.bucket_sort 0.40649 ms"
+     ],
+     [
+      185.183,
+      "[stage+] canon.decode 0.364338 ms"
+     ],
+     [
+      185.185,
+      "[stage+] canonical_sort 1.35816 ms"
+     ],
+     [
+      185.21,
+      "[stage+] sp_grouping 0.0190353 ms"
+     ],
+     [
+      185.553,
+      "[stage] sp_tokens host"
+     ],
+     [
+      194.816,
+      "[stage+] sp_prep_wait 0.0764923 ms  sp_score 9.01601 ms  (1 units)"
+     ],
+     [
+      194.818,
+      "[stage+] score_single_pass_total 9.62513 ms"
+     ],
+     [
+      194.868,
+      "[stage] scores_to_predictions 0.054683 ms  (1639 preds / 3293 cand)"
+     ],
+     [
+      194.874,
+      "[trace] warmup_end 2994299353.952"
+     ],
+     [
+      194.878,
+      "[trace] prefetch_joined 2994299353.956"
+     ],
+     [
+      194.878,
+      "[trace] preclassify_end 2994299353.957"
+     ],
+     [
+      194.984,
+      "[trace] presize_end 2994299354.061"
+     ],
+     [
+      194.984,
+      "[trace] run_start 2994299354.063"
+     ],
+     [
+      195.009,
+      "[stage] clean_sequences 53.6734 ms"
+     ],
+     [
+      211.407,
+      "[stage+] seq2bit_encode 9.90164 ms"
+     ],
+     [
+      249.563,
+      "[stage+] canon.gpu_sort 20.432 ms"
+     ],
+     [
+      253.906,
+      "[stage+] orf_find_upload_d2h 40.3245 ms"
+     ],
+     [
+      253.91,
+      "[stage] n_filter 0.000147 ms"
+     ],
+     [
+      268.135,
+      "[stage+] canon.copy 14.2043 ms"
+     ],
+     [
+      268.144,
+      "[stage+] canonical_sort 14.2315 ms"
+     ],
+     [
+      293.607,
+      "[stage+] sp_grouping 8.81482 ms"
+     ],
+     [
+      293.614,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      5833.634,
+      "[stage+] sp_prep_wait 0.0953836 ms  sp_score 5534.72 ms  (157 units)"
+     ],
+     [
+      5833.64,
+      "[stage+] score_single_pass_total 5548.95 ms"
+     ],
+     [
+      5839.028,
+      "[stage] scores_to_predictions 5.38575 ms  (partial-gene stream: join 5.33255 ms, tail 0.049613 ms [rerank 0.0343108, partial 2.71797e-05], worker 308.605 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      5876.318,
+      "[trace] run_end 2994305035.298"
+     ],
+     [
+      5876.324,
+      "[run] load_ms 36.531"
+     ],
+     [
+      5876.324,
+      "[run] run_ms 5681.243"
+     ],
+     [
+      5876.324,
+      "[pp] post_processing_ms 6.670"
+     ],
+     [
+      5876.325,
+      "[partial] open3_enum_ms 5.148"
+     ],
+     [
+      5876.325,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      5876.326,
+      "[partial] stream_worker_ms 308.605"
+     ],
+     [
+      5876.326,
+      "[partial] stream_join_ms 5.333"
+     ],
+     [
+      5876.326,
+      "[partial] stream_tail_ms 0.050"
+     ],
+     [
+      5876.326,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      5876.327,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      5876.327,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      5876.327,
+      "[partial] split_ms 9.876"
+     ],
+     [
+      5876.328,
+      "[partial] contigs_wall_ms 218.171"
+     ],
+     [
+      5876.328,
+      "[partial] feat_wall_ms 96.107"
+     ],
+     [
+      5876.328,
+      "[partial] gbm_wall_ms 0.469"
+     ],
+     [
+      5876.328,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      5876.329,
+      "[partial] call_wall_ms 121.560"
+     ],
+     [
+      5876.329,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      5876.329,
+      "[partial] cpu_prep_ms 74.758"
+     ],
+     [
+      5876.33,
+      "[partial] cpu_groups_ms 49.248"
+     ],
+     [
+      5876.33,
+      "[partial] cpu_feat5_ms 195.771"
+     ],
+     [
+      5876.33,
+      "[partial] cpu_feat3_ms 97.426"
+     ],
+     [
+      5876.33,
+      "[partial] cpu_full_ms 6.436"
+     ],
+     [
+      5876.331,
+      "[partial] cpu_gbm_ms 651.683"
+     ],
+     [
+      5876.335,
+      "[partial] cpu_call_ms 207.267"
+     ],
+     [
+      5876.335,
+      "[partial] cpu_v0_ms 215.473"
+     ],
+     [
+      5876.335,
+      "[partial] assemble_ms 6.660"
+     ],
+     [
+      5876.336,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      5876.336,
+      "[partial] total_ms 234.831"
+     ],
+     [
+      5876.337,
+      "[partial] counts contigs=36677 lock=2542 changed=31694 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=253738 calls_p5=23450 calls_p3=21674 calls_p53=857 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      5876.478,
+      "[trace] exit 2994305035.452"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "43.27 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "172.43 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "68",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 230.9
+   }
+  ],
+  "c048": [
+   {
+    "spawn_ms": 2994261335.751,
+    "wall_ms": 2631.817,
+    "maxrss_mb": 1195.7,
+    "lines": [
+     [
+      2.871,
+      "[trace] main 2994261338.540"
+     ],
+     [
+      66.558,
+      "[trace] cuinit_end 2994261402.180"
+     ],
+     [
+      168.759,
+      "[trace] ctx_warm_end 2994261504.379"
+     ],
+     [
+      168.941,
+      "[trace] ctx_warm_joined 2994261504.602"
+     ],
+     [
+      168.943,
+      "[trace] pipeline_ctor_begin 2994261504.613"
+     ],
+     [
+      168.944,
+      "[trace] pipe_cuda_begin 2994261504.621"
+     ],
+     [
+      168.944,
+      "[trace] pipe_cuda_set_device 2994261504.625"
+     ],
+     [
+      168.945,
+      "[trace] pipe_streams_created 2994261504.655"
+     ],
+     [
+      169.135,
+      "[trace] sp_cuda_init_begin 2994261504.881"
+     ],
+     [
+      169.136,
+      "[trace] sp_cuda_init_end 2994261504.885"
+     ],
+     [
+      172.755,
+      "[trace] sp_runtime_created 2994261508.410"
+     ],
+     [
+      190.381,
+      "[trace] sp_enc_deserialized 2994261526.014"
+     ],
+     [
+      192.216,
+      "[trace] sp_enc_ctx 2994261527.872"
+     ],
+     [
+      192.219,
+      "[trace] sp_engines_loaded 2994261527.878"
+     ],
+     [
+      193.529,
+      "[trace] pipe_components 2994261529.187"
+     ],
+     [
+      194.152,
+      "[trace] pipe_buffers 2994261529.800"
+     ],
+     [
+      194.158,
+      "[trace] pipeline_ctor_end 2994261529.803"
+     ],
+     [
+      194.261,
+      "[trace] warmup_seq_built 2994261529.933"
+     ],
+     [
+      195.014,
+      "[stage+] seq2bit_encode 0.797285 ms"
+     ],
+     [
+      195.893,
+      "[stage+] orf_find_upload_d2h 0.472272 ms"
+     ],
+     [
+      195.895,
+      "[stage] n_filter 0.000177 ms"
+     ],
+     [
+      196.167,
+      "[stage+] canon.count 0.272184 ms"
+     ],
+     [
+      196.41,
+      "[stage+] canon.scatter 0.241257 ms"
+     ],
+     [
+      196.706,
+      "[stage+] canon.bucket_sort 0.293192 ms"
+     ],
+     [
+      196.952,
+      "[stage+] canon.decode 0.243995 ms"
+     ],
+     [
+      196.953,
+      "[stage+] canonical_sort 1.06187 ms"
+     ],
+     [
+      196.977,
+      "[stage+] sp_grouping 0.0142608 ms"
+     ],
+     [
+      196.981,
+      "[stage] sp_tokens host"
+     ],
+     [
+      198.093,
+      "[stage+] sp_prep_wait 0.00281191 ms  sp_score 0.949764 ms  (1 units)"
+     ],
+     [
+      198.098,
+      "[stage+] score_single_pass_total 1.13117 ms"
+     ],
+     [
+      198.139,
+      "[stage] scores_to_predictions 0.041432 ms  (839 preds / 1714 cand)"
+     ],
+     [
+      198.147,
+      "[trace] warmup_end 2994261533.894"
+     ],
+     [
+      198.153,
+      "[trace] prefetch_joined 2994261533.900"
+     ],
+     [
+      198.154,
+      "[trace] preclassify_end 2994261533.902"
+     ],
+     [
+      198.279,
+      "[trace] presize_end 2994261534.025"
+     ],
+     [
+      198.281,
+      "[trace] run_start 2994261534.028"
+     ],
+     [
+      198.316,
+      "[stage] clean_sequences 65.6733 ms"
+     ],
+     [
+      218.878,
+      "[stage+] seq2bit_encode 10.2037 ms"
+     ],
+     [
+      261.186,
+      "[stage+] canon.gpu_sort 18.3976 ms"
+     ],
+     [
+      264.261,
+      "[stage+] orf_find_upload_d2h 43.1741 ms"
+     ],
+     [
+      264.266,
+      "[stage] n_filter 0.000475 ms"
+     ],
+     [
+      281.977,
+      "[stage+] canon.copy 17.6836 ms"
+     ],
+     [
+      281.999,
+      "[stage+] canonical_sort 17.7114 ms"
+     ],
+     [
+      311.094,
+      "[stage+] sp_grouping 9.71787 ms"
+     ],
+     [
+      311.305,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      2590.396,
+      "[stage+] sp_prep_wait 0.91571 ms  sp_score 2273.96 ms  (157 units)"
+     ],
+     [
+      2590.406,
+      "[stage+] score_single_pass_total 2289.05 ms"
+     ],
+     [
+      2593.21,
+      "[stage] scores_to_predictions 2.79865 ms  (partial-gene stream: join 2.73765 ms, tail 0.056942 ms [rerank 0.041327, partial 2.86102e-05], worker 331.547 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      2630.725,
+      "[trace] run_end 2994263966.441"
+     ],
+     [
+      2630.734,
+      "[run] load_ms 29.419"
+     ],
+     [
+      2630.734,
+      "[run] run_ms 2432.423"
+     ],
+     [
+      2630.741,
+      "[pp] post_processing_ms 6.562"
+     ],
+     [
+      2630.741,
+      "[partial] open3_enum_ms 3.999"
+     ],
+     [
+      2630.742,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      2630.743,
+      "[partial] stream_worker_ms 331.547"
+     ],
+     [
+      2630.744,
+      "[partial] stream_join_ms 2.738"
+     ],
+     [
+      2630.744,
+      "[partial] stream_tail_ms 0.057"
+     ],
+     [
+      2630.745,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      2630.745,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      2630.746,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      2630.746,
+      "[partial] split_ms 10.083"
+     ],
+     [
+      2630.747,
+      "[partial] contigs_wall_ms 241.909"
+     ],
+     [
+      2630.747,
+      "[partial] feat_wall_ms 97.025"
+     ],
+     [
+      2630.748,
+      "[partial] gbm_wall_ms 0.479"
+     ],
+     [
+      2630.748,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      2630.75,
+      "[partial] call_wall_ms 144.366"
+     ],
+     [
+      2630.75,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      2630.751,
+      "[partial] cpu_prep_ms 71.957"
+     ],
+     [
+      2630.751,
+      "[partial] cpu_groups_ms 47.623"
+     ],
+     [
+      2630.752,
+      "[partial] cpu_feat5_ms 185.423"
+     ],
+     [
+      2630.752,
+      "[partial] cpu_feat3_ms 94.527"
+     ],
+     [
+      2630.753,
+      "[partial] cpu_full_ms 6.163"
+     ],
+     [
+      2630.753,
+      "[partial] cpu_gbm_ms 951.861"
+     ],
+     [
+      2630.753,
+      "[partial] cpu_call_ms 201.179"
+     ],
+     [
+      2630.754,
+      "[partial] cpu_v0_ms 212.184"
+     ],
+     [
+      2630.754,
+      "[partial] assemble_ms 6.551"
+     ],
+     [
+      2630.755,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      2630.756,
+      "[partial] total_ms 258.685"
+     ],
+     [
+      2630.757,
+      "[partial] counts contigs=36677 lock=2542 changed=31583 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=252521 calls_p5=23450 calls_p3=21261 calls_p53=866 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      2631.0,
+      "[trace] exit 2994263966.737"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "34.57 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "167.09 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2310 MHz",
+     "temperature.gpu": "60",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 187.1
+   },
+   {
+    "spawn_ms": 2994274390.801,
+    "wall_ms": 2652.747,
+    "maxrss_mb": 1195.4,
+    "lines": [
+     [
+      1.771,
+      "[trace] main 2994274392.507"
+     ],
+     [
+      53.169,
+      "[trace] cuinit_end 2994274443.932"
+     ],
+     [
+      147.272,
+      "[trace] ctx_warm_end 2994274537.956"
+     ],
+     [
+      147.504,
+      "[trace] ctx_warm_joined 2994274538.194"
+     ],
+     [
+      147.506,
+      "[trace] pipeline_ctor_begin 2994274538.203"
+     ],
+     [
+      147.506,
+      "[trace] pipe_cuda_begin 2994274538.208"
+     ],
+     [
+      147.506,
+      "[trace] pipe_cuda_set_device 2994274538.211"
+     ],
+     [
+      147.507,
+      "[trace] pipe_streams_created 2994274538.233"
+     ],
+     [
+      147.656,
+      "[trace] sp_cuda_init_begin 2994274538.388"
+     ],
+     [
+      147.658,
+      "[trace] sp_cuda_init_end 2994274538.391"
+     ],
+     [
+      150.306,
+      "[trace] sp_runtime_created 2994274541.063"
+     ],
+     [
+      164.569,
+      "[trace] sp_enc_deserialized 2994274555.306"
+     ],
+     [
+      165.847,
+      "[trace] sp_enc_ctx 2994274556.550"
+     ],
+     [
+      165.854,
+      "[trace] sp_engines_loaded 2994274556.553"
+     ],
+     [
+      166.811,
+      "[trace] pipe_components 2994274557.517"
+     ],
+     [
+      167.217,
+      "[trace] pipe_buffers 2994274557.916"
+     ],
+     [
+      167.218,
+      "[trace] pipeline_ctor_end 2994274557.918"
+     ],
+     [
+      167.22,
+      "[trace] warmup_seq_built 2994274558.006"
+     ],
+     [
+      168.376,
+      "[stage+] seq2bit_encode 1.02296 ms"
+     ],
+     [
+      169.352,
+      "[stage+] orf_find_upload_d2h 0.588544 ms"
+     ],
+     [
+      169.354,
+      "[stage] n_filter 0.000192 ms"
+     ],
+     [
+      169.953,
+      "[stage+] canon.count 0.394077 ms"
+     ],
+     [
+      170.223,
+      "[stage+] canon.scatter 0.436617 ms"
+     ],
+     [
+      170.669,
+      "[stage+] canon.bucket_sort 0.44659 ms"
+     ],
+     [
+      171.075,
+      "[stage+] canon.decode 0.398604 ms"
+     ],
+     [
+      171.079,
+      "[stage+] canonical_sort 1.71825 ms"
+     ],
+     [
+      171.103,
+      "[stage+] sp_grouping 0.0133939 ms"
+     ],
+     [
+      171.105,
+      "[stage] sp_tokens host"
+     ],
+     [
+      172.506,
+      "[stage+] sp_prep_wait 0.000844955 ms  sp_score 1.18584 ms  (1 units)"
+     ],
+     [
+      172.512,
+      "[stage+] score_single_pass_total 1.42195 ms"
+     ],
+     [
+      172.562,
+      "[stage] scores_to_predictions 0.046277 ms  (839 preds / 1714 cand)"
+     ],
+     [
+      172.571,
+      "[trace] warmup_end 2994274563.367"
+     ],
+     [
+      172.589,
+      "[trace] prefetch_joined 2994274563.385"
+     ],
+     [
+      172.59,
+      "[trace] preclassify_end 2994274563.388"
+     ],
+     [
+      172.767,
+      "[trace] presize_end 2994274563.563"
+     ],
+     [
+      172.767,
+      "[trace] run_start 2994274563.566"
+     ],
+     [
+      172.799,
+      "[stage] clean_sequences 53.5236 ms"
+     ],
+     [
+      195.036,
+      "[stage+] seq2bit_encode 12.2602 ms"
+     ],
+     [
+      233.902,
+      "[stage+] canon.gpu_sort 20.8862 ms"
+     ],
+     [
+      236.194,
+      "[stage+] orf_find_upload_d2h 38.973 ms"
+     ],
+     [
+      236.199,
+      "[stage] n_filter 0.000163 ms"
+     ],
+     [
+      252.583,
+      "[stage+] canon.copy 16.308 ms"
+     ],
+     [
+      252.591,
+      "[stage+] canonical_sort 16.3407 ms"
+     ],
+     [
+      277.835,
+      "[stage+] sp_grouping 8.47534 ms"
+     ],
+     [
+      277.842,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      2610.171,
+      "[stage+] sp_prep_wait 0.144897 ms  sp_score 2328.38 ms  (157 units)"
+     ],
+     [
+      2610.177,
+      "[stage+] score_single_pass_total 2340.97 ms"
+     ],
+     [
+      2613.009,
+      "[stage] scores_to_predictions 2.84086 ms  (partial-gene stream: join 2.7828 ms, tail 0.0544262 ms [rerank 0.0296469, partial 2.90871e-05], worker 333.38 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      2651.648,
+      "[trace] run_end 2994277042.398"
+     ],
+     [
+      2651.663,
+      "[run] load_ms 25.367"
+     ],
+     [
+      2651.664,
+      "[run] run_ms 2478.845"
+     ],
+     [
+      2651.664,
+      "[pp] post_processing_ms 5.113"
+     ],
+     [
+      2651.665,
+      "[partial] open3_enum_ms 3.367"
+     ],
+     [
+      2651.666,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      2651.666,
+      "[partial] stream_worker_ms 333.380"
+     ],
+     [
+      2651.667,
+      "[partial] stream_join_ms 2.783"
+     ],
+     [
+      2651.674,
+      "[partial] stream_tail_ms 0.054"
+     ],
+     [
+      2651.674,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      2651.675,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      2651.676,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      2651.676,
+      "[partial] split_ms 11.449"
+     ],
+     [
+      2651.677,
+      "[partial] contigs_wall_ms 240.681"
+     ],
+     [
+      2651.677,
+      "[partial] feat_wall_ms 94.921"
+     ],
+     [
+      2651.677,
+      "[partial] gbm_wall_ms 0.461"
+     ],
+     [
+      2651.678,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      2651.679,
+      "[partial] call_wall_ms 145.266"
+     ],
+     [
+      2651.68,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      2651.68,
+      "[partial] cpu_prep_ms 74.348"
+     ],
+     [
+      2651.68,
+      "[partial] cpu_groups_ms 48.468"
+     ],
+     [
+      2651.681,
+      "[partial] cpu_feat5_ms 190.113"
+     ],
+     [
+      2651.681,
+      "[partial] cpu_feat3_ms 96.248"
+     ],
+     [
+      2651.681,
+      "[partial] cpu_full_ms 6.129"
+     ],
+     [
+      2651.682,
+      "[partial] cpu_gbm_ms 967.070"
+     ],
+     [
+      2651.682,
+      "[partial] cpu_call_ms 205.225"
+     ],
+     [
+      2651.682,
+      "[partial] cpu_v0_ms 214.358"
+     ],
+     [
+      2651.683,
+      "[partial] assemble_ms 5.102"
+     ],
+     [
+      2651.683,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      2651.684,
+      "[partial] total_ms 257.345"
+     ],
+     [
+      2651.685,
+      "[partial] counts contigs=36677 lock=2542 changed=31583 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=252521 calls_p5=23450 calls_p3=21261 calls_p53=866 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      2651.894,
+      "[trace] exit 2994277042.688"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "93.04 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "64",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 182.6
+   },
+   {
+    "spawn_ms": 2994285348.151,
+    "wall_ms": 2663.346,
+    "maxrss_mb": 1195.0,
+    "lines": [
+     [
+      2.884,
+      "[trace] main 2994285350.958"
+     ],
+     [
+      74.003,
+      "[trace] cuinit_end 2994285420.530"
+     ],
+     [
+      157.328,
+      "[trace] ctx_warm_end 2994285505.365"
+     ],
+     [
+      157.484,
+      "[trace] ctx_warm_joined 2994285505.533"
+     ],
+     [
+      157.486,
+      "[trace] pipeline_ctor_begin 2994285505.546"
+     ],
+     [
+      157.487,
+      "[trace] pipe_cuda_begin 2994285505.554"
+     ],
+     [
+      157.488,
+      "[trace] pipe_cuda_set_device 2994285505.558"
+     ],
+     [
+      157.488,
+      "[trace] pipe_streams_created 2994285505.591"
+     ],
+     [
+      157.665,
+      "[trace] sp_cuda_init_begin 2994285505.810"
+     ],
+     [
+      157.67,
+      "[trace] sp_cuda_init_end 2994285505.817"
+     ],
+     [
+      161.549,
+      "[trace] sp_runtime_created 2994285509.649"
+     ],
+     [
+      183.589,
+      "[trace] sp_enc_deserialized 2994285531.619"
+     ],
+     [
+      185.487,
+      "[trace] sp_enc_ctx 2994285533.541"
+     ],
+     [
+      185.49,
+      "[trace] sp_engines_loaded 2994285533.548"
+     ],
+     [
+      187.042,
+      "[trace] pipe_components 2994285535.083"
+     ],
+     [
+      187.619,
+      "[trace] pipe_buffers 2994285535.673"
+     ],
+     [
+      187.624,
+      "[trace] pipeline_ctor_end 2994285535.677"
+     ],
+     [
+      187.712,
+      "[trace] warmup_seq_built 2994285535.810"
+     ],
+     [
+      188.573,
+      "[stage+] seq2bit_encode 0.87251 ms"
+     ],
+     [
+      189.602,
+      "[stage+] orf_find_upload_d2h 0.471989 ms"
+     ],
+     [
+      189.612,
+      "[stage] n_filter 0.00017 ms"
+     ],
+     [
+      189.651,
+      "[stage+] canon.count 0.178323 ms"
+     ],
+     [
+      189.916,
+      "[stage+] canon.scatter 0.248394 ms"
+     ],
+     [
+      190.302,
+      "[stage+] canon.bucket_sort 0.368246 ms"
+     ],
+     [
+      190.536,
+      "[stage+] canon.decode 0.236228 ms"
+     ],
+     [
+      190.539,
+      "[stage+] canonical_sort 1.06707 ms"
+     ],
+     [
+      190.567,
+      "[stage+] sp_grouping 0.0184302 ms"
+     ],
+     [
+      190.57,
+      "[stage] sp_tokens host"
+     ],
+     [
+      191.823,
+      "[stage+] sp_prep_wait 0.00116682 ms  sp_score 0.903084 ms  (1 units)"
+     ],
+     [
+      191.825,
+      "[stage+] score_single_pass_total 1.18958 ms"
+     ],
+     [
+      191.825,
+      "[stage] scores_to_predictions 0.032476 ms  (839 preds / 1714 cand)"
+     ],
+     [
+      191.826,
+      "[trace] warmup_end 2994285539.922"
+     ],
+     [
+      191.826,
+      "[trace] prefetch_joined 2994285539.941"
+     ],
+     [
+      191.827,
+      "[trace] preclassify_end 2994285539.942"
+     ],
+     [
+      191.995,
+      "[trace] presize_end 2994285540.051"
+     ],
+     [
+      191.996,
+      "[trace] run_start 2994285540.053"
+     ],
+     [
+      191.997,
+      "[stage] clean_sequences 54.016 ms"
+     ],
+     [
+      214.784,
+      "[stage+] seq2bit_encode 12.8972 ms"
+     ],
+     [
+      251.674,
+      "[stage+] canon.gpu_sort 17.1763 ms"
+     ],
+     [
+      254.069,
+      "[stage+] orf_find_upload_d2h 33.4409 ms"
+     ],
+     [
+      254.078,
+      "[stage] n_filter 0.000226 ms"
+     ],
+     [
+      271.549,
+      "[stage+] canon.copy 17.5175 ms"
+     ],
+     [
+      271.556,
+      "[stage+] canonical_sort 17.5693 ms"
+     ],
+     [
+      297.874,
+      "[stage+] sp_grouping 8.7758 ms"
+     ],
+     [
+      298.035,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      2621.052,
+      "[stage+] sp_prep_wait 0.705145 ms  sp_score 2318.59 ms  (157 units)"
+     ],
+     [
+      2621.058,
+      "[stage+] score_single_pass_total 2332.07 ms"
+     ],
+     [
+      2625.76,
+      "[stage] scores_to_predictions 4.67868 ms  (partial-gene stream: join 4.61629 ms, tail 0.0589499 ms [rerank 0.030304, partial 2.81334e-05], worker 340.031 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      2662.631,
+      "[trace] run_end 2994288010.734"
+     ],
+     [
+      2662.642,
+      "[run] load_ms 34.513"
+     ],
+     [
+      2662.644,
+      "[run] run_ms 2470.690"
+     ],
+     [
+      2662.645,
+      "[pp] post_processing_ms 7.146"
+     ],
+     [
+      2662.646,
+      "[partial] open3_enum_ms 3.351"
+     ],
+     [
+      2662.648,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      2662.649,
+      "[partial] stream_worker_ms 340.031"
+     ],
+     [
+      2662.649,
+      "[partial] stream_join_ms 4.616"
+     ],
+     [
+      2662.65,
+      "[partial] stream_tail_ms 0.059"
+     ],
+     [
+      2662.65,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      2662.65,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      2662.656,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      2662.657,
+      "[partial] split_ms 10.476"
+     ],
+     [
+      2662.657,
+      "[partial] contigs_wall_ms 248.605"
+     ],
+     [
+      2662.663,
+      "[partial] feat_wall_ms 101.322"
+     ],
+     [
+      2662.664,
+      "[partial] gbm_wall_ms 0.458"
+     ],
+     [
+      2662.669,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      2662.67,
+      "[partial] call_wall_ms 146.788"
+     ],
+     [
+      2662.671,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      2662.671,
+      "[partial] cpu_prep_ms 74.743"
+     ],
+     [
+      2662.671,
+      "[partial] cpu_groups_ms 48.217"
+     ],
+     [
+      2662.671,
+      "[partial] cpu_feat5_ms 186.361"
+     ],
+     [
+      2662.672,
+      "[partial] cpu_feat3_ms 95.407"
+     ],
+     [
+      2662.672,
+      "[partial] cpu_full_ms 6.193"
+     ],
+     [
+      2662.672,
+      "[partial] cpu_gbm_ms 959.225"
+     ],
+     [
+      2662.673,
+      "[partial] cpu_call_ms 204.221"
+     ],
+     [
+      2662.673,
+      "[partial] cpu_v0_ms 216.385"
+     ],
+     [
+      2662.673,
+      "[partial] assemble_ms 7.109"
+     ],
+     [
+      2662.674,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      2662.675,
+      "[partial] total_ms 266.359"
+     ],
+     [
+      2662.675,
+      "[partial] counts contigs=36677 lock=2542 changed=31583 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=252521 calls_p5=23450 calls_p3=21261 calls_p53=866 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      2662.817,
+      "[trace] exit 2994288010.963"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "42.82 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "157.82 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "67",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 197.9
+   },
+   {
+    "spawn_ms": 2994289487.917,
+    "wall_ms": 2650.686,
+    "maxrss_mb": 1194.9,
+    "lines": [
+     [
+      3.006,
+      "[trace] main 2994289490.810"
+     ],
+     [
+      55.669,
+      "[trace] cuinit_end 2994289543.474"
+     ],
+     [
+      138.444,
+      "[trace] ctx_warm_end 2994289626.252"
+     ],
+     [
+      138.659,
+      "[trace] ctx_warm_joined 2994289626.488"
+     ],
+     [
+      138.661,
+      "[trace] pipeline_ctor_begin 2994289626.500"
+     ],
+     [
+      138.661,
+      "[trace] pipe_cuda_begin 2994289626.506"
+     ],
+     [
+      138.662,
+      "[trace] pipe_cuda_set_device 2994289626.509"
+     ],
+     [
+      138.662,
+      "[trace] pipe_streams_created 2994289626.531"
+     ],
+     [
+      138.851,
+      "[trace] sp_cuda_init_begin 2994289626.717"
+     ],
+     [
+      138.852,
+      "[trace] sp_cuda_init_end 2994289626.720"
+     ],
+     [
+      141.592,
+      "[trace] sp_runtime_created 2994289629.416"
+     ],
+     [
+      155.78,
+      "[trace] sp_enc_deserialized 2994289643.598"
+     ],
+     [
+      157.081,
+      "[trace] sp_enc_ctx 2994289644.903"
+     ],
+     [
+      157.088,
+      "[trace] sp_engines_loaded 2994289644.907"
+     ],
+     [
+      158.08,
+      "[trace] pipe_components 2994289645.901"
+     ],
+     [
+      158.499,
+      "[trace] pipe_buffers 2994289646.331"
+     ],
+     [
+      158.507,
+      "[trace] pipeline_ctor_end 2994289646.333"
+     ],
+     [
+      158.517,
+      "[trace] warmup_seq_built 2994289646.417"
+     ],
+     [
+      159.534,
+      "[stage+] seq2bit_encode 0.883267 ms"
+     ],
+     [
+      160.254,
+      "[stage+] orf_find_upload_d2h 0.338827 ms"
+     ],
+     [
+      160.263,
+      "[stage] n_filter 0.000125 ms"
+     ],
+     [
+      160.34,
+      "[stage+] canon.count 0.289937 ms"
+     ],
+     [
+      160.763,
+      "[stage+] canon.scatter 0.411772 ms"
+     ],
+     [
+      161.23,
+      "[stage+] canon.bucket_sort 0.466873 ms"
+     ],
+     [
+      161.664,
+      "[stage+] canon.decode 0.435014 ms"
+     ],
+     [
+      161.665,
+      "[stage+] canonical_sort 1.62385 ms"
+     ],
+     [
+      161.683,
+      "[stage+] sp_grouping 0.00966311 ms"
+     ],
+     [
+      161.948,
+      "[stage] sp_tokens host"
+     ],
+     [
+      162.845,
+      "[stage+] sp_prep_wait 0.0183821 ms  sp_score 0.738759 ms  (1 units)"
+     ],
+     [
+      162.846,
+      "[stage+] score_single_pass_total 1.16948 ms"
+     ],
+     [
+      162.878,
+      "[stage] scores_to_predictions 0.028262 ms  (839 preds / 1714 cand)"
+     ],
+     [
+      162.882,
+      "[trace] warmup_end 2994289650.791"
+     ],
+     [
+      162.883,
+      "[trace] prefetch_joined 2994289650.794"
+     ],
+     [
+      162.885,
+      "[trace] preclassify_end 2994289650.795"
+     ],
+     [
+      162.973,
+      "[trace] presize_end 2994289650.888"
+     ],
+     [
+      162.974,
+      "[trace] run_start 2994289650.890"
+     ],
+     [
+      162.997,
+      "[stage] clean_sequences 49.138 ms"
+     ],
+     [
+      183.951,
+      "[stage+] seq2bit_encode 11.6403 ms"
+     ],
+     [
+      222.605,
+      "[stage+] canon.gpu_sort 21.0968 ms"
+     ],
+     [
+      225.733,
+      "[stage+] orf_find_upload_d2h 39.5111 ms"
+     ],
+     [
+      225.738,
+      "[stage] n_filter 0.000182 ms"
+     ],
+     [
+      241.858,
+      "[stage+] canon.copy 16.1406 ms"
+     ],
+     [
+      241.878,
+      "[stage+] canonical_sort 16.1941 ms"
+     ],
+     [
+      268.291,
+      "[stage+] sp_grouping 8.86465 ms"
+     ],
+     [
+      268.3,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      2609.463,
+      "[stage+] sp_prep_wait 0.751461 ms  sp_score 2336.98 ms  (157 units)"
+     ],
+     [
+      2609.472,
+      "[stage+] score_single_pass_total 2350.1 ms"
+     ],
+     [
+      2614.755,
+      "[stage] scores_to_predictions 5.38932 ms  (partial-gene stream: join 5.3377 ms, tail 0.04843 ms [rerank 0.0325398, partial 2.81334e-05], worker 332.428 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      2649.544,
+      "[trace] run_end 2994292137.422"
+     ],
+     [
+      2649.554,
+      "[run] load_ms 24.393"
+     ],
+     [
+      2649.554,
+      "[run] run_ms 2486.544"
+     ],
+     [
+      2649.561,
+      "[pp] post_processing_ms 5.816"
+     ],
+     [
+      2649.562,
+      "[partial] open3_enum_ms 3.993"
+     ],
+     [
+      2649.563,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      2649.564,
+      "[partial] stream_worker_ms 332.428"
+     ],
+     [
+      2649.564,
+      "[partial] stream_join_ms 5.338"
+     ],
+     [
+      2649.565,
+      "[partial] stream_tail_ms 0.048"
+     ],
+     [
+      2649.565,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      2649.566,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      2649.567,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      2649.567,
+      "[partial] split_ms 10.300"
+     ],
+     [
+      2649.568,
+      "[partial] contigs_wall_ms 243.577"
+     ],
+     [
+      2649.568,
+      "[partial] feat_wall_ms 98.884"
+     ],
+     [
+      2649.568,
+      "[partial] gbm_wall_ms 0.470"
+     ],
+     [
+      2649.569,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      2649.57,
+      "[partial] call_wall_ms 144.184"
+     ],
+     [
+      2649.571,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      2649.571,
+      "[partial] cpu_prep_ms 74.647"
+     ],
+     [
+      2649.571,
+      "[partial] cpu_groups_ms 47.711"
+     ],
+     [
+      2649.572,
+      "[partial] cpu_feat5_ms 187.067"
+     ],
+     [
+      2649.572,
+      "[partial] cpu_feat3_ms 94.811"
+     ],
+     [
+      2649.573,
+      "[partial] cpu_full_ms 6.109"
+     ],
+     [
+      2649.573,
+      "[partial] cpu_gbm_ms 958.406"
+     ],
+     [
+      2649.573,
+      "[partial] cpu_call_ms 203.132"
+     ],
+     [
+      2649.574,
+      "[partial] cpu_v0_ms 212.319"
+     ],
+     [
+      2649.574,
+      "[partial] assemble_ms 5.806"
+     ],
+     [
+      2649.574,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      2649.575,
+      "[partial] total_ms 259.802"
+     ],
+     [
+      2649.576,
+      "[partial] counts contigs=36677 lock=2542 changed=31583 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=252521 calls_p5=23450 calls_p3=21261 calls_p53=866 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      2649.8,
+      "[trace] exit 2994292137.711"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "118.12 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "68",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 178.2
+   },
+   {
+    "spawn_ms": 2994305249.526,
+    "wall_ms": 2670.72,
+    "maxrss_mb": 1196.5,
+    "lines": [
+     [
+      2.973,
+      "[trace] main 2994305252.411"
+     ],
+     [
+      60.759,
+      "[trace] cuinit_end 2994305310.174"
+     ],
+     [
+      148.136,
+      "[trace] ctx_warm_end 2994305397.539"
+     ],
+     [
+      148.364,
+      "[trace] ctx_warm_joined 2994305397.793"
+     ],
+     [
+      148.366,
+      "[trace] pipeline_ctor_begin 2994305397.805"
+     ],
+     [
+      148.367,
+      "[trace] pipe_cuda_begin 2994305397.813"
+     ],
+     [
+      148.368,
+      "[trace] pipe_cuda_set_device 2994305397.817"
+     ],
+     [
+      148.368,
+      "[trace] pipe_streams_created 2994305397.849"
+     ],
+     [
+      148.623,
+      "[trace] sp_cuda_init_begin 2994305398.082"
+     ],
+     [
+      148.624,
+      "[trace] sp_cuda_init_end 2994305398.089"
+     ],
+     [
+      151.569,
+      "[trace] sp_runtime_created 2994305400.964"
+     ],
+     [
+      166.08,
+      "[trace] sp_enc_deserialized 2994305415.506"
+     ],
+     [
+      167.409,
+      "[trace] sp_enc_ctx 2994305416.836"
+     ],
+     [
+      167.411,
+      "[trace] sp_engines_loaded 2994305416.840"
+     ],
+     [
+      170.281,
+      "[trace] pipe_components 2994305419.689"
+     ],
+     [
+      170.691,
+      "[trace] pipe_buffers 2994305420.149"
+     ],
+     [
+      170.692,
+      "[trace] pipeline_ctor_end 2994305420.152"
+     ],
+     [
+      170.784,
+      "[trace] warmup_seq_built 2994305420.239"
+     ],
+     [
+      171.645,
+      "[stage+] seq2bit_encode 0.808197 ms"
+     ],
+     [
+      172.865,
+      "[stage+] orf_find_upload_d2h 0.641494 ms"
+     ],
+     [
+      172.867,
+      "[stage] n_filter 0.000186 ms"
+     ],
+     [
+      173.157,
+      "[stage+] canon.count 0.19815 ms"
+     ],
+     [
+      173.748,
+      "[stage+] canon.scatter 0.557123 ms"
+     ],
+     [
+      174.024,
+      "[stage+] canon.bucket_sort 0.251726 ms"
+     ],
+     [
+      174.408,
+      "[stage+] canon.decode 0.62253 ms"
+     ],
+     [
+      174.41,
+      "[stage+] canonical_sort 1.66265 ms"
+     ],
+     [
+      174.445,
+      "[stage+] sp_grouping 0.0200591 ms"
+     ],
+     [
+      174.447,
+      "[stage] sp_tokens host"
+     ],
+     [
+      175.856,
+      "[stage+] sp_prep_wait 0.000798225 ms  sp_score 1.19737 ms  (1 units)"
+     ],
+     [
+      175.862,
+      "[stage+] score_single_pass_total 1.43791 ms"
+     ],
+     [
+      175.911,
+      "[stage] scores_to_predictions 0.04545 ms  (839 preds / 1714 cand)"
+     ],
+     [
+      175.917,
+      "[trace] warmup_end 2994305425.440"
+     ],
+     [
+      175.937,
+      "[trace] prefetch_joined 2994305425.458"
+     ],
+     [
+      175.941,
+      "[trace] preclassify_end 2994305425.460"
+     ],
+     [
+      176.12,
+      "[trace] presize_end 2994305425.641"
+     ],
+     [
+      176.121,
+      "[trace] run_start 2994305425.644"
+     ],
+     [
+      176.157,
+      "[stage] clean_sequences 50.7995 ms"
+     ],
+     [
+      197.208,
+      "[stage+] seq2bit_encode 13.5807 ms"
+     ],
+     [
+      235.221,
+      "[stage+] canon.gpu_sort 18.5071 ms"
+     ],
+     [
+      246.378,
+      "[stage+] orf_find_upload_d2h 46.95 ms"
+     ],
+     [
+      246.384,
+      "[stage] n_filter 0.000113 ms"
+     ],
+     [
+      259.967,
+      "[stage+] canon.copy 13.4589 ms"
+     ],
+     [
+      259.973,
+      "[stage+] canonical_sort 13.4847 ms"
+     ],
+     [
+      283.174,
+      "[stage+] sp_grouping 7.9512 ms"
+     ],
+     [
+      283.325,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      2627.71,
+      "[stage+] sp_prep_wait 0.511189 ms  sp_score 2340.33 ms  (157 units)"
+     ],
+     [
+      2627.736,
+      "[stage+] score_single_pass_total 2352.49 ms"
+     ],
+     [
+      2633.513,
+      "[stage] scores_to_predictions 5.80446 ms  (partial-gene stream: join 5.75043 ms, tail 0.0501323 ms [rerank 0.0350828, partial 3.00407e-05], worker 329.887 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      2669.972,
+      "[trace] run_end 2994307919.469"
+     ],
+     [
+      2669.978,
+      "[run] load_ms 27.843"
+     ],
+     [
+      2669.979,
+      "[run] run_ms 2493.833"
+     ],
+     [
+      2669.979,
+      "[pp] post_processing_ms 6.946"
+     ],
+     [
+      2669.984,
+      "[partial] open3_enum_ms 3.260"
+     ],
+     [
+      2669.985,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      2669.986,
+      "[partial] stream_worker_ms 329.887"
+     ],
+     [
+      2669.986,
+      "[partial] stream_join_ms 5.750"
+     ],
+     [
+      2669.986,
+      "[partial] stream_tail_ms 0.050"
+     ],
+     [
+      2669.987,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      2669.987,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      2669.988,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      2669.988,
+      "[partial] split_ms 9.810"
+     ],
+     [
+      2669.988,
+      "[partial] contigs_wall_ms 243.707"
+     ],
+     [
+      2669.989,
+      "[partial] feat_wall_ms 99.818"
+     ],
+     [
+      2669.989,
+      "[partial] gbm_wall_ms 0.511"
+     ],
+     [
+      2669.989,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      2669.99,
+      "[partial] call_wall_ms 143.331"
+     ],
+     [
+      2669.991,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      2669.991,
+      "[partial] cpu_prep_ms 73.448"
+     ],
+     [
+      2669.991,
+      "[partial] cpu_groups_ms 48.783"
+     ],
+     [
+      2669.992,
+      "[partial] cpu_feat5_ms 191.195"
+     ],
+     [
+      2669.992,
+      "[partial] cpu_feat3_ms 98.126"
+     ],
+     [
+      2669.992,
+      "[partial] cpu_full_ms 6.295"
+     ],
+     [
+      2669.992,
+      "[partial] cpu_gbm_ms 952.822"
+     ],
+     [
+      2669.993,
+      "[partial] cpu_call_ms 205.136"
+     ],
+     [
+      2669.993,
+      "[partial] cpu_v0_ms 213.044"
+     ],
+     [
+      2669.993,
+      "[partial] assemble_ms 6.931"
+     ],
+     [
+      2669.993,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      2669.994,
+      "[partial] total_ms 260.609"
+     ],
+     [
+      2669.995,
+      "[partial] counts contigs=36677 lock=2542 changed=31583 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=252521 calls_p5=23450 calls_p3=21261 calls_p53=866 v0_mismatch=0 dc_held=0"
+     ],
+     [
+      2670.125,
+      "[trace] exit 2994307919.647"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "129.30 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "152.82 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "70",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 136.3
+   }
+  ],
+  "c016w24": [
+   {
+    "spawn_ms": 2994264246.618,
+    "wall_ms": 1074.636,
+    "maxrss_mb": 1188.9,
+    "lines": [
+     [
+      2.72,
+      "[trace] main 2994264249.262"
+     ],
+     [
+      56.632,
+      "[trace] cuinit_end 2994264302.078"
+     ],
+     [
+      141.052,
+      "[trace] ctx_warm_end 2994264387.557"
+     ],
+     [
+      141.332,
+      "[trace] ctx_warm_joined 2994264387.838"
+     ],
+     [
+      141.333,
+      "[trace] pipeline_ctor_begin 2994264387.844"
+     ],
+     [
+      141.334,
+      "[trace] pipe_cuda_begin 2994264387.854"
+     ],
+     [
+      141.334,
+      "[trace] pipe_cuda_set_device 2994264387.857"
+     ],
+     [
+      141.335,
+      "[trace] pipe_streams_created 2994264387.882"
+     ],
+     [
+      141.542,
+      "[trace] sp_cuda_init_begin 2994264388.095"
+     ],
+     [
+      141.544,
+      "[trace] sp_cuda_init_end 2994264388.100"
+     ],
+     [
+      144.231,
+      "[trace] sp_runtime_created 2994264390.750"
+     ],
+     [
+      154.519,
+      "[trace] sp_enc_deserialized 2994264401.039"
+     ],
+     [
+      155.833,
+      "[trace] sp_enc_ctx 2994264402.348"
+     ],
+     [
+      155.834,
+      "[trace] sp_engines_loaded 2994264402.352"
+     ],
+     [
+      156.752,
+      "[trace] pipe_components 2994264403.277"
+     ],
+     [
+      157.206,
+      "[trace] pipe_buffers 2994264403.731"
+     ],
+     [
+      157.207,
+      "[trace] pipeline_ctor_end 2994264403.733"
+     ],
+     [
+      157.716,
+      "[trace] warmup_seq_built 2994264404.232"
+     ],
+     [
+      158.734,
+      "[stage+] seq2bit_encode 0.973604 ms"
+     ],
+     [
+      159.43,
+      "[stage+] orf_find_upload_d2h 0.358186 ms"
+     ],
+     [
+      159.44,
+      "[stage] n_filter 0.000118 ms"
+     ],
+     [
+      159.674,
+      "[stage+] canon.count 0.393492 ms"
+     ],
+     [
+      160.094,
+      "[stage+] canon.scatter 0.410918 ms"
+     ],
+     [
+      160.804,
+      "[stage+] canon.bucket_sort 0.700919 ms"
+     ],
+     [
+      161.338,
+      "[stage+] canon.decode 0.532182 ms"
+     ],
+     [
+      161.34,
+      "[stage+] canonical_sort 2.07101 ms"
+     ],
+     [
+      161.392,
+      "[stage+] sp_grouping 0.0372171 ms"
+     ],
+     [
+      162.081,
+      "[stage] sp_tokens host"
+     ],
+     [
+      163.309,
+      "[stage+] sp_prep_wait 0.275165 ms  sp_score 0.75057 ms  (1 units)"
+     ],
+     [
+      163.312,
+      "[stage+] score_single_pass_total 1.95542 ms"
+     ],
+     [
+      163.402,
+      "[stage] scores_to_predictions 0.089809 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      163.407,
+      "[trace] warmup_end 2994264410.022"
+     ],
+     [
+      163.411,
+      "[trace] prefetch_joined 2994264410.026"
+     ],
+     [
+      163.412,
+      "[trace] preclassify_end 2994264410.028"
+     ],
+     [
+      163.517,
+      "[trace] presize_end 2994264410.132"
+     ],
+     [
+      163.518,
+      "[trace] run_start 2994264410.134"
+     ],
+     [
+      163.541,
+      "[stage] clean_sequences 50.3965 ms"
+     ],
+     [
+      182.08,
+      "[stage+] seq2bit_encode 11.1694 ms"
+     ],
+     [
+      224.258,
+      "[stage+] canon.gpu_sort 24.236 ms"
+     ],
+     [
+      227.888,
+      "[stage+] orf_find_upload_d2h 43.5622 ms"
+     ],
+     [
+      227.893,
+      "[stage] n_filter 0.000262 ms"
+     ],
+     [
+      245.56,
+      "[stage+] canon.copy 16.7184 ms"
+     ],
+     [
+      245.57,
+      "[stage+] canonical_sort 16.7735 ms"
+     ],
+     [
+      273.891,
+      "[stage+] sp_grouping 10.5734 ms"
+     ],
+     [
+      274.08,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      1029.64,
+      "[stage+] sp_prep_wait 0.524801 ms  sp_score 748.371 ms  (157 units)"
+     ],
+     [
+      1029.659,
+      "[stage+] score_single_pass_total 766.468 ms"
+     ],
+     [
+      1034.617,
+      "[stage] scores_to_predictions 4.98061 ms  (partial-gene stream: join 4.92925 ms, tail 0.047194 ms [rerank 0.0315537, partial 2.90871e-05], worker 310.951 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      1073.774,
+      "[trace] run_end 2994265320.277"
+     ],
+     [
+      1073.783,
+      "[run] load_ms 22.291"
+     ],
+     [
+      1073.784,
+      "[run] run_ms 910.156"
+     ],
+     [
+      1073.784,
+      "[pp] post_processing_ms 7.938"
+     ],
+     [
+      1073.785,
+      "[partial] open3_enum_ms 5.372"
+     ],
+     [
+      1073.786,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      1073.786,
+      "[partial] stream_worker_ms 310.951"
+     ],
+     [
+      1073.787,
+      "[partial] stream_join_ms 4.929"
+     ],
+     [
+      1073.787,
+      "[partial] stream_tail_ms 0.047"
+     ],
+     [
+      1073.788,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      1073.788,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      1073.789,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      1073.79,
+      "[partial] split_ms 9.247"
+     ],
+     [
+      1073.79,
+      "[partial] contigs_wall_ms 225.939"
+     ],
+     [
+      1073.791,
+      "[partial] feat_wall_ms 107.178"
+     ],
+     [
+      1073.791,
+      "[partial] gbm_wall_ms 0.575"
+     ],
+     [
+      1073.791,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      1073.793,
+      "[partial] call_wall_ms 118.143"
+     ],
+     [
+      1073.793,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      1073.794,
+      "[partial] cpu_prep_ms 69.558"
+     ],
+     [
+      1073.794,
+      "[partial] cpu_groups_ms 47.321"
+     ],
+     [
+      1073.795,
+      "[partial] cpu_feat5_ms 180.976"
+     ],
+     [
+      1073.795,
+      "[partial] cpu_feat3_ms 93.997"
+     ],
+     [
+      1073.795,
+      "[partial] cpu_full_ms 6.194"
+     ],
+     [
+      1073.796,
+      "[partial] cpu_gbm_ms 680.281"
+     ],
+     [
+      1073.796,
+      "[partial] cpu_call_ms 291.934"
+     ],
+     [
+      1073.796,
+      "[partial] cpu_v0_ms 208.044"
+     ],
+     [
+      1073.797,
+      "[partial] assemble_ms 7.923"
+     ],
+     [
+      1073.797,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      1073.798,
+      "[partial] total_ms 243.239"
+     ],
+     [
+      1073.798,
+      "[partial] counts contigs=36677 lock=2542 changed=30882 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255185 calls_p5=21929 calls_p3=20975 calls_p53=844 v0_mismatch=0 dc_held=16"
+     ],
+     [
+      1073.966,
+      "[trace] exit 2994265320.575"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "35.81 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "153.35 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "61",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 222.2
+   },
+   {
+    "spawn_ms": 2994273093.15,
+    "wall_ms": 1075.384,
+    "maxrss_mb": 1189.4,
+    "lines": [
+     [
+      2.958,
+      "[trace] main 2994273095.991"
+     ],
+     [
+      69.648,
+      "[trace] cuinit_end 2994273162.691"
+     ],
+     [
+      154.043,
+      "[trace] ctx_warm_end 2994273247.114"
+     ],
+     [
+      154.197,
+      "[trace] ctx_warm_joined 2994273247.283"
+     ],
+     [
+      154.199,
+      "[trace] pipeline_ctor_begin 2994273247.290"
+     ],
+     [
+      154.199,
+      "[trace] pipe_cuda_begin 2994273247.300"
+     ],
+     [
+      154.2,
+      "[trace] pipe_cuda_set_device 2994273247.303"
+     ],
+     [
+      154.2,
+      "[trace] pipe_streams_created 2994273247.327"
+     ],
+     [
+      154.42,
+      "[trace] sp_cuda_init_begin 2994273247.509"
+     ],
+     [
+      154.422,
+      "[trace] sp_cuda_init_end 2994273247.513"
+     ],
+     [
+      163.545,
+      "[trace] sp_runtime_created 2994273256.596"
+     ],
+     [
+      175.895,
+      "[trace] sp_enc_deserialized 2994273268.944"
+     ],
+     [
+      177.498,
+      "[trace] sp_enc_ctx 2994273270.556"
+     ],
+     [
+      177.505,
+      "[trace] sp_engines_loaded 2994273270.561"
+     ],
+     [
+      178.578,
+      "[trace] pipe_components 2994273271.678"
+     ],
+     [
+      179.083,
+      "[trace] pipe_buffers 2994273272.186"
+     ],
+     [
+      179.085,
+      "[trace] pipeline_ctor_end 2994273272.188"
+     ],
+     [
+      179.724,
+      "[trace] warmup_seq_built 2994273272.787"
+     ],
+     [
+      180.49,
+      "[stage+] seq2bit_encode 0.768279 ms"
+     ],
+     [
+      181.4,
+      "[stage+] orf_find_upload_d2h 0.413803 ms"
+     ],
+     [
+      181.409,
+      "[stage] n_filter 0.000198 ms"
+     ],
+     [
+      181.557,
+      "[stage+] canon.count 0.196097 ms"
+     ],
+     [
+      181.776,
+      "[stage+] canon.scatter 0.298839 ms"
+     ],
+     [
+      182.394,
+      "[stage+] canon.bucket_sort 0.600872 ms"
+     ],
+     [
+      182.61,
+      "[stage+] canon.decode 0.216394 ms"
+     ],
+     [
+      182.612,
+      "[stage+] canonical_sort 1.34965 ms"
+     ],
+     [
+      182.679,
+      "[stage+] sp_grouping 0.0426669 ms"
+     ],
+     [
+      182.681,
+      "[stage] sp_tokens host"
+     ],
+     [
+      186.159,
+      "[stage+] sp_prep_wait 0.000821114 ms  sp_score 0.880749 ms  (1 units)"
+     ],
+     [
+      186.165,
+      "[stage+] score_single_pass_total 3.52839 ms"
+     ],
+     [
+      186.313,
+      "[stage] scores_to_predictions 0.145809 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      186.322,
+      "[trace] warmup_end 2994273279.467"
+     ],
+     [
+      186.324,
+      "[trace] prefetch_joined 2994273279.472"
+     ],
+     [
+      186.326,
+      "[trace] preclassify_end 2994273279.473"
+     ],
+     [
+      186.509,
+      "[trace] presize_end 2994273279.654"
+     ],
+     [
+      186.51,
+      "[trace] run_start 2994273279.657"
+     ],
+     [
+      186.542,
+      "[stage] clean_sequences 54.9525 ms"
+     ],
+     [
+      207.811,
+      "[stage+] seq2bit_encode 12.0943 ms"
+     ],
+     [
+      242.498,
+      "[stage+] canon.gpu_sort 17.6579 ms"
+     ],
+     [
+      244.99,
+      "[stage+] orf_find_upload_d2h 34.9684 ms"
+     ],
+     [
+      244.999,
+      "[stage] n_filter 0.000232 ms"
+     ],
+     [
+      263.974,
+      "[stage+] canon.copy 18.9865 ms"
+     ],
+     [
+      263.982,
+      "[stage+] canonical_sort 19.0306 ms"
+     ],
+     [
+      290.468,
+      "[stage+] sp_grouping 9.03818 ms"
+     ],
+     [
+      290.62,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      1032.259,
+      "[stage+] sp_prep_wait 0.0486393 ms  sp_score 737.491 ms  (157 units)"
+     ],
+     [
+      1032.271,
+      "[stage+] score_single_pass_total 750.745 ms"
+     ],
+     [
+      1037.814,
+      "[stage] scores_to_predictions 5.63722 ms  (partial-gene stream: join 5.57122 ms, tail 0.0616651 ms [rerank 0.030807, partial 2.81334e-05], worker 305.558 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      1074.743,
+      "[trace] run_end 2994274167.838"
+     ],
+     [
+      1074.754,
+      "[run] load_ms 32.368"
+     ],
+     [
+      1074.755,
+      "[run] run_ms 888.188"
+     ],
+     [
+      1074.755,
+      "[pp] post_processing_ms 7.506"
+     ],
+     [
+      1074.756,
+      "[partial] open3_enum_ms 3.776"
+     ],
+     [
+      1074.756,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      1074.756,
+      "[partial] stream_worker_ms 305.558"
+     ],
+     [
+      1074.757,
+      "[partial] stream_join_ms 5.571"
+     ],
+     [
+      1074.757,
+      "[partial] stream_tail_ms 0.062"
+     ],
+     [
+      1074.757,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      1074.757,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      1074.758,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      1074.758,
+      "[partial] split_ms 9.414"
+     ],
+     [
+      1074.758,
+      "[partial] contigs_wall_ms 221.469"
+     ],
+     [
+      1074.758,
+      "[partial] feat_wall_ms 104.467"
+     ],
+     [
+      1074.759,
+      "[partial] gbm_wall_ms 0.504"
+     ],
+     [
+      1074.759,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      1074.76,
+      "[partial] call_wall_ms 116.461"
+     ],
+     [
+      1074.76,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      1074.76,
+      "[partial] cpu_prep_ms 68.972"
+     ],
+     [
+      1074.76,
+      "[partial] cpu_groups_ms 48.688"
+     ],
+     [
+      1074.76,
+      "[partial] cpu_feat5_ms 187.722"
+     ],
+     [
+      1074.76,
+      "[partial] cpu_feat3_ms 96.456"
+     ],
+     [
+      1074.76,
+      "[partial] cpu_full_ms 6.382"
+     ],
+     [
+      1074.761,
+      "[partial] cpu_gbm_ms 691.799"
+     ],
+     [
+      1074.761,
+      "[partial] cpu_call_ms 295.202"
+     ],
+     [
+      1074.761,
+      "[partial] cpu_v0_ms 211.338"
+     ],
+     [
+      1074.761,
+      "[partial] assemble_ms 7.496"
+     ],
+     [
+      1074.761,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      1074.762,
+      "[partial] total_ms 238.484"
+     ],
+     [
+      1074.762,
+      "[partial] counts contigs=36677 lock=2542 changed=30882 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255185 calls_p5=21929 calls_p3=20975 calls_p53=844 v0_mismatch=0 dc_held=16"
+     ],
+     [
+      1074.84,
+      "[trace] exit 2994274167.987"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "39.57 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "172.92 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "64",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 182.1
+   },
+   {
+    "spawn_ms": 2994277225.09,
+    "wall_ms": 1051.065,
+    "maxrss_mb": 1191.4,
+    "lines": [
+     [
+      3.083,
+      "[trace] main 2994277228.089"
+     ],
+     [
+      58.941,
+      "[trace] cuinit_end 2994277282.115"
+     ],
+     [
+      133.816,
+      "[trace] ctx_warm_end 2994277358.823"
+     ],
+     [
+      134.052,
+      "[trace] ctx_warm_joined 2994277359.048"
+     ],
+     [
+      134.053,
+      "[trace] pipeline_ctor_begin 2994277359.064"
+     ],
+     [
+      134.054,
+      "[trace] pipe_cuda_begin 2994277359.075"
+     ],
+     [
+      134.054,
+      "[trace] pipe_cuda_set_device 2994277359.077"
+     ],
+     [
+      134.054,
+      "[trace] pipe_streams_created 2994277359.099"
+     ],
+     [
+      134.22,
+      "[trace] sp_cuda_init_begin 2994277359.253"
+     ],
+     [
+      134.222,
+      "[trace] sp_cuda_init_end 2994277359.256"
+     ],
+     [
+      137.069,
+      "[trace] sp_runtime_created 2994277362.055"
+     ],
+     [
+      148.07,
+      "[trace] sp_enc_deserialized 2994277373.083"
+     ],
+     [
+      149.451,
+      "[trace] sp_enc_ctx 2994277374.451"
+     ],
+     [
+      149.459,
+      "[trace] sp_engines_loaded 2994277374.456"
+     ],
+     [
+      150.474,
+      "[trace] pipe_components 2994277375.469"
+     ],
+     [
+      150.894,
+      "[trace] pipe_buffers 2994277375.880"
+     ],
+     [
+      150.895,
+      "[trace] pipeline_ctor_end 2994277375.882"
+     ],
+     [
+      151.39,
+      "[trace] warmup_seq_built 2994277376.390"
+     ],
+     [
+      152.542,
+      "[stage+] seq2bit_encode 1.07347 ms"
+     ],
+     [
+      153.577,
+      "[stage+] orf_find_upload_d2h 0.592724 ms"
+     ],
+     [
+      153.579,
+      "[stage] n_filter 0.000212 ms"
+     ],
+     [
+      153.804,
+      "[stage+] canon.count 0.25841 ms"
+     ],
+     [
+      154.382,
+      "[stage+] canon.scatter 0.570102 ms"
+     ],
+     [
+      154.819,
+      "[stage+] canon.bucket_sort 0.422217 ms"
+     ],
+     [
+      155.126,
+      "[stage+] canon.decode 0.30326 ms"
+     ],
+     [
+      155.127,
+      "[stage+] canonical_sort 1.58457 ms"
+     ],
+     [
+      155.177,
+      "[stage+] sp_grouping 0.0278091 ms"
+     ],
+     [
+      155.179,
+      "[stage] sp_tokens host"
+     ],
+     [
+      156.527,
+      "[stage+] sp_prep_wait 0.272291 ms  sp_score 0.757678 ms  (1 units)"
+     ],
+     [
+      156.528,
+      "[stage+] score_single_pass_total 1.27035 ms"
+     ],
+     [
+      156.529,
+      "[stage] scores_to_predictions 0.081991 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      156.534,
+      "[trace] warmup_end 2994277381.588"
+     ],
+     [
+      156.535,
+      "[trace] prefetch_joined 2994277381.591"
+     ],
+     [
+      156.536,
+      "[trace] preclassify_end 2994277381.592"
+     ],
+     [
+      156.598,
+      "[trace] presize_end 2994277381.684"
+     ],
+     [
+      156.599,
+      "[trace] run_start 2994277381.685"
+     ],
+     [
+      156.618,
+      "[stage] clean_sequences 48.4351 ms"
+     ],
+     [
+      174.714,
+      "[stage+] seq2bit_encode 10.9601 ms"
+     ],
+     [
+      214.754,
+      "[stage+] canon.gpu_sort 22.159 ms"
+     ],
+     [
+      216.961,
+      "[stage+] orf_find_upload_d2h 40.0622 ms"
+     ],
+     [
+      216.971,
+      "[stage] n_filter 0.000137 ms"
+     ],
+     [
+      234.349,
+      "[stage+] canon.copy 17.295 ms"
+     ],
+     [
+      234.358,
+      "[stage+] canonical_sort 17.3237 ms"
+     ],
+     [
+      258.838,
+      "[stage+] sp_grouping 8.67108 ms"
+     ],
+     [
+      259.101,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      1010.594,
+      "[stage+] sp_prep_wait 0.787693 ms  sp_score 746.809 ms  (157 units)"
+     ],
+     [
+      1010.606,
+      "[stage+] score_single_pass_total 760.334 ms"
+     ],
+     [
+      1016.606,
+      "[stage] scores_to_predictions 6.03111 ms  (partial-gene stream: join 5.95154 ms, tail 0.0759511 ms [rerank 0.0292263, partial 2.47955e-05], worker 299.55 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      1050.349,
+      "[trace] run_end 2994278275.335"
+     ],
+     [
+      1050.355,
+      "[run] load_ms 22.623"
+     ],
+     [
+      1050.356,
+      "[run] run_ms 893.659"
+     ],
+     [
+      1050.356,
+      "[pp] post_processing_ms 6.249"
+     ],
+     [
+      1050.356,
+      "[partial] open3_enum_ms 3.036"
+     ],
+     [
+      1050.357,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      1050.358,
+      "[partial] stream_worker_ms 299.550"
+     ],
+     [
+      1050.358,
+      "[partial] stream_join_ms 5.952"
+     ],
+     [
+      1050.359,
+      "[partial] stream_tail_ms 0.076"
+     ],
+     [
+      1050.359,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      1050.359,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      1050.36,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      1050.36,
+      "[partial] split_ms 9.780"
+     ],
+     [
+      1050.36,
+      "[partial] contigs_wall_ms 216.306"
+     ],
+     [
+      1050.361,
+      "[partial] feat_wall_ms 101.638"
+     ],
+     [
+      1050.361,
+      "[partial] gbm_wall_ms 0.497"
+     ],
+     [
+      1050.361,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      1050.362,
+      "[partial] call_wall_ms 114.132"
+     ],
+     [
+      1050.363,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      1050.363,
+      "[partial] cpu_prep_ms 69.623"
+     ],
+     [
+      1050.363,
+      "[partial] cpu_groups_ms 48.729"
+     ],
+     [
+      1050.363,
+      "[partial] cpu_feat5_ms 185.131"
+     ],
+     [
+      1050.364,
+      "[partial] cpu_feat3_ms 95.130"
+     ],
+     [
+      1050.364,
+      "[partial] cpu_full_ms 6.235"
+     ],
+     [
+      1050.364,
+      "[partial] cpu_gbm_ms 681.092"
+     ],
+     [
+      1050.364,
+      "[partial] cpu_call_ms 294.077"
+     ],
+     [
+      1050.365,
+      "[partial] cpu_v0_ms 210.946"
+     ],
+     [
+      1050.365,
+      "[partial] assemble_ms 6.232"
+     ],
+     [
+      1050.365,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      1050.366,
+      "[partial] total_ms 232.438"
+     ],
+     [
+      1050.367,
+      "[partial] counts contigs=36677 lock=2542 changed=30882 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255185 calls_p5=21929 calls_p3=20975 calls_p53=844 v0_mismatch=0 dc_held=16"
+     ],
+     [
+      1050.54,
+      "[trace] exit 2994278275.546"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "131.80 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "65",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 129.9
+   },
+   {
+    "spawn_ms": 2994288203.246,
+    "wall_ms": 1053.344,
+    "maxrss_mb": 1195.6,
+    "lines": [
+     [
+      2.807,
+      "[trace] main 2994288205.969"
+     ],
+     [
+      64.984,
+      "[trace] cuinit_end 2994288268.127"
+     ],
+     [
+      147.67,
+      "[trace] ctx_warm_end 2994288350.774"
+     ],
+     [
+      148.012,
+      "[trace] ctx_warm_joined 2994288351.155"
+     ],
+     [
+      148.014,
+      "[trace] pipeline_ctor_begin 2994288351.160"
+     ],
+     [
+      148.015,
+      "[trace] pipe_cuda_begin 2994288351.170"
+     ],
+     [
+      148.015,
+      "[trace] pipe_cuda_set_device 2994288351.173"
+     ],
+     [
+      148.015,
+      "[trace] pipe_streams_created 2994288351.195"
+     ],
+     [
+      148.141,
+      "[trace] sp_cuda_init_begin 2994288351.340"
+     ],
+     [
+      148.143,
+      "[trace] sp_cuda_init_end 2994288351.343"
+     ],
+     [
+      151.084,
+      "[trace] sp_runtime_created 2994288354.226"
+     ],
+     [
+      161.931,
+      "[trace] sp_enc_deserialized 2994288365.109"
+     ],
+     [
+      163.315,
+      "[trace] sp_enc_ctx 2994288366.455"
+     ],
+     [
+      163.319,
+      "[trace] sp_engines_loaded 2994288366.459"
+     ],
+     [
+      164.379,
+      "[trace] pipe_components 2994288367.617"
+     ],
+     [
+      164.781,
+      "[trace] pipe_buffers 2994288367.996"
+     ],
+     [
+      164.783,
+      "[trace] pipeline_ctor_end 2994288367.999"
+     ],
+     [
+      165.281,
+      "[trace] warmup_seq_built 2994288368.513"
+     ],
+     [
+      166.086,
+      "[stage+] seq2bit_encode 0.796305 ms"
+     ],
+     [
+      166.753,
+      "[stage+] orf_find_upload_d2h 0.350836 ms"
+     ],
+     [
+      166.756,
+      "[stage] n_filter 0.000198 ms"
+     ],
+     [
+      167.01,
+      "[stage+] canon.count 0.246898 ms"
+     ],
+     [
+      167.735,
+      "[stage+] canon.scatter 0.504393 ms"
+     ],
+     [
+      167.967,
+      "[stage+] canon.bucket_sort 0.300999 ms"
+     ],
+     [
+      168.253,
+      "[stage+] canon.decode 0.430424 ms"
+     ],
+     [
+      168.254,
+      "[stage+] canonical_sort 1.49207 ms"
+     ],
+     [
+      168.304,
+      "[stage+] sp_grouping 0.0388722 ms"
+     ],
+     [
+      168.8,
+      "[stage] sp_tokens host"
+     ],
+     [
+      170.058,
+      "[stage+] sp_prep_wait 0.281773 ms  sp_score 0.761585 ms  (1 units)"
+     ],
+     [
+      170.062,
+      "[stage+] score_single_pass_total 1.79156 ms"
+     ],
+     [
+      170.149,
+      "[stage] scores_to_predictions 0.089319 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      170.154,
+      "[trace] warmup_end 2994288373.397"
+     ],
+     [
+      170.157,
+      "[trace] prefetch_joined 2994288373.401"
+     ],
+     [
+      170.158,
+      "[trace] preclassify_end 2994288373.402"
+     ],
+     [
+      170.251,
+      "[trace] presize_end 2994288373.495"
+     ],
+     [
+      170.252,
+      "[trace] run_start 2994288373.497"
+     ],
+     [
+      170.277,
+      "[stage] clean_sequences 54.6695 ms"
+     ],
+     [
+      186.7,
+      "[stage+] seq2bit_encode 9.60621 ms"
+     ],
+     [
+      220.51,
+      "[stage+] canon.gpu_sort 16.7686 ms"
+     ],
+     [
+      224.122,
+      "[stage+] orf_find_upload_d2h 35.2753 ms"
+     ],
+     [
+      224.127,
+      "[stage] n_filter 0.000253 ms"
+     ],
+     [
+      242.808,
+      "[stage+] canon.copy 18.5778 ms"
+     ],
+     [
+      242.822,
+      "[stage+] canonical_sort 18.627 ms"
+     ],
+     [
+      270.571,
+      "[stage+] sp_grouping 9.6117 ms"
+     ],
+     [
+      270.727,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      1023.606,
+      "[stage+] sp_prep_wait 0.05797 ms  sp_score 748.29 ms  (157 units)"
+     ],
+     [
+      1023.612,
+      "[stage+] score_single_pass_total 762.599 ms"
+     ],
+     [
+      1029.099,
+      "[stage] scores_to_predictions 5.5289 ms  (partial-gene stream: join 5.48202 ms, tail 0.0426211 ms [rerank 0.0279632, partial 3.00407e-05], worker 297.618 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      1052.751,
+      "[trace] run_end 2994289255.975"
+     ],
+     [
+      1052.759,
+      "[run] load_ms 22.338"
+     ],
+     [
+      1052.759,
+      "[run] run_ms 882.484"
+     ],
+     [
+      1052.764,
+      "[pp] post_processing_ms 5.020"
+     ],
+     [
+      1052.764,
+      "[partial] open3_enum_ms 5.112"
+     ],
+     [
+      1052.764,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      1052.771,
+      "[partial] stream_worker_ms 297.618"
+     ],
+     [
+      1052.772,
+      "[partial] stream_join_ms 5.482"
+     ],
+     [
+      1052.772,
+      "[partial] stream_tail_ms 0.043"
+     ],
+     [
+      1052.772,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      1052.772,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      1052.773,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      1052.773,
+      "[partial] split_ms 10.078"
+     ],
+     [
+      1052.773,
+      "[partial] contigs_wall_ms 216.420"
+     ],
+     [
+      1052.774,
+      "[partial] feat_wall_ms 102.105"
+     ],
+     [
+      1052.774,
+      "[partial] gbm_wall_ms 0.492"
+     ],
+     [
+      1052.774,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      1052.775,
+      "[partial] call_wall_ms 113.787"
+     ],
+     [
+      1052.775,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      1052.776,
+      "[partial] cpu_prep_ms 69.934"
+     ],
+     [
+      1052.776,
+      "[partial] cpu_groups_ms 47.923"
+     ],
+     [
+      1052.776,
+      "[partial] cpu_feat5_ms 183.978"
+     ],
+     [
+      1052.776,
+      "[partial] cpu_feat3_ms 95.849"
+     ],
+     [
+      1052.776,
+      "[partial] cpu_full_ms 6.388"
+     ],
+     [
+      1052.776,
+      "[partial] cpu_gbm_ms 686.279"
+     ],
+     [
+      1052.777,
+      "[partial] cpu_call_ms 297.137"
+     ],
+     [
+      1052.777,
+      "[partial] cpu_v0_ms 211.374"
+     ],
+     [
+      1052.777,
+      "[partial] assemble_ms 4.996"
+     ],
+     [
+      1052.777,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      1052.778,
+      "[partial] total_ms 231.635"
+     ],
+     [
+      1052.778,
+      "[partial] counts contigs=36677 lock=2542 changed=30882 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255185 calls_p5=21929 calls_p3=20975 calls_p53=844 v0_mismatch=0 dc_held=16"
+     ],
+     [
+      1052.88,
+      "[trace] exit 2994289256.123"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "130.07 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "68",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 140.4
+   },
+   {
+    "spawn_ms": 2994308190.657,
+    "wall_ms": 1088.964,
+    "maxrss_mb": 1191.3,
+    "lines": [
+     [
+      2.366,
+      "[trace] main 2994308192.975"
+     ],
+     [
+      83.441,
+      "[trace] cuinit_end 2994308272.132"
+     ],
+     [
+      166.869,
+      "[trace] ctx_warm_end 2994308357.419"
+     ],
+     [
+      166.963,
+      "[trace] ctx_warm_joined 2994308357.614"
+     ],
+     [
+      166.966,
+      "[trace] pipeline_ctor_begin 2994308357.620"
+     ],
+     [
+      166.975,
+      "[trace] pipe_cuda_begin 2994308357.630"
+     ],
+     [
+      166.979,
+      "[trace] pipe_cuda_set_device 2994308357.634"
+     ],
+     [
+      167.0,
+      "[trace] pipe_streams_created 2994308357.656"
+     ],
+     [
+      167.159,
+      "[trace] sp_cuda_init_begin 2994308357.813"
+     ],
+     [
+      167.161,
+      "[trace] sp_cuda_init_end 2994308357.816"
+     ],
+     [
+      170.006,
+      "[trace] sp_runtime_created 2994308360.561"
+     ],
+     [
+      180.71,
+      "[trace] sp_enc_deserialized 2994308371.273"
+     ],
+     [
+      182.064,
+      "[trace] sp_enc_ctx 2994308372.626"
+     ],
+     [
+      182.069,
+      "[trace] sp_engines_loaded 2994308372.630"
+     ],
+     [
+      183.057,
+      "[trace] pipe_components 2994308373.621"
+     ],
+     [
+      183.529,
+      "[trace] pipe_buffers 2994308374.086"
+     ],
+     [
+      183.537,
+      "[trace] pipeline_ctor_end 2994308374.088"
+     ],
+     [
+      184.029,
+      "[trace] warmup_seq_built 2994308374.594"
+     ],
+     [
+      184.724,
+      "[stage+] seq2bit_encode 0.747296 ms"
+     ],
+     [
+      185.51,
+      "[stage+] orf_find_upload_d2h 0.364949 ms"
+     ],
+     [
+      185.519,
+      "[stage] n_filter 0.000127 ms"
+     ],
+     [
+      185.578,
+      "[stage+] canon.count 0.17789 ms"
+     ],
+     [
+      185.956,
+      "[stage+] canon.scatter 0.383813 ms"
+     ],
+     [
+      186.289,
+      "[stage+] canon.bucket_sort 0.335885 ms"
+     ],
+     [
+      186.843,
+      "[stage+] canon.decode 0.391177 ms"
+     ],
+     [
+      186.847,
+      "[stage+] canonical_sort 1.29877 ms"
+     ],
+     [
+      186.847,
+      "[stage+] sp_grouping 0.0409799 ms"
+     ],
+     [
+      187.047,
+      "[stage] sp_tokens host"
+     ],
+     [
+      188.341,
+      "[stage+] sp_prep_wait 0.326791 ms  sp_score 0.756797 ms  (1 units)"
+     ],
+     [
+      188.356,
+      "[stage+] score_single_pass_total 1.64313 ms"
+     ],
+     [
+      188.433,
+      "[stage] scores_to_predictions 0.093052 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      188.438,
+      "[trace] warmup_end 2994308379.092"
+     ],
+     [
+      188.441,
+      "[trace] prefetch_joined 2994308379.096"
+     ],
+     [
+      188.441,
+      "[trace] preclassify_end 2994308379.097"
+     ],
+     [
+      188.537,
+      "[trace] presize_end 2994308379.192"
+     ],
+     [
+      188.538,
+      "[trace] run_start 2994308379.194"
+     ],
+     [
+      188.56,
+      "[stage] clean_sequences 49.137 ms"
+     ],
+     [
+      206.166,
+      "[stage+] seq2bit_encode 9.69698 ms"
+     ],
+     [
+      247.513,
+      "[stage+] canon.gpu_sort 23.1813 ms"
+     ],
+     [
+      249.839,
+      "[stage+] orf_find_upload_d2h 41.4987 ms"
+     ],
+     [
+      249.845,
+      "[stage] n_filter 0.000197 ms"
+     ],
+     [
+      266.33,
+      "[stage+] canon.copy 16.5312 ms"
+     ],
+     [
+      266.338,
+      "[stage+] canonical_sort 16.5575 ms"
+     ],
+     [
+      290.204,
+      "[stage+] sp_grouping 8.37758 ms"
+     ],
+     [
+      290.376,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      1046.248,
+      "[stage+] sp_prep_wait 0.2347 ms  sp_score 751.758 ms  (157 units)"
+     ],
+     [
+      1046.253,
+      "[stage+] score_single_pass_total 764.456 ms"
+     ],
+     [
+      1050.958,
+      "[stage] scores_to_predictions 4.69093 ms  (partial-gene stream: join 4.63758 ms, tail 0.0493479 ms [rerank 0.0298419, partial 2.90871e-05], worker 294.587 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      1087.895,
+      "[trace] run_end 2994309278.472"
+     ],
+     [
+      1087.903,
+      "[run] load_ms 21.574"
+     ],
+     [
+      1087.903,
+      "[run] run_ms 899.290"
+     ],
+     [
+      1087.904,
+      "[pp] post_processing_ms 7.427"
+     ],
+     [
+      1087.904,
+      "[partial] open3_enum_ms 3.185"
+     ],
+     [
+      1087.905,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      1087.906,
+      "[partial] stream_worker_ms 294.587"
+     ],
+     [
+      1087.906,
+      "[partial] stream_join_ms 4.638"
+     ],
+     [
+      1087.907,
+      "[partial] stream_tail_ms 0.049"
+     ],
+     [
+      1087.907,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      1087.917,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      1087.918,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      1087.919,
+      "[partial] split_ms 9.197"
+     ],
+     [
+      1087.919,
+      "[partial] contigs_wall_ms 215.813"
+     ],
+     [
+      1087.92,
+      "[partial] feat_wall_ms 100.766"
+     ],
+     [
+      1087.92,
+      "[partial] gbm_wall_ms 0.530"
+     ],
+     [
+      1087.921,
+      "[partial] gbm_bin_wall_ms 0.000"
+     ],
+     [
+      1087.923,
+      "[partial] call_wall_ms 114.477"
+     ],
+     [
+      1087.923,
+      "[partial] gbm_gpu_rows 0"
+     ],
+     [
+      1087.924,
+      "[partial] cpu_prep_ms 69.267"
+     ],
+     [
+      1087.924,
+      "[partial] cpu_groups_ms 48.045"
+     ],
+     [
+      1087.925,
+      "[partial] cpu_feat5_ms 183.310"
+     ],
+     [
+      1087.925,
+      "[partial] cpu_feat3_ms 95.660"
+     ],
+     [
+      1087.925,
+      "[partial] cpu_full_ms 6.319"
+     ],
+     [
+      1087.926,
+      "[partial] cpu_gbm_ms 682.777"
+     ],
+     [
+      1087.926,
+      "[partial] cpu_call_ms 297.996"
+     ],
+     [
+      1087.927,
+      "[partial] cpu_v0_ms 210.005"
+     ],
+     [
+      1087.927,
+      "[partial] assemble_ms 7.416"
+     ],
+     [
+      1087.928,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      1087.929,
+      "[partial] total_ms 232.551"
+     ],
+     [
+      1087.929,
+      "[partial] counts contigs=36677 lock=2542 changed=30882 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255185 calls_p5=21929 calls_p3=20975 calls_p53=844 v0_mismatch=0 dc_held=16"
+     ],
+     [
+      1088.112,
+      "[trace] exit 2994309278.761"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "131.22 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "70",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 218.6
+   }
+  ],
+  "c004w16": [
+   {
+    "spawn_ms": 2994265496.847,
+    "wall_ms": 490.607,
+    "maxrss_mb": 1176.8,
+    "lines": [
+     [
+      3.217,
+      "[trace] main 2994265499.970"
+     ],
+     [
+      58.916,
+      "[trace] cuinit_end 2994265555.644"
+     ],
+     [
+      149.878,
+      "[trace] ctx_warm_end 2994265646.610"
+     ],
+     [
+      150.08,
+      "[trace] ctx_warm_joined 2994265646.831"
+     ],
+     [
+      150.082,
+      "[trace] pipeline_ctor_begin 2994265646.837"
+     ],
+     [
+      150.357,
+      "[trace] pipe_cuda_begin 2994265647.161"
+     ],
+     [
+      150.358,
+      "[trace] pipe_cuda_set_device 2994265647.164"
+     ],
+     [
+      150.359,
+      "[trace] pipe_streams_created 2994265647.184"
+     ],
+     [
+      150.486,
+      "[trace] sp_cuda_init_begin 2994265647.329"
+     ],
+     [
+      150.487,
+      "[trace] sp_cuda_init_end 2994265647.331"
+     ],
+     [
+      150.487,
+      "[trace] sp_engines_loaded 2994265647.332"
+     ],
+     [
+      151.278,
+      "[trace] pipe_components 2994265648.018"
+     ],
+     [
+      151.752,
+      "[trace] pipe_buffers 2994265648.497"
+     ],
+     [
+      151.76,
+      "[trace] pipeline_ctor_end 2994265648.499"
+     ],
+     [
+      152.034,
+      "[trace] warmup_seq_built 2994265648.824"
+     ],
+     [
+      153.125,
+      "[stage+] seq2bit_encode 1.01039 ms"
+     ],
+     [
+      153.736,
+      "[stage+] orf_find_upload_d2h 0.223183 ms"
+     ],
+     [
+      153.746,
+      "[stage] n_filter 0.000183 ms"
+     ],
+     [
+      153.985,
+      "[stage+] canon.count 0.489597 ms"
+     ],
+     [
+      154.395,
+      "[stage+] canon.scatter 0.401188 ms"
+     ],
+     [
+      154.63,
+      "[stage+] canon.bucket_sort 0.226192 ms"
+     ],
+     [
+      155.067,
+      "[stage+] canon.decode 0.419679 ms"
+     ],
+     [
+      155.082,
+      "[stage+] canonical_sort 1.5741 ms"
+     ],
+     [
+      155.169,
+      "[stage+] sp_grouping 0.0615449 ms"
+     ],
+     [
+      155.693,
+      "[stage] sp_tokens host"
+     ],
+     [
+      156.297,
+      "[stage+] sp_prep_wait 0.202722 ms  sp_score 0.246603 ms  (1 units)"
+     ],
+     [
+      156.3,
+      "[stage+] score_single_pass_total 1.19982 ms"
+     ],
+     [
+      156.394,
+      "[stage] scores_to_predictions 0.091275 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      156.399,
+      "[trace] warmup_end 2994265653.243"
+     ],
+     [
+      156.402,
+      "[trace] prefetch_joined 2994265653.247"
+     ],
+     [
+      156.402,
+      "[trace] preclassify_end 2994265653.247"
+     ],
+     [
+      156.497,
+      "[trace] presize_end 2994265653.341"
+     ],
+     [
+      156.498,
+      "[trace] run_start 2994265653.343"
+     ],
+     [
+      156.526,
+      "[stage] clean_sequences 49.3918 ms"
+     ],
+     [
+      176.862,
+      "[stage+] seq2bit_encode 12.1941 ms"
+     ],
+     [
+      214.766,
+      "[stage+] canon.gpu_sort 20.2146 ms"
+     ],
+     [
+      217.252,
+      "[stage+] orf_find_upload_d2h 38.1169 ms"
+     ],
+     [
+      217.259,
+      "[stage] n_filter 0.000409 ms"
+     ],
+     [
+      236.701,
+      "[stage+] canon.copy 19.4097 ms"
+     ],
+     [
+      236.714,
+      "[stage+] canonical_sort 19.4592 ms"
+     ],
+     [
+      263.271,
+      "[stage+] sp_grouping 8.86047 ms"
+     ],
+     [
+      263.279,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      457.006,
+      "[stage+] sp_prep_wait 0.257267 ms  sp_score 189.334 ms  (157 units)"
+     ],
+     [
+      457.017,
+      "[stage+] score_single_pass_total 202.759 ms"
+     ],
+     [
+      467.564,
+      "[stage] scores_to_predictions 10.6092 ms  (partial-gene stream: join 10.5531 ms, tail 0.0483479 ms [rerank 0.03373, partial 2.71797e-05], worker 194.177 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      490.256,
+      "[trace] run_end 2994265986.965"
+     ],
+     [
+      490.267,
+      "[run] load_ms 6.508"
+     ],
+     [
+      490.269,
+      "[run] run_ms 333.629"
+     ],
+     [
+      490.27,
+      "[pp] post_processing_ms 6.002"
+     ],
+     [
+      490.271,
+      "[partial] open3_enum_ms 4.565"
+     ],
+     [
+      490.272,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      490.274,
+      "[partial] stream_worker_ms 194.177"
+     ],
+     [
+      490.275,
+      "[partial] stream_join_ms 10.553"
+     ],
+     [
+      490.277,
+      "[partial] stream_tail_ms 0.048"
+     ],
+     [
+      490.278,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      490.28,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      490.281,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      490.282,
+      "[partial] split_ms 9.742"
+     ],
+     [
+      490.283,
+      "[partial] contigs_wall_ms 150.287"
+     ],
+     [
+      490.284,
+      "[partial] feat_wall_ms 61.967"
+     ],
+     [
+      490.285,
+      "[partial] gbm_wall_ms 41.740"
+     ],
+     [
+      490.286,
+      "[partial] gbm_bin_wall_ms 10.956"
+     ],
+     [
+      490.287,
+      "[partial] call_wall_ms 46.570"
+     ],
+     [
+      490.288,
+      "[partial] gbm_gpu_rows 109961"
+     ],
+     [
+      490.289,
+      "[partial] cpu_prep_ms 68.165"
+     ],
+     [
+      490.292,
+      "[partial] cpu_groups_ms 44.223"
+     ],
+     [
+      490.292,
+      "[partial] cpu_feat5_ms 168.680"
+     ],
+     [
+      490.293,
+      "[partial] cpu_feat3_ms 88.983"
+     ],
+     [
+      490.294,
+      "[partial] cpu_full_ms 5.904"
+     ],
+     [
+      490.295,
+      "[partial] cpu_gbm_ms 268.735"
+     ],
+     [
+      490.296,
+      "[partial] cpu_call_ms 300.699"
+     ],
+     [
+      490.297,
+      "[partial] cpu_v0_ms 229.124"
+     ],
+     [
+      490.299,
+      "[partial] assemble_ms 5.991"
+     ],
+     [
+      490.306,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      490.307,
+      "[partial] total_ms 166.078"
+     ],
+     [
+      490.307,
+      "[partial] counts contigs=36677 lock=2542 changed=30625 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255567 calls_p5=20270 calls_p3=21858 calls_p53=872 v0_mismatch=0 dc_held=38"
+     ],
+     [
+      490.312,
+      "[trace] exit 2994265987.120"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "134.09 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "63",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 124.8
+   },
+   {
+    "spawn_ms": 2994272329.237,
+    "wall_ms": 527.801,
+    "maxrss_mb": 1181.2,
+    "lines": [
+     [
+      2.983,
+      "[trace] main 2994272332.102"
+     ],
+     [
+      79.761,
+      "[trace] cuinit_end 2994272408.879"
+     ],
+     [
+      162.133,
+      "[trace] ctx_warm_end 2994272491.261"
+     ],
+     [
+      162.287,
+      "[trace] ctx_warm_joined 2994272491.454"
+     ],
+     [
+      162.29,
+      "[trace] pipeline_ctor_begin 2994272491.465"
+     ],
+     [
+      162.775,
+      "[trace] pipe_cuda_begin 2994272491.962"
+     ],
+     [
+      162.777,
+      "[trace] pipe_cuda_set_device 2994272491.967"
+     ],
+     [
+      162.78,
+      "[trace] pipe_streams_created 2994272492.011"
+     ],
+     [
+      163.08,
+      "[trace] sp_cuda_init_begin 2994272492.271"
+     ],
+     [
+      163.082,
+      "[trace] sp_cuda_init_end 2994272492.279"
+     ],
+     [
+      163.082,
+      "[trace] sp_engines_loaded 2994272492.281"
+     ],
+     [
+      164.516,
+      "[trace] pipe_components 2994272493.704"
+     ],
+     [
+      165.385,
+      "[trace] pipe_buffers 2994272494.571"
+     ],
+     [
+      165.388,
+      "[trace] pipeline_ctor_end 2994272494.576"
+     ],
+     [
+      165.981,
+      "[trace] warmup_seq_built 2994272495.177"
+     ],
+     [
+      167.429,
+      "[stage+] seq2bit_encode 1.33505 ms"
+     ],
+     [
+      168.104,
+      "[stage+] orf_find_upload_d2h 0.336765 ms"
+     ],
+     [
+      168.107,
+      "[stage] n_filter 0.000184 ms"
+     ],
+     [
+      168.436,
+      "[stage+] canon.count 0.374471 ms"
+     ],
+     [
+      168.664,
+      "[stage+] canon.scatter 0.168104 ms"
+     ],
+     [
+      168.991,
+      "[stage+] canon.bucket_sort 0.341682 ms"
+     ],
+     [
+      169.18,
+      "[stage+] canon.decode 0.206593 ms"
+     ],
+     [
+      169.184,
+      "[stage+] canonical_sort 1.13054 ms"
+     ],
+     [
+      169.3,
+      "[stage+] sp_grouping 0.0273018 ms"
+     ],
+     [
+      169.615,
+      "[stage] sp_tokens host"
+     ],
+     [
+      170.682,
+      "[stage+] sp_prep_wait 0.470123 ms  sp_score 0.306391 ms  (1 units)"
+     ],
+     [
+      170.685,
+      "[stage+] score_single_pass_total 1.42777 ms"
+     ],
+     [
+      170.916,
+      "[stage] scores_to_predictions 0.17149 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      170.919,
+      "[trace] warmup_end 2994272500.021"
+     ],
+     [
+      170.92,
+      "[trace] prefetch_joined 2994272500.026"
+     ],
+     [
+      170.92,
+      "[trace] preclassify_end 2994272500.028"
+     ],
+     [
+      170.924,
+      "[trace] presize_end 2994272500.158"
+     ],
+     [
+      170.927,
+      "[trace] run_start 2994272500.161"
+     ],
+     [
+      171.019,
+      "[stage] clean_sequences 58.7252 ms"
+     ],
+     [
+      195.256,
+      "[stage+] seq2bit_encode 13.7633 ms"
+     ],
+     [
+      236.773,
+      "[stage+] canon.gpu_sort 22.2868 ms"
+     ],
+     [
+      240.395,
+      "[stage+] orf_find_upload_d2h 42.965 ms"
+     ],
+     [
+      240.4,
+      "[stage] n_filter 0.000293 ms"
+     ],
+     [
+      259.392,
+      "[stage+] canon.copy 19.0132 ms"
+     ],
+     [
+      259.402,
+      "[stage+] canonical_sort 19.0453 ms"
+     ],
+     [
+      290.551,
+      "[stage+] sp_grouping 10.4384 ms"
+     ],
+     [
+      290.747,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      489.455,
+      "[stage+] sp_prep_wait 0.279276 ms  sp_score 193.403 ms  (157 units)"
+     ],
+     [
+      489.468,
+      "[stage+] score_single_pass_total 209.392 ms"
+     ],
+     [
+      497.749,
+      "[stage] scores_to_predictions 8.264 ms  (partial-gene stream: join 8.18985 ms, tail 0.0665302 ms [rerank 0.0447903, partial 4.00543e-05], worker 197.682 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      527.029,
+      "[trace] run_end 2994272856.153"
+     ],
+     [
+      527.035,
+      "[run] load_ms 8.698"
+     ],
+     [
+      527.035,
+      "[run] run_ms 356.002"
+     ],
+     [
+      527.036,
+      "[pp] post_processing_ms 6.787"
+     ],
+     [
+      527.036,
+      "[partial] open3_enum_ms 4.543"
+     ],
+     [
+      527.037,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      527.037,
+      "[partial] stream_worker_ms 197.682"
+     ],
+     [
+      527.037,
+      "[partial] stream_join_ms 8.190"
+     ],
+     [
+      527.038,
+      "[partial] stream_tail_ms 0.067"
+     ],
+     [
+      527.039,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      527.039,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      527.04,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      527.047,
+      "[partial] split_ms 14.048"
+     ],
+     [
+      527.047,
+      "[partial] contigs_wall_ms 145.983"
+     ],
+     [
+      527.048,
+      "[partial] feat_wall_ms 71.478"
+     ],
+     [
+      527.048,
+      "[partial] gbm_wall_ms 41.054"
+     ],
+     [
+      527.049,
+      "[partial] gbm_bin_wall_ms 11.088"
+     ],
+     [
+      527.049,
+      "[partial] call_wall_ms 33.442"
+     ],
+     [
+      527.049,
+      "[partial] gbm_gpu_rows 137232"
+     ],
+     [
+      527.05,
+      "[partial] cpu_prep_ms 84.048"
+     ],
+     [
+      527.051,
+      "[partial] cpu_groups_ms 59.986"
+     ],
+     [
+      527.051,
+      "[partial] cpu_feat5_ms 225.831"
+     ],
+     [
+      527.052,
+      "[partial] cpu_feat3_ms 119.671"
+     ],
+     [
+      527.052,
+      "[partial] cpu_full_ms 8.104"
+     ],
+     [
+      527.052,
+      "[partial] cpu_gbm_ms 108.532"
+     ],
+     [
+      527.052,
+      "[partial] cpu_call_ms 364.703"
+     ],
+     [
+      527.053,
+      "[partial] cpu_v0_ms 269.491"
+     ],
+     [
+      527.053,
+      "[partial] assemble_ms 6.775"
+     ],
+     [
+      527.053,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      527.053,
+      "[partial] total_ms 166.861"
+     ],
+     [
+      527.054,
+      "[partial] counts contigs=36677 lock=2542 changed=30625 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255567 calls_p5=20270 calls_p3=21858 calls_p53=872 v0_mismatch=0 dc_held=38"
+     ],
+     [
+      527.274,
+      "[trace] exit 2994272856.375"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "37.21 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "174.24 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "64",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 218.0
+   },
+   {
+    "spawn_ms": 2994278476.847,
+    "wall_ms": 506.657,
+    "maxrss_mb": 1165.8,
+    "lines": [
+     [
+      2.833,
+      "[trace] main 2994278479.567"
+     ],
+     [
+      53.697,
+      "[trace] cuinit_end 2994278530.514"
+     ],
+     [
+      144.743,
+      "[trace] ctx_warm_end 2994278621.479"
+     ],
+     [
+      144.951,
+      "[trace] ctx_warm_joined 2994278621.726"
+     ],
+     [
+      144.953,
+      "[trace] pipeline_ctor_begin 2994278621.732"
+     ],
+     [
+      145.282,
+      "[trace] pipe_cuda_begin 2994278622.045"
+     ],
+     [
+      145.283,
+      "[trace] pipe_cuda_set_device 2994278622.050"
+     ],
+     [
+      145.284,
+      "[trace] pipe_streams_created 2994278622.072"
+     ],
+     [
+      145.429,
+      "[trace] sp_cuda_init_begin 2994278622.219"
+     ],
+     [
+      145.431,
+      "[trace] sp_cuda_init_end 2994278622.222"
+     ],
+     [
+      145.431,
+      "[trace] sp_engines_loaded 2994278622.223"
+     ],
+     [
+      146.173,
+      "[trace] pipe_components 2994278622.907"
+     ],
+     [
+      146.598,
+      "[trace] pipe_buffers 2994278623.347"
+     ],
+     [
+      146.607,
+      "[trace] pipeline_ctor_end 2994278623.349"
+     ],
+     [
+      146.88,
+      "[trace] warmup_seq_built 2994278623.675"
+     ],
+     [
+      147.838,
+      "[stage+] seq2bit_encode 0.834403 ms"
+     ],
+     [
+      148.273,
+      "[stage+] orf_find_upload_d2h 0.222396 ms"
+     ],
+     [
+      148.283,
+      "[stage] n_filter 0.00011 ms"
+     ],
+     [
+      148.44,
+      "[stage+] canon.count 0.261665 ms"
+     ],
+     [
+      149.019,
+      "[stage+] canon.scatter 0.565793 ms"
+     ],
+     [
+      149.458,
+      "[stage+] canon.bucket_sort 0.434883 ms"
+     ],
+     [
+      149.684,
+      "[stage+] canon.decode 0.209529 ms"
+     ],
+     [
+      149.686,
+      "[stage+] canonical_sort 1.50891 ms"
+     ],
+     [
+      149.721,
+      "[stage+] sp_grouping 0.024353 ms"
+     ],
+     [
+      150.349,
+      "[stage] sp_tokens host"
+     ],
+     [
+      151.037,
+      "[stage+] sp_prep_wait 0.165651 ms  sp_score 0.33531 ms  (1 units)"
+     ],
+     [
+      151.039,
+      "[stage+] score_single_pass_total 1.32265 ms"
+     ],
+     [
+      151.319,
+      "[stage] scores_to_predictions 0.151839 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      151.321,
+      "[trace] warmup_end 2994278628.013"
+     ],
+     [
+      151.321,
+      "[trace] prefetch_joined 2994278628.143"
+     ],
+     [
+      151.322,
+      "[trace] preclassify_end 2994278628.157"
+     ],
+     [
+      151.442,
+      "[trace] presize_end 2994278628.281"
+     ],
+     [
+      151.444,
+      "[trace] run_start 2994278628.285"
+     ],
+     [
+      151.462,
+      "[stage] clean_sequences 50.6265 ms"
+     ],
+     [
+      173.008,
+      "[stage+] seq2bit_encode 13.5343 ms"
+     ],
+     [
+      219.533,
+      "[stage+] canon.gpu_sort 27.3694 ms"
+     ],
+     [
+      222.058,
+      "[stage+] orf_find_upload_d2h 46.8343 ms"
+     ],
+     [
+      222.067,
+      "[stage] n_filter 0.000194 ms"
+     ],
+     [
+      236.633,
+      "[stage+] canon.copy 14.5865 ms"
+     ],
+     [
+      236.64,
+      "[stage+] canonical_sort 14.6133 ms"
+     ],
+     [
+      261.866,
+      "[stage+] sp_grouping 9.24666 ms"
+     ],
+     [
+      261.875,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      456.346,
+      "[stage+] sp_prep_wait 0.306831 ms  sp_score 189.94 ms  (157 units)"
+     ],
+     [
+      456.358,
+      "[stage+] score_single_pass_total 203.824 ms"
+     ],
+     [
+      465.532,
+      "[stage] scores_to_predictions 9.26559 ms  (partial-gene stream: join 9.20788 ms, tail 0.0498133 ms [rerank 0.0344234, partial 2.67029e-05], worker 195.141 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      505.556,
+      "[trace] run_end 2994278982.350"
+     ],
+     [
+      505.567,
+      "[run] load_ms 6.554"
+     ],
+     [
+      505.569,
+      "[run] run_ms 354.078"
+     ],
+     [
+      505.57,
+      "[pp] post_processing_ms 7.572"
+     ],
+     [
+      505.571,
+      "[partial] open3_enum_ms 3.342"
+     ],
+     [
+      505.572,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      505.573,
+      "[partial] stream_worker_ms 195.141"
+     ],
+     [
+      505.574,
+      "[partial] stream_join_ms 9.208"
+     ],
+     [
+      505.586,
+      "[partial] stream_tail_ms 0.050"
+     ],
+     [
+      505.587,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      505.588,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      505.589,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      505.589,
+      "[partial] split_ms 10.501"
+     ],
+     [
+      505.59,
+      "[partial] contigs_wall_ms 148.690"
+     ],
+     [
+      505.59,
+      "[partial] feat_wall_ms 63.058"
+     ],
+     [
+      505.591,
+      "[partial] gbm_wall_ms 39.970"
+     ],
+     [
+      505.591,
+      "[partial] gbm_bin_wall_ms 11.148"
+     ],
+     [
+      505.591,
+      "[partial] call_wall_ms 45.651"
+     ],
+     [
+      505.592,
+      "[partial] gbm_gpu_rows 118880"
+     ],
+     [
+      505.592,
+      "[partial] cpu_prep_ms 72.276"
+     ],
+     [
+      505.594,
+      "[partial] cpu_groups_ms 47.318"
+     ],
+     [
+      505.594,
+      "[partial] cpu_feat5_ms 178.705"
+     ],
+     [
+      505.594,
+      "[partial] cpu_feat3_ms 94.393"
+     ],
+     [
+      505.595,
+      "[partial] cpu_full_ms 6.466"
+     ],
+     [
+      505.595,
+      "[partial] cpu_gbm_ms 256.183"
+     ],
+     [
+      505.595,
+      "[partial] cpu_call_ms 322.356"
+     ],
+     [
+      505.596,
+      "[partial] cpu_v0_ms 236.088"
+     ],
+     [
+      505.596,
+      "[partial] assemble_ms 7.561"
+     ],
+     [
+      505.596,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      505.597,
+      "[partial] total_ms 166.809"
+     ],
+     [
+      505.598,
+      "[partial] counts contigs=36677 lock=2542 changed=30625 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255567 calls_p5=20270 calls_p3=21858 calls_p53=872 v0_mismatch=0 dc_held=38"
+     ],
+     [
+      505.808,
+      "[trace] exit 2994278982.647"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "125.17 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "66",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 147.3
+   },
+   {
+    "spawn_ms": 2994298382.797,
+    "wall_ms": 502.781,
+    "maxrss_mb": 1165.1,
+    "lines": [
+     [
+      2.771,
+      "[trace] main 2994298385.490"
+     ],
+     [
+      61.394,
+      "[trace] cuinit_end 2994298444.039"
+     ],
+     [
+      159.01,
+      "[trace] ctx_warm_end 2994298541.697"
+     ],
+     [
+      159.24,
+      "[trace] ctx_warm_joined 2994298541.953"
+     ],
+     [
+      159.243,
+      "[trace] pipeline_ctor_begin 2994298541.963"
+     ],
+     [
+      159.861,
+      "[trace] pipe_cuda_begin 2994298542.554"
+     ],
+     [
+      159.866,
+      "[trace] pipe_cuda_set_device 2994298542.563"
+     ],
+     [
+      159.866,
+      "[trace] pipe_streams_created 2994298542.594"
+     ],
+     [
+      160.058,
+      "[trace] sp_cuda_init_begin 2994298542.805"
+     ],
+     [
+      160.061,
+      "[trace] sp_cuda_init_end 2994298542.810"
+     ],
+     [
+      160.061,
+      "[trace] sp_engines_loaded 2994298542.811"
+     ],
+     [
+      161.074,
+      "[trace] pipe_components 2994298543.777"
+     ],
+     [
+      161.637,
+      "[trace] pipe_buffers 2994298544.343"
+     ],
+     [
+      161.645,
+      "[trace] pipeline_ctor_end 2994298544.346"
+     ],
+     [
+      162.137,
+      "[trace] warmup_seq_built 2994298544.842"
+     ],
+     [
+      163.05,
+      "[stage+] seq2bit_encode 0.805151 ms"
+     ],
+     [
+      163.745,
+      "[stage+] orf_find_upload_d2h 0.322934 ms"
+     ],
+     [
+      163.755,
+      "[stage] n_filter 0.000197 ms"
+     ],
+     [
+      163.89,
+      "[stage+] canon.count 0.230188 ms"
+     ],
+     [
+      164.117,
+      "[stage+] canon.scatter 0.217028 ms"
+     ],
+     [
+      164.377,
+      "[stage+] canon.bucket_sort 0.254876 ms"
+     ],
+     [
+      164.604,
+      "[stage+] canon.decode 0.22479 ms"
+     ],
+     [
+      164.604,
+      "[stage+] canonical_sort 0.961512 ms"
+     ],
+     [
+      164.641,
+      "[stage+] sp_grouping 0.0263381 ms"
+     ],
+     [
+      164.648,
+      "[stage] sp_tokens host"
+     ],
+     [
+      165.452,
+      "[stage+] sp_prep_wait 0.294586 ms  sp_score 0.305463 ms  (1 units)"
+     ],
+     [
+      165.454,
+      "[stage+] score_single_pass_total 0.840429 ms"
+     ],
+     [
+      165.586,
+      "[stage] scores_to_predictions 0.129015 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      165.594,
+      "[trace] warmup_end 2994298548.386"
+     ],
+     [
+      165.598,
+      "[trace] prefetch_joined 2994298548.392"
+     ],
+     [
+      165.598,
+      "[trace] preclassify_end 2994298548.393"
+     ],
+     [
+      165.709,
+      "[trace] presize_end 2994298548.503"
+     ],
+     [
+      165.71,
+      "[trace] run_start 2994298548.505"
+     ],
+     [
+      165.742,
+      "[stage] clean_sequences 65.9425 ms"
+     ],
+     [
+      187.2,
+      "[stage+] seq2bit_encode 13.6478 ms"
+     ],
+     [
+      224.753,
+      "[stage+] canon.gpu_sort 20.2656 ms"
+     ],
+     [
+      229.856,
+      "[stage+] orf_find_upload_d2h 40.4395 ms"
+     ],
+     [
+      229.865,
+      "[stage] n_filter 0.000139 ms"
+     ],
+     [
+      245.588,
+      "[stage+] canon.copy 15.6432 ms"
+     ],
+     [
+      245.597,
+      "[stage+] canonical_sort 15.673 ms"
+     ],
+     [
+      274.908,
+      "[stage+] sp_grouping 9.80511 ms"
+     ],
+     [
+      274.995,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      468.605,
+      "[stage+] sp_prep_wait 0.506086 ms  sp_score 188.118 ms  (157 units)"
+     ],
+     [
+      468.611,
+      "[stage+] score_single_pass_total 203.612 ms"
+     ],
+     [
+      479.459,
+      "[stage] scores_to_predictions 10.8192 ms  (partial-gene stream: join 10.7472 ms, tail 0.0636687 ms [rerank 0.0388317, partial 4.19617e-05], worker 194.679 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      501.474,
+      "[trace] run_end 2994298884.245"
+     ],
+     [
+      501.479,
+      "[run] load_ms 6.544"
+     ],
+     [
+      501.485,
+      "[run] run_ms 335.748"
+     ],
+     [
+      501.485,
+      "[pp] post_processing_ms 6.522"
+     ],
+     [
+      501.485,
+      "[partial] open3_enum_ms 5.805"
+     ],
+     [
+      501.486,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      501.486,
+      "[partial] stream_worker_ms 194.679"
+     ],
+     [
+      501.486,
+      "[partial] stream_join_ms 10.747"
+     ],
+     [
+      501.487,
+      "[partial] stream_tail_ms 0.064"
+     ],
+     [
+      501.487,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      501.488,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      501.488,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      501.489,
+      "[partial] split_ms 13.189"
+     ],
+     [
+      501.489,
+      "[partial] contigs_wall_ms 145.237"
+     ],
+     [
+      501.489,
+      "[partial] feat_wall_ms 65.753"
+     ],
+     [
+      501.489,
+      "[partial] gbm_wall_ms 45.136"
+     ],
+     [
+      501.489,
+      "[partial] gbm_bin_wall_ms 11.338"
+     ],
+     [
+      501.49,
+      "[partial] call_wall_ms 34.339"
+     ],
+     [
+      501.49,
+      "[partial] gbm_gpu_rows 138755"
+     ],
+     [
+      501.49,
+      "[partial] cpu_prep_ms 75.000"
+     ],
+     [
+      501.491,
+      "[partial] cpu_groups_ms 51.693"
+     ],
+     [
+      501.491,
+      "[partial] cpu_feat5_ms 195.885"
+     ],
+     [
+      501.491,
+      "[partial] cpu_feat3_ms 103.432"
+     ],
+     [
+      501.492,
+      "[partial] cpu_full_ms 6.890"
+     ],
+     [
+      501.492,
+      "[partial] cpu_gbm_ms 100.315"
+     ],
+     [
+      501.492,
+      "[partial] cpu_call_ms 346.911"
+     ],
+     [
+      501.492,
+      "[partial] cpu_v0_ms 247.304"
+     ],
+     [
+      501.493,
+      "[partial] assemble_ms 6.511"
+     ],
+     [
+      501.493,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      501.493,
+      "[partial] total_ms 164.988"
+     ],
+     [
+      501.494,
+      "[partial] counts contigs=36677 lock=2542 changed=30625 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255567 calls_p5=20270 calls_p3=21858 calls_p53=872 v0_mismatch=0 dc_held=38"
+     ],
+     [
+      501.636,
+      "[trace] exit 2994298884.429"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "133.99 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "175.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "69",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 178.1
+   },
+   {
+    "spawn_ms": 2994309517.837,
+    "wall_ms": 501.933,
+    "maxrss_mb": 1175.0,
+    "lines": [
+     [
+      2.761,
+      "[trace] main 2994309520.477"
+     ],
+     [
+      53.868,
+      "[trace] cuinit_end 2994309571.518"
+     ],
+     [
+      135.368,
+      "[trace] ctx_warm_end 2994309653.031"
+     ],
+     [
+      135.375,
+      "[trace] ctx_warm_joined 2994309653.161"
+     ],
+     [
+      135.376,
+      "[trace] pipeline_ctor_begin 2994309653.166"
+     ],
+     [
+      135.662,
+      "[trace] pipe_cuda_begin 2994309653.449"
+     ],
+     [
+      135.663,
+      "[trace] pipe_cuda_set_device 2994309653.453"
+     ],
+     [
+      135.664,
+      "[trace] pipe_streams_created 2994309653.474"
+     ],
+     [
+      135.839,
+      "[trace] sp_cuda_init_begin 2994309653.627"
+     ],
+     [
+      135.841,
+      "[trace] sp_cuda_init_end 2994309653.630"
+     ],
+     [
+      135.841,
+      "[trace] sp_engines_loaded 2994309653.631"
+     ],
+     [
+      136.585,
+      "[trace] pipe_components 2994309654.325"
+     ],
+     [
+      136.985,
+      "[trace] pipe_buffers 2994309654.721"
+     ],
+     [
+      136.992,
+      "[trace] pipeline_ctor_end 2994309654.723"
+     ],
+     [
+      137.271,
+      "[trace] warmup_seq_built 2994309655.056"
+     ],
+     [
+      138.139,
+      "[stage+] seq2bit_encode 0.728184 ms"
+     ],
+     [
+      138.599,
+      "[stage+] orf_find_upload_d2h 0.227111 ms"
+     ],
+     [
+      138.601,
+      "[stage] n_filter 0.000273 ms"
+     ],
+     [
+      138.815,
+      "[stage+] canon.count 0.208081 ms"
+     ],
+     [
+      139.128,
+      "[stage+] canon.scatter 0.41894 ms"
+     ],
+     [
+      139.634,
+      "[stage+] canon.bucket_sort 0.465105 ms"
+     ],
+     [
+      139.955,
+      "[stage+] canon.decode 0.353334 ms"
+     ],
+     [
+      139.957,
+      "[stage+] canonical_sort 1.45355 ms"
+     ],
+     [
+      140.155,
+      "[stage+] sp_grouping 0.0238891 ms"
+     ],
+     [
+      140.157,
+      "[stage] sp_tokens host"
+     ],
+     [
+      140.827,
+      "[stage+] sp_prep_wait 0.184666 ms  sp_score 0.252474 ms  (1 units)"
+     ],
+     [
+      140.829,
+      "[stage+] score_single_pass_total 0.782182 ms"
+     ],
+     [
+      140.831,
+      "[stage] scores_to_predictions 0.087379 ms  (3170 preds / 6324 cand)"
+     ],
+     [
+      140.832,
+      "[trace] warmup_end 2994309658.665"
+     ],
+     [
+      140.833,
+      "[trace] prefetch_joined 2994309658.669"
+     ],
+     [
+      140.834,
+      "[trace] preclassify_end 2994309658.670"
+     ],
+     [
+      140.931,
+      "[trace] presize_end 2994309658.765"
+     ],
+     [
+      140.932,
+      "[trace] run_start 2994309658.767"
+     ],
+     [
+      140.956,
+      "[stage] clean_sequences 52.6919 ms"
+     ],
+     [
+      163.941,
+      "[stage+] seq2bit_encode 14.3818 ms"
+     ],
+     [
+      206.641,
+      "[stage+] canon.gpu_sort 24.7436 ms"
+     ],
+     [
+      208.935,
+      "[stage+] orf_find_upload_d2h 42.8226 ms"
+     ],
+     [
+      208.941,
+      "[stage] n_filter 0.000142 ms"
+     ],
+     [
+      227.816,
+      "[stage+] canon.copy 18.9001 ms"
+     ],
+     [
+      227.842,
+      "[stage+] canonical_sort 18.9357 ms"
+     ],
+     [
+      252.703,
+      "[stage+] sp_grouping 9.19382 ms"
+     ],
+     [
+      252.856,
+      "[stage] sp_tokens gpu"
+     ],
+     [
+      448.44,
+      "[stage+] sp_prep_wait 0.621227 ms  sp_score 191.031 ms  (157 units)"
+     ],
+     [
+      448.446,
+      "[stage+] score_single_pass_total 204.854 ms"
+     ],
+     [
+      458.818,
+      "[stage] scores_to_predictions 10.4523 ms  (partial-gene stream: join 10.3985 ms, tail 0.0476408 ms [rerank 0.032928, partial 2.71797e-05], worker 196.358 ms, 36677 streamed contigs; streamed rerank off: 0 contigs, 0 ms, prepare 0 ms)"
+     ],
+     [
+      500.743,
+      "[trace] run_end 2994310018.465"
+     ],
+     [
+      500.754,
+      "[run] load_ms 5.603"
+     ],
+     [
+      500.755,
+      "[run] run_ms 359.717"
+     ],
+     [
+      500.756,
+      "[pp] post_processing_ms 5.756"
+     ],
+     [
+      500.757,
+      "[partial] open3_enum_ms 3.193"
+     ],
+     [
+      500.758,
+      "[partial] open3_argmax_ms 0.000"
+     ],
+     [
+      500.758,
+      "[partial] stream_worker_ms 196.358"
+     ],
+     [
+      500.759,
+      "[partial] stream_join_ms 10.399"
+     ],
+     [
+      500.761,
+      "[partial] stream_tail_ms 0.048"
+     ],
+     [
+      500.761,
+      "[partial] stream_contigs 36677"
+     ],
+     [
+      500.763,
+      "[partial] counts open3_candidates=455225 open3_rows=59768"
+     ],
+     [
+      500.764,
+      "[partial] engine_v0_ms 0.000"
+     ],
+     [
+      500.765,
+      "[partial] split_ms 10.530"
+     ],
+     [
+      500.766,
+      "[partial] contigs_wall_ms 151.048"
+     ],
+     [
+      500.766,
+      "[partial] feat_wall_ms 62.209"
+     ],
+     [
+      500.767,
+      "[partial] gbm_wall_ms 41.295"
+     ],
+     [
+      500.767,
+      "[partial] gbm_bin_wall_ms 10.453"
+     ],
+     [
+      500.768,
+      "[partial] call_wall_ms 47.534"
+     ],
+     [
+      500.769,
+      "[partial] gbm_gpu_rows 115090"
+     ],
+     [
+      500.769,
+      "[partial] cpu_prep_ms 69.995"
+     ],
+     [
+      500.772,
+      "[partial] cpu_groups_ms 46.180"
+     ],
+     [
+      500.772,
+      "[partial] cpu_feat5_ms 174.371"
+     ],
+     [
+      500.773,
+      "[partial] cpu_feat3_ms 91.833"
+     ],
+     [
+      500.773,
+      "[partial] cpu_full_ms 6.105"
+     ],
+     [
+      500.774,
+      "[partial] cpu_gbm_ms 275.373"
+     ],
+     [
+      500.775,
+      "[partial] cpu_call_ms 307.916"
+     ],
+     [
+      500.775,
+      "[partial] cpu_v0_ms 221.659"
+     ],
+     [
+      500.776,
+      "[partial] assemble_ms 5.738"
+     ],
+     [
+      500.776,
+      "[partial] dump_ms 0.000"
+     ],
+     [
+      500.777,
+      "[partial] total_ms 167.384"
+     ],
+     [
+      500.778,
+      "[partial] counts contigs=36677 lock=2542 changed=30625 reranked=0 groups=87937 p3_rows=59768 full=1275 calls_c=255567 calls_p5=20270 calls_p3=21858 calls_p53=872 v0_mismatch=0 dc_held=38"
+     ],
+     [
+      501.057,
+      "[trace] exit 2994310018.882"
+     ]
+    ],
+    "gpu_before": {
+     "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+     "power.draw": "118.74 W",
+     "power.limit": "[N/A]",
+     "enforced.power.limit": "150.00 W",
+     "clocks.max.sm": "3105 MHz",
+     "clocks.sm": "2415 MHz",
+     "temperature.gpu": "70",
+     "driver_version": "580.178.04",
+     "compute_apps": 0,
+     "compute_apps_dgf_teardown": 0,
+     "platform_profile": "performance"
+    },
+    "waited_for_gpu_release_ms": 187.5
+   }
+  ]
+ },
+ "finished": "2026-10-29 14:36:18",
+ "gpu_at_end": {
+  "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "power.draw": "96.40 W",
+  "power.limit": "[N/A]",
+  "enforced.power.limit": "150.00 W",
+  "clocks.max.sm": "3105 MHz",
+  "clocks.sm": "2415 MHz",
+  "temperature.gpu": "73",
+  "driver_version": "580.178.04",
+  "compute_apps": 0,
+  "compute_apps_dgf_teardown": 1,
+  "platform_profile": "performance"
+ }
+}

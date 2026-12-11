@@ -1,0 +1,367 @@
+{
+ "subset": "CAMI megahit strata=all",
+ "n_contigs": 36677,
+ "contigs_identical": 36256,
+ "contigs_differ": 421,
+ "calls_py": {
+  "c": 254521,
+  "total": 254521
+ },
+ "calls_cpp": {
+  "c": 254635,
+  "total": 254635
+ },
+ "only_py": {
+  "c": 234,
+  "total": 234
+ },
+ "only_cpp": {
+  "c": 348,
+  "total": 348
+ },
+ "F1": {
+  "P0": {
+   "py": 0.8676345937065809,
+   "cpp": 0.8676094117235896,
+   "d": -2.5181982991284713e-05
+  },
+  "P1": {
+   "py": 0.8686593410439012,
+   "cpp": 0.8686453836497794,
+   "d": -1.3957394121799638e-05
+  },
+  "P2": {
+   "py": 0.8226186246726099,
+   "cpp": 0.8226255483316672,
+   "d": 6.923659057300746e-06
+  }
+ },
+ "py": {
+  "file": "data/cami/calls/megahit/dgf_lean_cl1_edge_v0.npz",
+  "model": "lean_cl1_edge",
+  "backend": "python"
+ },
+ "cpp": {
+  "file": "data/dgf_partial/backend_check/cami_megahit/dgf_lean_cl1_edge_v0.npz",
+  "model": "lean_cl1_edge",
+  "backend": "cpp",
+  "engine": "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json",
+  "cpp_reranker": "off"
+ },
+ "diff_examples": [
+  {
+   "contig": "k141_1002512",
+   "length": 1097,
+   "only_py": [
+    [
+     293,
+     614,
+     1,
+     "c"
+    ]
+   ],
+   "only_cpp": []
+  },
+  {
+   "contig": "k141_100363",
+   "length": 4173,
+   "only_py": [],
+   "only_cpp": [
+    [
+     2540,
+     3764,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1007888",
+   "length": 8146,
+   "only_py": [],
+   "only_cpp": [
+    [
+     7823,
+     8063,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1013579",
+   "length": 15679,
+   "only_py": [],
+   "only_cpp": [
+    [
+     10586,
+     11060,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1015762",
+   "length": 5055,
+   "only_py": [],
+   "only_cpp": [
+    [
+     956,
+     1316,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1030966",
+   "length": 7505,
+   "only_py": [],
+   "only_cpp": [
+    [
+     102,
+     792,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1031791",
+   "length": 66680,
+   "only_py": [],
+   "only_cpp": [
+    [
+     44418,
+     44697,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1038303",
+   "length": 5541,
+   "only_py": [
+    [
+     4566,
+     5028,
+     -1,
+     "c"
+    ]
+   ],
+   "only_cpp": [
+    [
+     4641,
+     5097,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1039249",
+   "length": 39622,
+   "only_py": [
+    [
+     38302,
+     38497,
+     -1,
+     "c"
+    ]
+   ],
+   "only_cpp": [
+    [
+     38125,
+     38503,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1039751",
+   "length": 142527,
+   "only_py": [
+    [
+     109795,
+     110572,
+     -1,
+     "c"
+    ]
+   ],
+   "only_cpp": [
+    [
+     109795,
+     110536,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1048683",
+   "length": 15275,
+   "only_py": [
+    [
+     13206,
+     13455,
+     1,
+     "c"
+    ]
+   ],
+   "only_cpp": []
+  },
+  {
+   "contig": "k141_1048805",
+   "length": 4689,
+   "only_py": [],
+   "only_cpp": [
+    [
+     2144,
+     2615,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_105110",
+   "length": 1289,
+   "only_py": [],
+   "only_cpp": [
+    [
+     1052,
+     1211,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1055197",
+   "length": 9634,
+   "only_py": [
+    [
+     1602,
+     1923,
+     -1,
+     "c"
+    ]
+   ],
+   "only_cpp": []
+  },
+  {
+   "contig": "k141_1059034",
+   "length": 38901,
+   "only_py": [
+    [
+     20613,
+     20841,
+     -1,
+     "c"
+    ]
+   ],
+   "only_cpp": [
+    [
+     20674,
+     20872,
+     1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1062785",
+   "length": 7568,
+   "only_py": [],
+   "only_cpp": [
+    [
+     6541,
+     7390,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_107447",
+   "length": 10483,
+   "only_py": [
+    [
+     5210,
+     7325,
+     -1,
+     "c"
+    ]
+   ],
+   "only_cpp": [
+    [
+     5210,
+     7265,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1074551",
+   "length": 37016,
+   "only_py": [],
+   "only_cpp": [
+    [
+     1064,
+     1256,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_1079768",
+   "length": 437113,
+   "only_py": [
+    [
+     229139,
+     230117,
+     1,
+     "c"
+    ],
+    [
+     268193,
+     269405,
+     -1,
+     "c"
+    ]
+   ],
+   "only_cpp": [
+    [
+     229154,
+     230117,
+     1,
+     "c"
+    ],
+    [
+     268193,
+     269360,
+     -1,
+     "c"
+    ]
+   ]
+  },
+  {
+   "contig": "k141_108385",
+   "length": 3087,
+   "only_py": [],
+   "only_cpp": [
+    [
+     1994,
+     2216,
+     -1,
+     "c"
+    ]
+   ]
+  }
+ ]
+}

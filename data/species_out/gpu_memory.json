@@ -1,0 +1,313 @@
+{
+ "description": "Peak GPU memory of DGF, sampled every 20 ms: the source of DGF's rows of the GPU column of Extended Data Table 3 (code/cami/dgf_startup.gpu_peak_mib) and of \\gpuDgfPeakGB in the Results (code/make_gpu_projection.py). The timed runs sample nvidia-smi only about once a second, which misses the peaks of sub-second runs, so this replays the exact Table 3 commands (data/cami/runtime_short.json for the released model, the max-thread variant runs' metadata for the speed variants) on both CAMI II assemblies, and the released model on the 2.97 Mbp reference genome (same flags; not used in the paper), while two nvidia-smi loops sample every 20 ms: process used GPU memory of the dgf_infer process (--query-compute-apps), its peak per run device whole-GPU memory.used, its peak minus the idle baseline sampled before the run REPS runs per configuration, after one untimed run (as the timed protocol's warm-up). Output paths are temporary.",
+ "step_ms": 20,
+ "reps": 3,
+ "runs": {
+  "released, gsa": {
+   "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $PAPER_REPO/data/dgf_partial/lean_cl1_edge $PAPER_REPO/data/cami/contigs/gsa.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json <tmp.gff3>",
+   "reps": [
+    {
+     "wall_s": 4.936,
+     "process_peak_mib": 1470,
+     "process_samples": 239,
+     "device_baseline_mib": 721.0,
+     "device_peak_mib": 2199,
+     "device_rise_mib": 1478,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 5.017,
+     "process_peak_mib": 1470,
+     "process_samples": 242,
+     "device_baseline_mib": 721,
+     "device_peak_mib": 2199,
+     "device_rise_mib": 1478,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 5.081,
+     "process_peak_mib": 1470,
+     "process_samples": 244,
+     "device_baseline_mib": 721,
+     "device_peak_mib": 2198,
+     "device_rise_mib": 1477,
+     "sample_step_ms": 20.2
+    }
+   ],
+   "process_peak_mib": 1470,
+   "device_rise_mib": 1478
+  },
+  "c048, gsa": {
+   "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c048/lean_cl1_edge_fast_c048.partial $PAPER_REPO/data/cami/contigs/gsa.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c048/lean_cl1_edge_fast_c048.singlepass.json <tmp.gff3>",
+   "reps": [
+    {
+     "wall_s": 2.346,
+     "process_peak_mib": 1348,
+     "process_samples": 111,
+     "device_baseline_mib": 705,
+     "device_peak_mib": 2061,
+     "device_rise_mib": 1356,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 2.305,
+     "process_peak_mib": 1348,
+     "process_samples": 110,
+     "device_baseline_mib": 705,
+     "device_peak_mib": 2061,
+     "device_rise_mib": 1356,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 2.628,
+     "process_peak_mib": 1348,
+     "process_samples": 126,
+     "device_baseline_mib": 705,
+     "device_peak_mib": 2060,
+     "device_rise_mib": 1355,
+     "sample_step_ms": 20.2
+    }
+   ],
+   "process_peak_mib": 1348,
+   "device_rise_mib": 1356
+  },
+  "c016w24, gsa": {
+   "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c016w24/lean_cl1_edge_fast_c016w24.partial $PAPER_REPO/data/cami/contigs/gsa.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c016w24/lean_cl1_edge_fast_c016w24.singlepass.json <tmp.gff3>",
+   "reps": [
+    {
+     "wall_s": 0.974,
+     "process_peak_mib": 1236,
+     "process_samples": 45,
+     "device_baseline_mib": 705,
+     "device_peak_mib": 1948,
+     "device_rise_mib": 1243,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 0.977,
+     "process_peak_mib": 1236,
+     "process_samples": 44,
+     "device_baseline_mib": 705,
+     "device_peak_mib": 1949,
+     "device_rise_mib": 1244,
+     "sample_step_ms": 20.3
+    },
+    {
+     "wall_s": 0.967,
+     "process_peak_mib": 1236,
+     "process_samples": 44,
+     "device_baseline_mib": 705,
+     "device_peak_mib": 1948,
+     "device_rise_mib": 1243,
+     "sample_step_ms": 20.2
+    }
+   ],
+   "process_peak_mib": 1236,
+   "device_rise_mib": 1244
+  },
+  "c004w16, gsa": {
+   "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c004w16/lean_cl1_edge_fast_c004w16.partial $PAPER_REPO/data/cami/contigs/gsa.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c004w16/lean_cl1_edge_fast_c004w16.singlepass.json <tmp.gff3>",
+   "reps": [
+    {
+     "wall_s": 0.53,
+     "process_peak_mib": 1116,
+     "process_samples": 24,
+     "device_baseline_mib": 705.0,
+     "device_peak_mib": 1816,
+     "device_rise_mib": 1111,
+     "sample_step_ms": 20.3
+    },
+    {
+     "wall_s": 0.531,
+     "process_peak_mib": 1094,
+     "process_samples": 24,
+     "device_baseline_mib": 705,
+     "device_peak_mib": 1828,
+     "device_rise_mib": 1123,
+     "sample_step_ms": 20.3
+    },
+    {
+     "wall_s": 0.562,
+     "process_peak_mib": 1104,
+     "process_samples": 26,
+     "device_baseline_mib": 705,
+     "device_peak_mib": 1828,
+     "device_rise_mib": 1123,
+     "sample_step_ms": 20.3
+    }
+   ],
+   "process_peak_mib": 1116,
+   "device_rise_mib": 1123
+  },
+  "released, megahit": {
+   "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $PAPER_REPO/data/dgf_partial/lean_cl1_edge $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json <tmp.gff3>",
+   "reps": [
+    {
+     "wall_s": 5.799,
+     "process_peak_mib": 1260,
+     "process_samples": 279,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1970,
+     "device_rise_mib": 1268,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 5.764,
+     "process_peak_mib": 1260,
+     "process_samples": 276,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1971,
+     "device_rise_mib": 1269,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 6.203,
+     "process_peak_mib": 1260,
+     "process_samples": 287,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1971,
+     "device_rise_mib": 1269,
+     "sample_step_ms": 20.2
+    }
+   ],
+   "process_peak_mib": 1260,
+   "device_rise_mib": 1269
+  },
+  "c048, megahit": {
+   "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c048/lean_cl1_edge_fast_c048.partial $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c048/lean_cl1_edge_fast_c048.singlepass.json <tmp.gff3>",
+   "reps": [
+    {
+     "wall_s": 2.689,
+     "process_peak_mib": 1138,
+     "process_samples": 128,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1848,
+     "device_rise_mib": 1146,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 2.67,
+     "process_peak_mib": 1138,
+     "process_samples": 128,
+     "device_baseline_mib": 702.0,
+     "device_peak_mib": 1848,
+     "device_rise_mib": 1146,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 2.693,
+     "process_peak_mib": 1138,
+     "process_samples": 128,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1848,
+     "device_rise_mib": 1146,
+     "sample_step_ms": 20.2
+    }
+   ],
+   "process_peak_mib": 1138,
+   "device_rise_mib": 1146
+  },
+  "c016w24, megahit": {
+   "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c016w24/lean_cl1_edge_fast_c016w24.partial $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c016w24/lean_cl1_edge_fast_c016w24.singlepass.json <tmp.gff3>",
+   "reps": [
+    {
+     "wall_s": 1.11,
+     "process_peak_mib": 1046,
+     "process_samples": 50,
+     "device_baseline_mib": 702.0,
+     "device_peak_mib": 1756,
+     "device_rise_mib": 1054,
+     "sample_step_ms": 20.2
+    },
+    {
+     "wall_s": 1.094,
+     "process_peak_mib": 1046,
+     "process_samples": 49,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1756,
+     "device_rise_mib": 1054,
+     "sample_step_ms": 20.3
+    },
+    {
+     "wall_s": 1.35,
+     "process_peak_mib": 1058,
+     "process_samples": 63,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1756,
+     "device_rise_mib": 1054,
+     "sample_step_ms": 20.2
+    }
+   ],
+   "process_peak_mib": 1058,
+   "device_rise_mib": 1054
+  },
+  "c004w16, megahit": {
+   "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c004w16/lean_cl1_edge_fast_c004w16.partial $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c004w16/lean_cl1_edge_fast_c004w16.singlepass.json <tmp.gff3>",
+   "reps": [
+    {
+     "wall_s": 0.51,
+     "process_peak_mib": 970,
+     "process_samples": 24,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1680,
+     "device_rise_mib": 978,
+     "sample_step_ms": 20.3
+    },
+    {
+     "wall_s": 0.529,
+     "process_peak_mib": 970,
+     "process_samples": 24,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1680,
+     "device_rise_mib": 978,
+     "sample_step_ms": 20.3
+    },
+    {
+     "wall_s": 0.508,
+     "process_peak_mib": 970,
+     "process_samples": 22,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1692,
+     "device_rise_mib": 990,
+     "sample_step_ms": 20.2
+    }
+   ],
+   "process_peak_mib": 970,
+   "device_rise_mib": 990
+  },
+  "released, 2.97 Mbp genome": {
+   "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $PAPER_REPO/data/dgf_partial/lean_cl1_edge $PAPER_REPO/data/external/runtime_rep/caldicellulosiruptor_saccharolyticus_dsm_8903.fasta $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json <tmp.gff3>",
+   "reps": [
+    {
+     "wall_s": 0.283,
+     "process_peak_mib": 750,
+     "process_samples": 9,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1460,
+     "device_rise_mib": 758,
+     "sample_step_ms": 20.3
+    },
+    {
+     "wall_s": 0.255,
+     "process_peak_mib": 750,
+     "process_samples": 10,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1460,
+     "device_rise_mib": 758,
+     "sample_step_ms": 20.3
+    },
+    {
+     "wall_s": 0.253,
+     "process_peak_mib": 750,
+     "process_samples": 11,
+     "device_baseline_mib": 702,
+     "device_peak_mib": 1460,
+     "device_rise_mib": 758,
+     "sample_step_ms": 20.2
+    }
+   ],
+   "process_peak_mib": 750,
+   "device_rise_mib": 758
+  }
+ }
+}

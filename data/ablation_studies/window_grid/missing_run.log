@@ -1,0 +1,6 @@
+grid cache: 4,000,000 candidates, pos 11.1%
+W1023 13:54:55.948000 260467 torch/_inductor/utils.py:1250] [0/0] Not enough SMs to use max_autotune_gemm mode
+  up+start             (1.03M) P/R/F1 = 0.8748/0.8499/0.8622  (1461s)
+  up+start+end+down    (2.05M) P/R/F1 = 0.8768/0.8501/0.8633  (2968s)
+  start+end+down       (1.32M) P/R/F1 = 0.6090/0.5941/0.6014  (1678s)
+MISSING_DONE

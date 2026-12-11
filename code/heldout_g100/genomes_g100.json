@@ -1,0 +1,1046 @@
+[
+  {
+    "name": "mycobacterium_tuberculosis_h37rv",
+    "accession": "GCF_000195955.2",
+    "taxid": "83332",
+    "species_taxid": "1773",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/195/955/GCF_000195955.2_ASM19595v2/",
+    "sp_reviewed": 2348,
+    "organism": "Mycobacterium tuberculosis H37Rv"
+  },
+  {
+    "name": "salmonella_enterica_enterica_typhimurium",
+    "accession": "GCF_000006945.2",
+    "taxid": "99287",
+    "species_taxid": "28901",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/945/GCF_000006945.2_ASM694v2/",
+    "sp_reviewed": 1833,
+    "organism": "Salmonella enterica subsp. enterica serovar Typhimurium str. LT2"
+  },
+  {
+    "name": "pseudomonas_aeruginosa_pao1",
+    "accession": "GCF_000006765.1",
+    "taxid": "208964",
+    "species_taxid": "287",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/765/GCF_000006765.1_ASM676v1/",
+    "sp_reviewed": 1599,
+    "organism": "Pseudomonas aeruginosa PAO1"
+  },
+  {
+    "name": "staphylococcus_aureus_aureus_nctc",
+    "accession": "GCF_000013425.1",
+    "taxid": "93061",
+    "species_taxid": "1280",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/013/425/GCF_000013425.1_ASM1342v1/",
+    "sp_reviewed": 1139,
+    "organism": "Staphylococcus aureus subsp. aureus NCTC 8325"
+  },
+  {
+    "name": "yersinia_pestis_co92",
+    "accession": "GCF_000009065.1",
+    "taxid": "214092",
+    "species_taxid": "632",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/009/065/GCF_000009065.1_ASM906v1/",
+    "sp_reviewed": 1031,
+    "organism": "Yersinia pestis CO92"
+  },
+  {
+    "name": "vibrio_parahaemolyticus_rimd_2210633",
+    "accession": "GCF_000196095.1",
+    "taxid": "223926",
+    "species_taxid": "670",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/196/095/GCF_000196095.1_ASM19609v1/",
+    "sp_reviewed": 806,
+    "organism": "Vibrio parahaemolyticus RIMD 2210633"
+  },
+  {
+    "name": "escherichia_coli_o157_h7",
+    "accession": "GCF_000008865.2",
+    "taxid": "386585",
+    "species_taxid": "562",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/008/865/GCF_000008865.2_ASM886v2/",
+    "sp_reviewed": 744,
+    "organism": "Escherichia coli O157:H7 str. Sakai"
+  },
+  {
+    "name": "escherichia_coli_k_12",
+    "accession": "GCF_000005845.2",
+    "taxid": "511145",
+    "species_taxid": "562",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/845/GCF_000005845.2_ASM584v2/",
+    "sp_reviewed": 744,
+    "organism": "Escherichia coli str. K-12 substr. MG1655"
+  },
+  {
+    "name": "pseudomonas_syringae_tomato_dc3000",
+    "accession": "GCF_000007805.1",
+    "taxid": "223283",
+    "species_taxid": "251701",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/007/805/GCF_000007805.1_ASM780v1/",
+    "sp_reviewed": 683,
+    "organism": "Pseudomonas syringae pv. tomato str. DC3000"
+  },
+  {
+    "name": "agrobacterium_fabrum_c58",
+    "accession": "GCF_000092025.1",
+    "taxid": "176299",
+    "species_taxid": "1176649",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/092/025/GCF_000092025.1_ASM9202v1/",
+    "sp_reviewed": 680,
+    "organism": "Agrobacterium fabrum str. C58"
+  },
+  {
+    "name": "listeria_monocytogenes_egd_e",
+    "accession": "GCF_000196035.1",
+    "taxid": "169963",
+    "species_taxid": "1639",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/196/035/GCF_000196035.1_ASM19603v1/",
+    "sp_reviewed": 632,
+    "organism": "Listeria monocytogenes EGD-e"
+  },
+  {
+    "name": "treponema_pallidum_pallidum_nichols",
+    "accession": "GCF_000410535.2",
+    "taxid": "243276",
+    "species_taxid": "160",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/410/535/GCF_000410535.2_ASM41053v2/",
+    "sp_reviewed": 622,
+    "organism": "Treponema pallidum subsp. pallidum str. Nichols"
+  },
+  {
+    "name": "staphylococcus_saprophyticus_saprophyticus_atcc",
+    "accession": "GCF_000010125.1",
+    "taxid": "342451",
+    "species_taxid": "29385",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/010/125/GCF_000010125.1_ASM1012v1/",
+    "sp_reviewed": 605,
+    "organism": "Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292"
+  },
+  {
+    "name": "aliivibrio_fischeri_es114",
+    "accession": "GCF_000011805.1",
+    "taxid": "312309",
+    "species_taxid": "668",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/805/GCF_000011805.1_ASM1180v1/",
+    "sp_reviewed": 595,
+    "organism": "Aliivibrio fischeri ES114"
+  },
+  {
+    "name": "thermotoga_maritima_msb8",
+    "accession": "GCF_000230655.2",
+    "taxid": "243274",
+    "species_taxid": "2336",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/230/655/GCF_000230655.2_ASM23065v3/",
+    "sp_reviewed": 567,
+    "organism": "Thermotoga maritima MSB8"
+  },
+  {
+    "name": "proteus_mirabilis_hi4320",
+    "accession": "GCF_000069965.1",
+    "taxid": "529507",
+    "species_taxid": "584",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/069/965/GCF_000069965.1_ASM6996v1/",
+    "sp_reviewed": 546,
+    "organism": "Proteus mirabilis HI4320"
+  },
+  {
+    "name": "deinococcus_radiodurans_r1_atcc",
+    "accession": "GCF_020546685.1",
+    "taxid": "243230",
+    "species_taxid": "1299",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/546/685/GCF_020546685.1_ASM2054668v1/",
+    "sp_reviewed": 526,
+    "organism": "Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539"
+  },
+  {
+    "name": "thermus_thermophilus_hb8",
+    "accession": "GCF_000091545.1",
+    "taxid": "300852",
+    "species_taxid": "274",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/545/GCF_000091545.1_ASM9154v1/",
+    "sp_reviewed": 515,
+    "organism": "Thermus thermophilus HB8"
+  },
+  {
+    "name": "pseudomonas_entomophila_l48",
+    "accession": "GCF_000026105.1",
+    "taxid": "384676",
+    "species_taxid": "312306",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/026/105/GCF_000026105.1_ASM2610v1/",
+    "sp_reviewed": 504,
+    "organism": "Pseudomonas entomophila L48"
+  },
+  {
+    "name": "rickettsia_conorii_malish_7",
+    "accession": "GCF_000007025.1",
+    "taxid": "272944",
+    "species_taxid": "781",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/007/025/GCF_000007025.1_ASM702v1/",
+    "sp_reviewed": 496,
+    "organism": "Rickettsia conorii str. Malish 7"
+  },
+  {
+    "name": "campylobacter_jejuni_jejuni_nctc",
+    "accession": "GCF_000009085.1",
+    "taxid": "192222",
+    "species_taxid": "197",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/009/085/GCF_000009085.1_ASM908v1/",
+    "sp_reviewed": 487,
+    "organism": "Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819"
+  },
+  {
+    "name": "burkholderia_lata",
+    "accession": "GCF_000012945.1",
+    "taxid": "482957",
+    "species_taxid": "482957",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/012/945/GCF_000012945.1_ASM1294v1/",
+    "sp_reviewed": 475,
+    "organism": "Burkholderia lata"
+  },
+  {
+    "name": "methylococcus_capsulatus_bath",
+    "accession": "GCF_000008325.1",
+    "taxid": "243233",
+    "species_taxid": "414",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/008/325/GCF_000008325.1_ASM832v1/",
+    "sp_reviewed": 460,
+    "organism": "Methylococcus capsulatus str. Bath"
+  },
+  {
+    "name": "rickettsia_bellii_rml369_c",
+    "accession": "GCF_000012385.1",
+    "taxid": "336407",
+    "species_taxid": "33990",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/012/385/GCF_000012385.1_ASM1238v1/",
+    "sp_reviewed": 445,
+    "organism": "Rickettsia bellii RML369-C"
+  },
+  {
+    "name": "colwellia_psychrerythraea_34h",
+    "accession": "GCF_000012325.1",
+    "taxid": "167879",
+    "species_taxid": "28229",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/012/325/GCF_000012325.1_ASM1232v1/",
+    "sp_reviewed": 443,
+    "organism": "Colwellia psychrerythraea 34H"
+  },
+  {
+    "name": "chlamydia_trachomatis_d_uw",
+    "accession": "GCF_000008725.1",
+    "taxid": "272561",
+    "species_taxid": "813",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/008/725/GCF_000008725.1_ASM872v1/",
+    "sp_reviewed": 441,
+    "organism": "Chlamydia trachomatis D/UW-3/CX"
+  },
+  {
+    "name": "burkholderia_thailandensis_e264",
+    "accession": "GCF_000012365.1",
+    "taxid": "271848",
+    "species_taxid": "57975",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/012/365/GCF_000012365.1_ASM1236v1/",
+    "sp_reviewed": 435,
+    "organism": "Burkholderia thailandensis E264"
+  },
+  {
+    "name": "chlamydia_pneumoniae_tw_183",
+    "accession": "GCF_000007205.1",
+    "taxid": "182082",
+    "species_taxid": "83558",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/007/205/GCF_000007205.1_ASM720v1/",
+    "sp_reviewed": 430,
+    "organism": "Chlamydia pneumoniae TW-183"
+  },
+  {
+    "name": "aliivibrio_salmonicida_lfi1238",
+    "accession": "GCF_000196495.1",
+    "taxid": "316275",
+    "species_taxid": "40269",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/196/495/GCF_000196495.1_ASM19649v1/",
+    "sp_reviewed": 426,
+    "organism": "Aliivibrio salmonicida LFI1238"
+  },
+  {
+    "name": "chlamydia_muridarum_nigg",
+    "accession": "GCF_000006685.1",
+    "taxid": "243161",
+    "species_taxid": "83560",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/685/GCF_000006685.1_ASM668v1/",
+    "sp_reviewed": 413,
+    "organism": "Chlamydia muridarum str. Nigg"
+  },
+  {
+    "name": "rickettsia_typhi_wilmington",
+    "accession": "GCF_000008045.1",
+    "taxid": "257363",
+    "species_taxid": "785",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/008/045/GCF_000008045.1_ASM804v1/",
+    "sp_reviewed": 408,
+    "organism": "Rickettsia typhi str. Wilmington"
+  },
+  {
+    "name": "burkholderia_ambifaria_ammd",
+    "accession": "GCF_000959545.1",
+    "taxid": "339670",
+    "species_taxid": "152480",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/959/545/GCF_000959545.1_ASM95954v1/",
+    "sp_reviewed": 398,
+    "organism": "Burkholderia ambifaria AMMD"
+  },
+  {
+    "name": "coxiella_burnetii_rsa_493",
+    "accession": "GCF_000007765.2",
+    "taxid": "227377",
+    "species_taxid": "777",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/007/765/GCF_000007765.2_ASM776v2/",
+    "sp_reviewed": 397,
+    "organism": "Coxiella burnetii RSA 493"
+  },
+  {
+    "name": "histophilus_somni_2336",
+    "accession": "GCF_000019405.1",
+    "taxid": "228400",
+    "species_taxid": "731",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/019/405/GCF_000019405.1_ASM1940v1/",
+    "sp_reviewed": 385,
+    "organism": "Histophilus somni 2336"
+  },
+  {
+    "name": "trichodesmium_erythraeum_ims101",
+    "accession": "GCF_000014265.1",
+    "taxid": "203124",
+    "species_taxid": "1206",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/014/265/GCF_000014265.1_ASM1426v1/",
+    "sp_reviewed": 346,
+    "organism": "Trichodesmium erythraeum IMS101"
+  },
+  {
+    "name": "caulobacter_vibrioides_na1000",
+    "accession": "GCF_000022005.1",
+    "taxid": "565050",
+    "species_taxid": "155892",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/022/005/GCF_000022005.1_ASM2200v1/",
+    "sp_reviewed": 340,
+    "organism": "Caulobacter vibrioides NA1000"
+  },
+  {
+    "name": "pseudomonas_putida_nbrc_14164",
+    "accession": "GCF_000412675.1",
+    "taxid": "1211579",
+    "species_taxid": "303",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/412/675/GCF_000412675.1_ASM41267v1/",
+    "sp_reviewed": 335,
+    "organism": "Pseudomonas putida NBRC 14164"
+  },
+  {
+    "name": "nostoc_punctiforme_pcc_73102",
+    "accession": "GCF_000020025.1",
+    "taxid": "63737",
+    "species_taxid": "272131",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/020/025/GCF_000020025.1_ASM2002v1/",
+    "sp_reviewed": 329,
+    "organism": "Nostoc punctiforme PCC 73102"
+  },
+  {
+    "name": "helicobacter_hepaticus_atcc_51449",
+    "accession": "GCF_000007905.1",
+    "taxid": "235279",
+    "species_taxid": "32025",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/007/905/GCF_000007905.1_ASM790v1/",
+    "sp_reviewed": 320,
+    "organism": "Helicobacter hepaticus ATCC 51449"
+  },
+  {
+    "name": "rhodobacter_capsulatus_sb_1003",
+    "accession": "GCF_000021865.1",
+    "taxid": "272942",
+    "species_taxid": "1061",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/021/865/GCF_000021865.1_ASM2186v1/",
+    "sp_reviewed": 316,
+    "organism": "Rhodobacter capsulatus SB 1003"
+  },
+  {
+    "name": "oleidesulfovibrio_alaskensis_g20",
+    "accession": "GCF_000012665.1",
+    "taxid": "207559",
+    "species_taxid": "58180",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/012/665/GCF_000012665.1_ASM1266v1/",
+    "sp_reviewed": 305,
+    "organism": "Oleidesulfovibrio alaskensis G20"
+  },
+  {
+    "name": "prochlorococcus_marinus_mit_9515",
+    "accession": "GCF_000015665.1",
+    "taxid": "167542",
+    "species_taxid": "1219",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/015/665/GCF_000015665.1_ASM1566v1/",
+    "sp_reviewed": 300,
+    "organism": "Prochlorococcus marinus str. MIT 9515"
+  },
+  {
+    "name": "thermotoga_petrophila_rku_1",
+    "accession": "GCF_000016785.1",
+    "taxid": "390874",
+    "species_taxid": "93929",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/016/785/GCF_000016785.1_ASM1678v1/",
+    "sp_reviewed": 289,
+    "organism": "Thermotoga petrophila RKU-1"
+  },
+  {
+    "name": "allorhizobium_ampelinum_s4",
+    "accession": "GCF_000016285.1",
+    "taxid": "311402",
+    "species_taxid": "3025782",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/016/285/GCF_000016285.1_ASM1628v1/",
+    "sp_reviewed": 284,
+    "organism": "Allorhizobium ampelinum S4"
+  },
+  {
+    "name": "dichelobacter_nodosus_vcs1703a",
+    "accession": "GCF_000015345.1",
+    "taxid": "246195",
+    "species_taxid": "870",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/015/345/GCF_000015345.1_ASM1534v1/",
+    "sp_reviewed": 278,
+    "organism": "Dichelobacter nodosus VCS1703A"
+  },
+  {
+    "name": "nitratidesulfovibrio_vulgaris_dp4",
+    "accession": "GCF_000015485.1",
+    "taxid": "391774",
+    "species_taxid": "881",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/015/485/GCF_000015485.1_ASM1548v1/",
+    "sp_reviewed": 278,
+    "organism": "Nitratidesulfovibrio vulgaris DP4"
+  },
+  {
+    "name": "magnetococcus_marinus_mc_1",
+    "accession": "GCF_000014865.1",
+    "taxid": "156889",
+    "species_taxid": "1124597",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/014/865/GCF_000014865.1_ASM1486v1/",
+    "sp_reviewed": 276,
+    "organism": "Magnetococcus marinus MC-1"
+  },
+  {
+    "name": "pediococcus_pentosaceus_atcc_25745",
+    "accession": "GCF_000014505.1",
+    "taxid": "278197",
+    "species_taxid": "1255",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/014/505/GCF_000014505.1_ASM1450v1/",
+    "sp_reviewed": 276,
+    "organism": "Pediococcus pentosaceus ATCC 25745"
+  },
+  {
+    "name": "gloeothece_citriformis_pcc_7424",
+    "accession": "GCF_000021825.1",
+    "taxid": "65393",
+    "species_taxid": "2546356",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/021/825/GCF_000021825.1_ASM2182v1/",
+    "sp_reviewed": 273,
+    "organism": "Gloeothece citriformis PCC 7424"
+  },
+  {
+    "name": "chlamydia_caviae_gpic",
+    "accession": "GCF_000007605.1",
+    "taxid": "227941",
+    "species_taxid": "83557",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/007/605/GCF_000007605.1_ASM760v1/",
+    "sp_reviewed": 269,
+    "organism": "Chlamydia caviae GPIC"
+  },
+  {
+    "name": "deinococcus_geothermalis_dsm_11300",
+    "accession": "GCF_000196275.1",
+    "taxid": "319795",
+    "species_taxid": "68909",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/196/275/GCF_000196275.1_ASM19627v1/",
+    "sp_reviewed": 262,
+    "organism": "Deinococcus geothermalis DSM 11300"
+  },
+  {
+    "name": "treponema_denticola_atcc_35405",
+    "accession": "GCF_000008185.1",
+    "taxid": "243275",
+    "species_taxid": "158",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/008/185/GCF_000008185.1_ASM818v1/",
+    "sp_reviewed": 261,
+    "organism": "Treponema denticola ATCC 35405"
+  },
+  {
+    "name": "helicobacter_acinonychis_sheeba",
+    "accession": "GCF_000009305.1",
+    "taxid": "382638",
+    "species_taxid": "212",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/009/305/GCF_000009305.1_ASM930v1/",
+    "sp_reviewed": 261,
+    "organism": "Helicobacter acinonychis str. Sheeba"
+  },
+  {
+    "name": "leptothrix_cholodnii_6",
+    "accession": "GCF_000019785.1",
+    "taxid": "395495",
+    "species_taxid": "34029",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/019/785/GCF_000019785.1_ASM1978v1/",
+    "sp_reviewed": 260,
+    "organism": "Leptothrix cholodnii SP-6"
+  },
+  {
+    "name": "rickettsia_rickettsii_sheila_smith",
+    "accession": "GCF_000018225.1",
+    "taxid": "392021",
+    "species_taxid": "783",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/018/225/GCF_000018225.1_ASM1822v1/",
+    "sp_reviewed": 252,
+    "organism": "Rickettsia rickettsii str. 'Sheila Smith'"
+  },
+  {
+    "name": "rubrobacter_xylanophilus_dsm_9941",
+    "accession": "GCF_019448335.1",
+    "taxid": "266117",
+    "species_taxid": "49319",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/448/335/GCF_019448335.1_ASM1944833v1/",
+    "sp_reviewed": 246,
+    "organism": "Rubrobacter xylanophilus DSM 9941"
+  },
+  {
+    "name": "xanthobacter_versatilis",
+    "accession": "GCF_043193975.1",
+    "taxid": "78245",
+    "species_taxid": "78245",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/043/193/975/GCF_043193975.1_ASM4319397v1/",
+    "sp_reviewed": 244,
+    "organism": "Xanthobacter versatilis"
+  },
+  {
+    "name": "rickettsia_akari_hartford",
+    "accession": "GCF_000018205.1",
+    "taxid": "293614",
+    "species_taxid": "786",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/018/205/GCF_000018205.1_ASM1820v1/",
+    "sp_reviewed": 241,
+    "organism": "Rickettsia akari str. Hartford"
+  },
+  {
+    "name": "campylobacter_hominis_atcc_baa",
+    "accession": "GCF_000017585.1",
+    "taxid": "360107",
+    "species_taxid": "76517",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/017/585/GCF_000017585.1_ASM1758v1/",
+    "sp_reviewed": 230,
+    "organism": "Campylobacter hominis ATCC BAA-381"
+  },
+  {
+    "name": "chlamydia_felis_fe_c",
+    "accession": "GCF_000009945.1",
+    "taxid": "264202",
+    "species_taxid": "83556",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/009/945/GCF_000009945.1_ASM994v1/",
+    "sp_reviewed": 225,
+    "organism": "Chlamydia felis Fe/C-56"
+  },
+  {
+    "name": "sorangium_cellulosum_so_ce56",
+    "accession": "GCF_000067165.1",
+    "taxid": "448385",
+    "species_taxid": "56",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/067/165/GCF_000067165.1_ASM6716v1/",
+    "sp_reviewed": 216,
+    "organism": "Sorangium cellulosum So ce56"
+  },
+  {
+    "name": "tropheryma_whipplei_tw08_27",
+    "accession": "GCF_000196075.1",
+    "taxid": "218496",
+    "species_taxid": "2039",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/196/075/GCF_000196075.1_ASM19607v1/",
+    "sp_reviewed": 214,
+    "organism": "Tropheryma whipplei TW08/27"
+  },
+  {
+    "name": "roseiflexus_castenholzii_dsm_13941",
+    "accession": "GCF_000017805.1",
+    "taxid": "383372",
+    "species_taxid": "120962",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/017/805/GCF_000017805.1_ASM1780v1/",
+    "sp_reviewed": 213,
+    "organism": "Roseiflexus castenholzii DSM 13941"
+  },
+  {
+    "name": "wolbachia_endosymbiont_of_drosophila",
+    "accession": "GCF_947533255.1",
+    "taxid": "163164",
+    "species_taxid": "163164",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/947/533/255/GCF_947533255.1_wMelPlus_assembly/",
+    "sp_reviewed": 209,
+    "organism": "Wolbachia endosymbiont of Drosophila melanogaster"
+  },
+  {
+    "name": "thermotoga_neapolitana_dsm_4359",
+    "accession": "GCF_000018945.1",
+    "taxid": "309803",
+    "species_taxid": "2337",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/018/945/GCF_000018945.1_ASM1894v1/",
+    "sp_reviewed": 206,
+    "organism": "Thermotoga neapolitana DSM 4359"
+  },
+  {
+    "name": "malacoplasma_penetrans_hf_2",
+    "accession": "GCF_000011225.1",
+    "taxid": "272633",
+    "species_taxid": "28227",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/225/GCF_000011225.1_ASM1122v1/",
+    "sp_reviewed": 195,
+    "organism": "Malacoplasma penetrans HF-2"
+  },
+  {
+    "name": "wolbachia_endosymbiont_strain_trs",
+    "accession": "GCF_000008385.1",
+    "taxid": "292805",
+    "species_taxid": "80849",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/008/385/GCF_000008385.1_ASM838v1/",
+    "sp_reviewed": 194,
+    "organism": "Wolbachia endosymbiont strain TRS of Brugia malayi"
+  },
+  {
+    "name": "mycoplasma_capricolum_capricolum_atcc",
+    "accession": "GCF_000012765.1",
+    "taxid": "340047",
+    "species_taxid": "2095",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/012/765/GCF_000012765.1_ASM1276v1/",
+    "sp_reviewed": 185,
+    "organism": "Mycoplasma capricolum subsp. capricolum ATCC 27343"
+  },
+  {
+    "name": "halothermothrix_orenii_h_168",
+    "accession": "GCF_000020485.1",
+    "taxid": "373903",
+    "species_taxid": "31909",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/020/485/GCF_000020485.1_ASM2048v1/",
+    "sp_reviewed": 179,
+    "organism": "Halothermothrix orenii H 168"
+  },
+  {
+    "name": "desulfatibacillum_aliphaticivorans",
+    "accession": "GCF_000021905.1",
+    "taxid": "218208",
+    "species_taxid": "218208",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/021/905/GCF_000021905.1_ASM2190v1/",
+    "sp_reviewed": 177,
+    "organism": "Desulfatibacillum aliphaticivorans"
+  },
+  {
+    "name": "mesoplasma_florum_l1",
+    "accession": "GCF_000008305.1",
+    "taxid": "265311",
+    "species_taxid": "2151",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/008/305/GCF_000008305.1_ASM830v1/",
+    "sp_reviewed": 170,
+    "organism": "Mesoplasma florum L1"
+  },
+  {
+    "name": "deinococcus_deserti_vcd115",
+    "accession": "GCF_000020685.1",
+    "taxid": "546414",
+    "species_taxid": "310783",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/020/685/GCF_000020685.1_ASM2068v1/",
+    "sp_reviewed": 169,
+    "organism": "Deinococcus deserti VCD115"
+  },
+  {
+    "name": "wolbachia_endosymbiont_of_culex",
+    "accession": "GCF_000073005.1",
+    "taxid": "570417",
+    "species_taxid": "263437",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/073/005/GCF_000073005.1_ASM7300v1/",
+    "sp_reviewed": 160,
+    "organism": "Wolbachia endosymbiont of Culex quinquefasciatus Pel"
+  },
+  {
+    "name": "ureaplasma_parvum_3_atcc",
+    "accession": "GCF_000019345.1",
+    "taxid": "505682",
+    "species_taxid": "134821",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/019/345/GCF_000019345.1_ASM1934v1/",
+    "sp_reviewed": 154,
+    "organism": "Ureaplasma parvum serovar 3 str. ATCC 27815"
+  },
+  {
+    "name": "mycoplasma_mobile_163k",
+    "accession": "GCF_000008365.1",
+    "taxid": "267748",
+    "species_taxid": "2118",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/008/365/GCF_000008365.1_ASM836v1/",
+    "sp_reviewed": 151,
+    "organism": "Mycoplasma mobile 163K"
+  },
+  {
+    "name": "neisseria_gonorrhoeae",
+    "accession": "GCF_013030075.1",
+    "taxid": "485",
+    "species_taxid": "485",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/030/075/GCF_013030075.1_ASM1303007v1/",
+    "sp_reviewed": 140,
+    "organism": "Neisseria gonorrhoeae"
+  },
+  {
+    "name": "yersinia_enterocolitica_palearctica_y11",
+    "accession": "GCF_000253175.1",
+    "taxid": "930944",
+    "species_taxid": "630",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/253/175/GCF_000253175.1_ASM25317v1/",
+    "sp_reviewed": 129,
+    "organism": "Yersinia enterocolitica subsp. palearctica Y11"
+  },
+  {
+    "name": "mesomycoplasma_hyopneumoniae_j",
+    "accession": "GCF_000008205.1",
+    "taxid": "262719",
+    "species_taxid": "2099",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/008/205/GCF_000008205.1_ASM820v1/",
+    "sp_reviewed": 128,
+    "organism": "Mesomycoplasma hyopneumoniae J"
+  },
+  {
+    "name": "azotobacter_vinelandii",
+    "accession": "GCF_055386615.1",
+    "taxid": "354",
+    "species_taxid": "354",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/055/386/615/GCF_055386615.1_ASM5538661v1/",
+    "sp_reviewed": 127,
+    "organism": "Azotobacter vinelandii"
+  },
+  {
+    "name": "pseudomonas_fluorescens",
+    "accession": "GCF_900215245.1",
+    "taxid": "294",
+    "species_taxid": "294",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/215/245/GCF_900215245.1_IMG-taxon_2617270901_annotated_assembly/",
+    "sp_reviewed": 121,
+    "organism": "Pseudomonas fluorescens"
+  },
+  {
+    "name": "agrobacterium_tumefaciens",
+    "accession": "GCF_013318015.2",
+    "taxid": "358",
+    "species_taxid": "358",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/318/015/GCF_013318015.2_ASM1331801v2/",
+    "sp_reviewed": 96,
+    "organism": "Agrobacterium tumefaciens"
+  },
+  {
+    "name": "mycoplasmopsis_agalactiae_pg2",
+    "accession": "GCF_000063605.1",
+    "taxid": "347257",
+    "species_taxid": "2110",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/063/605/GCF_000063605.1_ASM6360v1/",
+    "sp_reviewed": 94,
+    "organism": "Mycoplasmopsis agalactiae PG2"
+  },
+  {
+    "name": "strawberry_lethal_yellows_phytoplasma",
+    "accession": "GCF_000397185.1",
+    "taxid": "980422",
+    "species_taxid": "59748",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/397/185/GCF_000397185.1_ASM39718v1/",
+    "sp_reviewed": 82,
+    "organism": "Strawberry lethal yellows phytoplasma (CPA) str. NZSb11"
+  },
+  {
+    "name": "haemophilus_influenzae",
+    "accession": "GCF_020736045.1",
+    "taxid": "727",
+    "species_taxid": "727",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/736/045/GCF_020736045.1_ASM2073604v1/",
+    "sp_reviewed": 66,
+    "organism": "Haemophilus influenzae"
+  },
+  {
+    "name": "sinorhizobium_meliloti",
+    "accession": "GCF_037023865.1",
+    "taxid": "382",
+    "species_taxid": "382",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/023/865/GCF_037023865.1_ASM3702386v1/",
+    "sp_reviewed": 57,
+    "organism": "Sinorhizobium meliloti"
+  },
+  {
+    "name": "staphylococcus_epidermidis",
+    "accession": "GCF_006094375.1",
+    "taxid": "1282",
+    "species_taxid": "1282",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/094/375/GCF_006094375.1_ASM609437v1/",
+    "sp_reviewed": 55,
+    "organism": "Staphylococcus epidermidis"
+  },
+  {
+    "name": "streptococcus_thermophilus",
+    "accession": "GCF_903886475.1",
+    "taxid": "1308",
+    "species_taxid": "1308",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/903/886/475/GCF_903886475.1_Streptococcus_thermophilus_CIRM_65/",
+    "sp_reviewed": 54,
+    "organism": "Streptococcus thermophilus"
+  },
+  {
+    "name": "burkholderia_cepacia",
+    "accession": "GCF_009586235.1",
+    "taxid": "292",
+    "species_taxid": "292",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/586/235/GCF_009586235.1_ASM958623v1/",
+    "sp_reviewed": 52,
+    "organism": "Burkholderia cepacia"
+  },
+  {
+    "name": "vibrio_alginolyticus",
+    "accession": "GCF_023650915.1",
+    "taxid": "663",
+    "species_taxid": "663",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/650/915/GCF_023650915.1_ASM2365091v1/",
+    "sp_reviewed": 50,
+    "organism": "Vibrio alginolyticus"
+  },
+  {
+    "name": "streptococcus_pyogenes",
+    "accession": "GCF_900475035.1",
+    "taxid": "1314",
+    "species_taxid": "1314",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/475/035/GCF_900475035.1_41965_F01/",
+    "sp_reviewed": 47,
+    "organism": "Streptococcus pyogenes"
+  },
+  {
+    "name": "thermus_aquaticus_y51mc23",
+    "accession": "GCF_001399775.1",
+    "taxid": "498848",
+    "species_taxid": "271",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/399/775/GCF_001399775.1_ASM139977v1/",
+    "sp_reviewed": 47,
+    "organism": "Thermus aquaticus Y51MC23"
+  },
+  {
+    "name": "thermostichus_vulcanus_rupite",
+    "accession": "GCF_022848905.1",
+    "taxid": "2813851",
+    "species_taxid": "32053",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/848/905/GCF_022848905.1_ASM2284890v1/",
+    "sp_reviewed": 45,
+    "organism": "Thermostichus vulcanus str. 'Rupite'"
+  },
+  {
+    "name": "staphylococcus_xylosus",
+    "accession": "GCF_900458755.1",
+    "taxid": "1288",
+    "species_taxid": "1288",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/458/755/GCF_900458755.1_41665_D01/",
+    "sp_reviewed": 40,
+    "organism": "Staphylococcus xylosus"
+  },
+  {
+    "name": "formosa_agariphila_kmm_3901",
+    "accession": "GCF_000723205.1",
+    "taxid": "1347342",
+    "species_taxid": "320324",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/723/205/GCF_000723205.1_FAGA1/",
+    "sp_reviewed": 39,
+    "organism": "Formosa agariphila KMM 3901"
+  },
+  {
+    "name": "niallia_circulans",
+    "accession": "GCF_013267435.1",
+    "taxid": "1397",
+    "species_taxid": "1397",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/267/435/GCF_013267435.1_ASM1326743v1/",
+    "sp_reviewed": 38,
+    "organism": "Niallia circulans"
+  },
+  {
+    "name": "vibrio_harveyi",
+    "accession": "GCF_030060435.1",
+    "taxid": "669",
+    "species_taxid": "669",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/060/435/GCF_030060435.1_ASM3006043v1/",
+    "sp_reviewed": 37,
+    "organism": "Vibrio harveyi"
+  },
+  {
+    "name": "mycobacterium_avium_hominissuis",
+    "accession": "GCF_022175585.2",
+    "taxid": "439334",
+    "species_taxid": "1764",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/175/585/GCF_022175585.2_ASM2217558v2/",
+    "sp_reviewed": 37,
+    "organism": "Mycobacterium avium subsp. hominissuis"
+  },
+  {
+    "name": "legionella_pneumophila",
+    "accession": "GCF_001941585.1",
+    "taxid": "446",
+    "species_taxid": "446",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/941/585/GCF_001941585.1_ASM194158v1/",
+    "sp_reviewed": 36,
+    "organism": "Legionella pneumophila"
+  },
+  {
+    "name": "spiroplasma_citri",
+    "accession": "GCF_001886855.1",
+    "taxid": "2133",
+    "species_taxid": "2133",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/886/855/GCF_001886855.1_ASM188685v1/",
+    "sp_reviewed": 36,
+    "organism": "Spiroplasma citri"
+  },
+  {
+    "name": "streptococcus_pneumoniae",
+    "accession": "GCF_001457635.1",
+    "taxid": "1313",
+    "species_taxid": "1313",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/457/635/GCF_001457635.1_NCTC7465/",
+    "sp_reviewed": 35,
+    "organism": "Streptococcus pneumoniae"
+  },
+  {
+    "name": "proteus_vulgaris",
+    "accession": "GCF_025200655.1",
+    "taxid": "585",
+    "species_taxid": "585",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/200/655/GCF_025200655.1_ASM2520065v1/",
+    "sp_reviewed": 33,
+    "organism": "Proteus vulgaris"
+  },
+  {
+    "name": "leptolyngbya_boryana_iam_m",
+    "accession": "GCF_002142475.1",
+    "taxid": "411966",
+    "species_taxid": "1184",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/142/475/GCF_002142475.1_ASM214247v1/",
+    "sp_reviewed": 31,
+    "organism": "Leptolyngbya boryana IAM M-101"
+  },
+  {
+    "name": "martinezella_rhizogenes",
+    "accession": "GCF_016864595.1",
+    "taxid": "359",
+    "species_taxid": "359",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/864/595/GCF_016864595.1_ASM1686459v1/",
+    "sp_reviewed": 29,
+    "organism": "Martinezella rhizogenes"
+  },
+  {
+    "name": "streptococcus_agalactiae",
+    "accession": "GCF_949788565.1",
+    "taxid": "1311",
+    "species_taxid": "1311",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/788/565/GCF_949788565.1_23495_7_283_h_nanopore/",
+    "sp_reviewed": 29,
+    "organism": "Streptococcus agalactiae"
+  },
+  {
+    "name": "vibrio_anguillarum",
+    "accession": "GCF_003390515.1",
+    "taxid": "55601",
+    "species_taxid": "55601",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/390/515/GCF_003390515.1_ASM339051v1/",
+    "sp_reviewed": 29,
+    "organism": "Vibrio anguillarum"
+  },
+  {
+    "name": "streptococcus_gordonii",
+    "accession": "GCF_019046945.1",
+    "taxid": "1302",
+    "species_taxid": "1302",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/046/945/GCF_019046945.1_ASM1904694v1/",
+    "sp_reviewed": 27,
+    "organism": "Streptococcus gordonii"
+  },
+  {
+    "name": "clostridioides_difficile",
+    "accession": "GCF_018885085.1",
+    "taxid": "1496",
+    "species_taxid": "1496",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/885/085/GCF_018885085.1_ASM1888508v1/",
+    "sp_reviewed": 25,
+    "organism": "Clostridioides difficile"
+  },
+  {
+    "name": "peptoclostridium_acidaminophilum_dsm_3953",
+    "accession": "GCF_000597865.1",
+    "taxid": "1286171",
+    "species_taxid": "1731",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/597/865/GCF_000597865.1_ASM59786v1/",
+    "sp_reviewed": 24,
+    "organism": "Peptoclostridium acidaminophilum DSM 3953"
+  },
+  {
+    "name": "spiroplasma_kunkelii_cr2_3x",
+    "accession": "GCF_001274875.1",
+    "taxid": "273035",
+    "species_taxid": "47834",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/274/875/GCF_001274875.1_ASM127487v1/",
+    "sp_reviewed": 23,
+    "organism": "Spiroplasma kunkelii CR2-3x"
+  },
+  {
+    "name": "limnospira_platensis_nies_39",
+    "accession": "GCF_026000695.1",
+    "taxid": "696747",
+    "species_taxid": "118562",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/000/695/GCF_026000695.1_ASM2600069v2/",
+    "sp_reviewed": 23,
+    "organism": "Limnospira platensis NIES-39"
+  },
+  {
+    "name": "helicobacter_pylori",
+    "accession": "GCF_025998455.1",
+    "taxid": "210",
+    "species_taxid": "210",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/998/455/GCF_025998455.1_ASM2599845v1/",
+    "sp_reviewed": 21,
+    "organism": "Helicobacter pylori"
+  },
+  {
+    "name": "photobacterium_leiognathi_mandapamensis",
+    "accession": "GCF_048537465.1",
+    "taxid": "48408",
+    "species_taxid": "553611",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/537/465/GCF_048537465.1_Sc16.3/",
+    "sp_reviewed": 21,
+    "organism": "Photobacterium leiognathi subsp. mandapamensis"
+  },
+  {
+    "name": "chlamydia_psittaci_6bc",
+    "accession": "GCF_000204255.1",
+    "taxid": "331636",
+    "species_taxid": "83554",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/204/255/GCF_000204255.1_ASM20425v1/",
+    "sp_reviewed": 21,
+    "organism": "Chlamydia psittaci 6BC"
+  },
+  {
+    "name": "fructilactobacillus_sanfranciscensis",
+    "accession": "GCF_029023685.1",
+    "taxid": "1625",
+    "species_taxid": "1625",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/023/685/GCF_029023685.1_ASM2902368v1/",
+    "sp_reviewed": 20,
+    "organism": "Fructilactobacillus sanfranciscensis"
+  },
+  {
+    "name": "megalodesulfovibrio_gigas_dsm_1382",
+    "accession": "GCF_000468495.1",
+    "taxid": "1121448",
+    "species_taxid": "879",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/468/495/GCF_000468495.1_ASM46849v1/",
+    "sp_reviewed": 20,
+    "organism": "Megalodesulfovibrio gigas DSM 1382 = ATCC 19364"
+  },
+  {
+    "name": "prochlorothrix_hollandica_pcc_9006",
+    "accession": "GCF_000332315.1",
+    "taxid": "317619",
+    "species_taxid": "1223",
+    "ftp_path": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/332/315/GCF_000332315.1_ASM33231v1/",
+    "sp_reviewed": 20,
+    "organism": "Prochlorothrix hollandica PCC 9006 = CALU 1027"
+  }
+]

@@ -1,0 +1,32 @@
+% =================================================================================================
+% numbers_article.tex - the hand-maintained macros: documentation-sourced constants with no result JSON, each with
+% its source. Every macro with a data source is GENERATED, into numbers.tex (code/make_numbers.py) or
+% numbers_article_gen.tex (code/make_numbers_article.py, run by make_numbers.py; \input below).
+% =================================================================================================
+\input{numbers_article_gen}
+
+% ---- Training corpus, measured: the per-genome training records of the code repository's data pipeline
+%      (Total_ORFs / Positive_ORFs summed over 678 per-genome rows).
+\newcommand{\corpCand}{254{,}433{,}713}   % sum of Total_ORFs
+\newcommand{\corpNrec}{678}             % per-genome rows with recorded counts (of \Ncorpus)
+\newcommand{\corpPos}{2{,}489{,}291}      % sum of Positive_ORFs
+\newcommand{\corpPosPct}{0.98}            % 100 * pos / cand
+
+% ---- Weighted-interval-scheduling overlap budget of the released code, used by every producer in this
+%      paper: gene_finder/inference/post_processing/wis.py DEFAULT_WIS_OVERLAP_BUDGET = 60, mirrored in
+%      the C++ engine.
+\newcommand{\wisBudget}{60}
+
+% ---- GeneLM model size: parameters of the Hugging Face checkpoints GeneLM loads,
+%      Genereux-akotenou/BacteriaCDS-DNABERT-K6-89M and .../BacteriaTIS-DNABERT-K6-89M (counted from the
+%      model.safetensors headers: 89,192,962 elements each, of which 512 are the int64 position_ids buffer
+%      -> 89,192,450 float32 parameters per model; BERT-base, 12 layers, hidden 768).
+\newcommand{\glmParamsM}{89.2}
+
+% ---- Table-4/25 training slice of the released model (manifests/training_slice_t4t25.csv: 105 table-4 RefSeq
+%      Mollicutes + 27 table-25 GenBank MAGs; in the code repository scripts/data/full_table/full_table_genomes.tsv,
+%      split "train").
+\newcommand{\tfSliceFourN}{105}
+\newcommand{\partHexGenomes}{150}   % partial-gene hexamer table: genomes it was built from (manifests/partial_hexamer_genomes.txt)
+\newcommand{\tfSliceTwentyFiveN}{27}
+

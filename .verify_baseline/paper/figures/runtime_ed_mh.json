@@ -1,0 +1,17 @@
+{
+ "megahit_on": {
+  "classify": 1.08,
+  "fasta": 0.0,
+  "orf": 1.69,
+  "output": 0.56,
+  "post": 0.23,
+  "score_cand": 17.966,
+  "score_enc": 74.451,
+  "score_prep": 0.984,
+  "startup_cuda": 2.5,
+  "startup_engines": 0.65,
+  "startup_process": 0.05,
+  "teardown": 0.02,
+  "wall_ms": 5974.21
+ }
+}

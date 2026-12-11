@@ -1,0 +1,4073 @@
+{
+ "n_train_catalogue": 685,
+ "n_train_species_resolved": 685,
+ "genomes": {
+  "Acidobacteria_bacterium_Mor1_genomic.fasta": {
+   "assembly": "GCA_001664505.1",
+   "species_taxid": "1660251",
+   "species": "Acidobacteria bacterium Mor1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Aciduliprofundum_boonei_T469_genomic.fasta": {
+   "assembly": "GCF_000025665.1",
+   "species_taxid": "379547",
+   "species": "Candidatus Aciduliprofundum boonei",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Aciduliprofundum_sp_MAR08-339_genomic.fasta": {
+   "assembly": "GCF_000327505.1",
+   "species_taxid": "673860",
+   "species": "Candidatus Aciduliprofundum sp. MAR08-339",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Acinetobacter_venetianus_VE-C3_genomic.fasta": {
+   "assembly": "GCF_000308235.1",
+   "species_taxid": "52133",
+   "species": "Acinetobacter venetianus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Actinoalloteichus_hymeniacidonis_strain_HPA177_DSM_45092_genomic.fasta": {
+   "assembly": "GCF_001747425.1",
+   "species_taxid": "340345",
+   "species": "Actinoalloteichus hymeniacidonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Actinoalloteichus_sp_ADI127-7_genomic.fasta": {
+   "assembly": "GCF_001941625.1",
+   "species_taxid": "1612552",
+   "species": "Actinoalloteichus fjordicus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Actinoalloteichus_sp_GBA129-24_genomic.fasta": {
+   "assembly": "GCF_001941645.1",
+   "species_taxid": "1612551",
+   "species": "Actinoalloteichus sp. GBA129-24",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Aeromonas_salmonicida_subsp_salmonicida_A449_genomic.fasta": {
+   "assembly": "GCF_000196395.1",
+   "species_taxid": "645",
+   "species": "Aeromonas salmonicida",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Aeropyrum_camini_SY1_JCM_12091_genomic.fasta": {
+   "assembly": "GCF_000591035.1",
+   "species_taxid": "229980",
+   "species": "Aeropyrum camini",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Aeropyrum_pernix_K1_genomic.fasta": {
+   "assembly": "GCF_000011125.1",
+   "species_taxid": "56636",
+   "species": "Aeropyrum pernix",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Agarivorans_gilvus_strain_WH0801_genomic.fasta": {
+   "assembly": "GCF_001420915.1",
+   "species_taxid": "680279",
+   "species": "Agarivorans gilvus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Agrococcus_jejuensis_strain_DSM_22002_genomic.fasta": {
+   "assembly": "GCF_900099705.1",
+   "species_taxid": "399736",
+   "species": "Agrococcus jejuensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alcanivorax_borkumensis_SK2_genomic.fasta": {
+   "assembly": "GCF_000009365.1",
+   "species_taxid": "59754",
+   "species": "Alcanivorax borkumensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Alcanivorax_dieselolei_B5_genomic.fasta": {
+   "assembly": "GCF_000300005.1",
+   "species_taxid": "285091",
+   "species": "Alloalcanivorax dieselolei",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Alcanivorax_sp_W11-5_genomic.fasta": {
+   "assembly": "GCF_000299335.2",
+   "species_taxid": "1306787",
+   "species": "Isoalcanivorax pacificus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Algibacter_sp_HZ22_genomic.fasta": {
+   "assembly": "GCF_001310225.1",
+   "species_taxid": "1736674",
+   "species": "Pseudalgibacter alginicilyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Aliivibrio_salmonicida_LFI1238_genomic.fasta": {
+   "assembly": "GCF_000196495.1",
+   "species_taxid": "40269",
+   "species": "Aliivibrio salmonicida",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Altererythrobacter_atlanticus_strain_26DY36_genomic.fasta": {
+   "assembly": "GCF_001008165.2",
+   "species_taxid": "1267766",
+   "species": "Croceibacterium atlanticum",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Altererythrobacter_dongtanensis_strain_KCTC_22672_genomic.fasta": {
+   "assembly": "GCF_001698205.1",
+   "species_taxid": "692370",
+   "species": "Tsuneonella dongtanensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Altererythrobacter_epoxidivorans_CGMCC_17731_genomic.fasta": {
+   "assembly": "GCF_001281485.1",
+   "species_taxid": "361183",
+   "species": "Altererythrobacter epoxidivorans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Altererythrobacter_ishigakiensis_strain_NBRC_107699_genomic.fasta": {
+   "assembly": "GCF_001663155.1",
+   "species_taxid": "476157",
+   "species": "Altererythrobacter ishigakiensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Altererythrobacter_marensis_strain_KCTC_22370_genomic.fasta": {
+   "assembly": "GCF_001028625.1",
+   "species_taxid": "543877",
+   "species": "Pelagerythrobacter marensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Altererythrobacter_namhicola_strain_JCM_16345_genomic.fasta": {
+   "assembly": "GCF_001687545.1",
+   "species_taxid": "645517",
+   "species": "Paraurantiacibacter namhicola",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_australica_H_17_genomic.fasta": {
+   "assembly": "GCF_000730385.1",
+   "species_taxid": "589873",
+   "species": "Alteromonas australica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_ATCC_27126_genomic.fasta": {
+   "assembly": "GCF_000172635.2",
+   "species_taxid": "28108",
+   "species": "Alteromonas macleodii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_AltDE1_genomic.fasta": {
+   "assembly": "GCF_000310085.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_Aegean_Sea_MED64_genomic.fasta": {
+   "assembly": "GCF_000439495.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_Balearic_Sea_AD45_genomic.fasta": {
+   "assembly": "GCF_000300175.1",
+   "species_taxid": "28108",
+   "species": "Alteromonas macleodii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_Black_Sea_11_genomic.fasta": {
+   "assembly": "GCF_000299995.1",
+   "species_taxid": "28108",
+   "species": "Alteromonas macleodii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_Deep_ecotype_genomic.fasta": {
+   "assembly": "GCF_000020585.3",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_English_Channel_615_genomic.fasta": {
+   "assembly": "GCF_000439475.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_English_Channel_673_genomic.fasta": {
+   "assembly": "GCF_000299955.1",
+   "species_taxid": "28108",
+   "species": "Alteromonas macleodii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_Ionian_Sea_U4_genomic.fasta": {
+   "assembly": "GCF_000310085.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_Ionian_Sea_U7_genomic.fasta": {
+   "assembly": "GCF_000439535.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_Ionian_Sea_U8_genomic.fasta": {
+   "assembly": "GCF_000439555.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_Ionian_Sea_UM4b_genomic.fasta": {
+   "assembly": "GCF_000439595.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_macleodii_str_Ionian_Sea_UM7_genomic.fasta": {
+   "assembly": "GCF_000310085.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_mediterranea_strain_AR43_genomic.fasta": {
+   "assembly": "GCF_001886455.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_mediterranea_strain_CP48_genomic.fasta": {
+   "assembly": "GCF_001886395.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_mediterranea_strain_CP49_genomic.fasta": {
+   "assembly": "GCF_001886415.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_mediterranea_strain_RG65_genomic.fasta": {
+   "assembly": "GCF_001886435.1",
+   "species_taxid": "314275",
+   "species": "Alteromonas mediterranea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_sp_Mex14_genomic.fasta": {
+   "assembly": "GCA_001886375.1",
+   "species_taxid": "1917157",
+   "species": "Alteromonas sp. Mex14",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_sp_RW2A1_genomic.fasta": {
+   "assembly": "GCF_001886475.1",
+   "species_taxid": "1917158",
+   "species": "Alteromonas sp. RW2A1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_sp_SN2_genomic.fasta": {
+   "assembly": "GCF_000213655.1",
+   "species_taxid": "715451",
+   "species": "Alteromonas naphthalenivorans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Alteromonas_stellipolaris_LMG_21856_genomic.fasta": {
+   "assembly": "GCF_001433715.1",
+   "species_taxid": "233316",
+   "species": "Alteromonas stellipolaris",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Alteromonas_stellipolaris_strain_PQQ-42_genomic.fasta": {
+   "assembly": "GCF_001632765.1",
+   "species_taxid": "233316",
+   "species": "Alteromonas stellipolaris",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Alteromonas_stellipolaris_strain_PQQ-44_genomic.fasta": {
+   "assembly": "GCF_001632825.1",
+   "species_taxid": "233316",
+   "species": "Alteromonas stellipolaris",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Arcanobacterium_phocae_strain_DSM_10002_genomic.fasta": {
+   "assembly": "GCF_900105865.1",
+   "species_taxid": "131112",
+   "species": "Arcanobacterium phocae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Archaeoglobus_fulgidus_DSM_4304_genomic.fasta": {
+   "assembly": "GCF_000008665.1",
+   "species_taxid": "2234",
+   "species": "Archaeoglobus fulgidus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Archaeoglobus_fulgidus_DSM_8774_genomic.fasta": {
+   "assembly": "GCF_000734035.1",
+   "species_taxid": "2234",
+   "species": "Archaeoglobus fulgidus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Archaeoglobus_profundus_DSM_5631_genomic.fasta": {
+   "assembly": "GCF_000025285.1",
+   "species_taxid": "84156",
+   "species": "Archaeoglobus profundus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Archaeoglobus_veneficus_SNP6_genomic.fasta": {
+   "assembly": "GCF_000194625.1",
+   "species_taxid": "58290",
+   "species": "Archaeoglobus veneficus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Arthrobacter_sp_PAMC25486_genomic.fasta": {
+   "assembly": "GCF_000785535.1",
+   "species_taxid": "1494608",
+   "species": "Arthrobacter sp. PAMC 25486",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Bacillus_infantis_NRRL_B-14911_genomic.fasta": {
+   "assembly": "GCF_000473245.1",
+   "species_taxid": "324767",
+   "species": "Bacillus infantis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Bacillus_safensis_strain_KCTC_12796BP_genomic.fasta": {
+   "assembly": "GCF_001895885.1",
+   "species_taxid": "561879",
+   "species": "Bacillus safensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Bacillus_sp_Alg07_genomic.fasta": {
+   "assembly": "GCF_001889165.1",
+   "species_taxid": "1547283",
+   "species": "Metabacillus harenarius",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Bacillus_sp_Pc3_genomic.fasta": {
+   "assembly": "GCF_000815145.1",
+   "species_taxid": "1446792",
+   "species": "Bacillus sp. Pc3",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Bacillus_velezensis_strain_9912D_genomic.fasta": {
+   "assembly": "GCF_001857985.1",
+   "species_taxid": "492670",
+   "species": "Bacillus velezensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Bacteriovorax_marinus_SJ_genomic.fasta": {
+   "assembly": "GCF_000210915.2",
+   "species_taxid": "97084",
+   "species": "Halobacteriovorax marinus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Bdellovibrio_bacteriovorus_strain_109J_genomic.fasta": {
+   "assembly": "GCF_000691605.1",
+   "species_taxid": "959",
+   "species": "Bdellovibrio bacteriovorus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Belliella_baltica_DSM_15883_genomic.fasta": {
+   "assembly": "GCF_000265405.1",
+   "species_taxid": "232259",
+   "species": "Belliella baltica",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Brucella_ceti_TE10759-12_genomic.fasta": {
+   "assembly": "GCF_000590795.1",
+   "species_taxid": "120577",
+   "species": "Brucella ceti",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Brucella_ceti_TE28753-12_genomic.fasta": {
+   "assembly": "GCF_000590815.1",
+   "species_taxid": "120577",
+   "species": "Brucella ceti",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Brucella_pinnipedialis_B2_94_genomic.fasta": {
+   "assembly": "GCF_000221005.1",
+   "species_taxid": "120576",
+   "species": "Brucella pinnipedialis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Brucella_sp_141012304_genomic.fasta": {
+   "assembly": "GCF_900095155.1",
+   "species_taxid": "1218315",
+   "species": "Brucella inopinata",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Caldithrix_abyssi_DSM_13497_genomic.fasta": {
+   "assembly": "GCF_001886815.1",
+   "species_taxid": "187145",
+   "species": "Caldithrix abyssi",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Campylobacter_lari_strain_Slaughter_Beach_genomic.fasta": {
+   "assembly": "GCF_001017575.1",
+   "species_taxid": "201",
+   "species": "Campylobacter lari",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Campylobacter_peloridis_LMG_23910_genomic.fasta": {
+   "assembly": "GCF_000816785.1",
+   "species_taxid": "488546",
+   "species": "Campylobacter peloridis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Aquiluna_sp_UB-MaderosW2red_genomic.fasta": {
+   "assembly": "GCF_900100865.1",
+   "species_taxid": "1855377",
+   "species": "Candidatus Aquiluna sp. UB-MaderosW2red",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Atelocyanobacterium_thalassa_isolate_ALOHA_genomic.fasta": {
+   "assembly": "GCF_000025125.1",
+   "species_taxid": "713887",
+   "species": "Candidatus Atelocyanobacterium thalassae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Endolissoclinum_faulkneri_L5_genomic.fasta": {
+   "assembly": "GCF_000510265.1",
+   "species_taxid": "1263979",
+   "species": "Candidatus Endolissoclinum faulkneri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Endolissoclinum_patella_L2_genomic.fasta": {
+   "assembly": "GCF_000319385.1",
+   "species_taxid": "1263979",
+   "species": "Candidatus Endolissoclinum faulkneri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Gloeomargarita_lithophora_D10_genomic.fasta": {
+   "assembly": "GCF_001870225.1",
+   "species_taxid": "1188228",
+   "species": "Gloeomargarita lithophora",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Nitrosopelagicus_brevis_CN25_genomic.fasta": {
+   "assembly": "GCF_000812185.1",
+   "species_taxid": "1410606",
+   "species": "Candidatus Nitrosopelagicus brevis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Nitrosopumilus_koreensis_AR1_genomic.fasta": {
+   "assembly": "GCF_000299365.1",
+   "species_taxid": "1510466",
+   "species": "Candidatus Nitrosopumilus koreensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Nitrosopumilus_sp_AR2_genomic.fasta": {
+   "assembly": "GCF_000299395.1",
+   "species_taxid": "1229909",
+   "species": "Candidatus Nitrosopumilus sediminis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Nitrosopumilus_sp_D3C_genomic.fasta": {
+   "assembly": "GCF_000875775.1",
+   "species_taxid": "1582439",
+   "species": "Nitrosopumilus piranensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Nitrosopumilus_sp_NF5_genomic.fasta": {
+   "assembly": "GCF_000956175.1",
+   "species_taxid": "1580092",
+   "species": "Nitrosopumilus adriaticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Pelagibacter_sp_IMCC9063_genomic.fasta": {
+   "assembly": "GCF_000195085.1",
+   "species_taxid": "1002672",
+   "species": "Candidatus Pelagibacter sp. IMCC9063",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Pelagibacter_ubique_HTCC1062_genomic.fasta": {
+   "assembly": "GCF_000012345.1",
+   "species_taxid": "198252",
+   "species": "Candidatus Pelagibacter communis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Puniceispirillum_marinum_IMCC1322_genomic.fasta": {
+   "assembly": "GCF_000024465.1",
+   "species_taxid": "767892",
+   "species": "Puniceispirillum marinum (SeqCode)",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Ruthia_magnifica_str_Cm_Calyptogena_magnifica_genomic.fasta": {
+   "assembly": "GCF_000015105.1",
+   "species_taxid": "386487",
+   "species": "Candidatus Ruthturnera calyptogenae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Thioglobus_singularis_PS1_genomic.fasta": {
+   "assembly": "GCF_001281385.1",
+   "species_taxid": "1427364",
+   "species": "Pseudothioglobus singularis (SeqCode)",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Thioglobus_singularis_strain_GG2_genomic.fasta": {
+   "assembly": "GCF_001682155.1",
+   "species_taxid": "1427364",
+   "species": "Pseudothioglobus singularis (SeqCode)",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Thioglobus_sp_EF1_genomic.fasta": {
+   "assembly": "GCF_001293165.1",
+   "species_taxid": "1705394",
+   "species": "Candidatus Thioglobus autotrophicus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Candidatus_Vesicomyosocius_okutanii_HA_genomic.fasta": {
+   "assembly": "GCF_000010405.1",
+   "species_taxid": "412965",
+   "species": "Candidatus Vesicomyidisocius calyptogenae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Carnobacterium_sp_17-4_genomic.fasta": {
+   "assembly": "GCF_000195575.1",
+   "species_taxid": "208596",
+   "species": "Carnobacterium sp. 17-4",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Celeribacter_indicus_P73_genomic.fasta": {
+   "assembly": "GCF_000819565.1",
+   "species_taxid": "1208324",
+   "species": "Celeribacter indicus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Celeribacter_marinus_strain_IMCC12053_genomic.fasta": {
+   "assembly": "GCF_001308265.1",
+   "species_taxid": "1397108",
+   "species": "Celeribacter marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cellulophaga_algicola_DSM_14237_genomic.fasta": {
+   "assembly": "GCF_000186265.1",
+   "species_taxid": "59600",
+   "species": "Cellulophaga algicola",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Cellulophaga_baltica_18_genomic.fasta": {
+   "assembly": "GCF_000468615.2",
+   "species_taxid": "76594",
+   "species": "Cellulophaga baltica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cellulophaga_baltica_NN016038_genomic.fasta": {
+   "assembly": "GCF_000477035.2",
+   "species_taxid": "76594",
+   "species": "Cellulophaga baltica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cellulophaga_lytica_DSM_7489_genomic.fasta": {
+   "assembly": "GCF_000190595.1",
+   "species_taxid": "979",
+   "species": "Cellulophaga lytica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cellulophaga_lytica_strain_DAU203_genomic.fasta": {
+   "assembly": "GCF_001941605.1",
+   "species_taxid": "979",
+   "species": "Cellulophaga lytica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cellulophaga_lytica_strain_HI1_genomic.fasta": {
+   "assembly": "GCF_000750195.1",
+   "species_taxid": "979",
+   "species": "Cellulophaga lytica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cenarchaeum_symbiosum_A_genomic.fasta": {
+   "assembly": "GCF_000200715.1",
+   "species_taxid": "46770",
+   "species": "Candidatus Cenarchaeum symbiosum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Chloroherpeton_thalassium_ATCC_35110_genomic.fasta": {
+   "assembly": "GCF_000020525.1",
+   "species_taxid": "100716",
+   "species": "Chloroherpeton thalassium",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Chromohalobacter_salexigens_DSM_3043_genomic.fasta": {
+   "assembly": "GCF_000055785.1",
+   "species_taxid": "141390",
+   "species": "Chromohalobacter israelensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Citromicrobium_sp_JL477_genomic.fasta": {
+   "assembly": "GCF_001304795.1",
+   "species_taxid": "1634516",
+   "species": "Citromicrobium sp. JL477",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Clostridium_botulinum_202F_genomic.fasta": {
+   "assembly": "GCF_000789355.1",
+   "species_taxid": "1491",
+   "species": "Clostridium botulinum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Clostridium_stercorarium_subsp_thermolacticum_DSM_2910_genomic.fasta": {
+   "assembly": "GCF_001697245.1",
+   "species_taxid": "1510",
+   "species": "Thermoclostridium stercorarium",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Colwellia_psychrerythraea_34H_genomic.fasta": {
+   "assembly": "GCF_000012325.1",
+   "species_taxid": "28229",
+   "species": "Colwellia psychrerythraea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Colwellia_sp_MT41_genomic.fasta": {
+   "assembly": "GCF_001444365.1",
+   "species_taxid": "58049",
+   "species": "Colwellia sp. MT41",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Colwellia_sp_PAMC_20917_genomic.fasta": {
+   "assembly": "GCF_001767295.1",
+   "species_taxid": "1816218",
+   "species": "Colwellia sp. PAMC 20917",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Confluentimicrobium_sp_EMB200-NS6_genomic.fasta": {
+   "assembly": "GCF_001305615.1",
+   "species_taxid": "1609966",
+   "species": "Actibacterium sp. EMB200-NS6",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Coraliomargarita_akajimensis_DSM_45221_genomic.fasta": {
+   "assembly": "GCF_000025905.1",
+   "species_taxid": "395922",
+   "species": "Coraliomargarita akajimensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Corynebacterium_marinum_DSM_44953_genomic.fasta": {
+   "assembly": "GCF_000835165.1",
+   "species_taxid": "349751",
+   "species": "Corynebacterium marinum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Corynebacterium_maris_DSM_45190_genomic.fasta": {
+   "assembly": "GCF_000442645.1",
+   "species_taxid": "575200",
+   "species": "Corynebacterium maris",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Corynebacterium_phocae_strain_M408_89_1_genomic.fasta": {
+   "assembly": "GCF_001941565.1",
+   "species_taxid": "161895",
+   "species": "Corynebacterium phocae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Corynebacterium_sphenisci_DSM_44792_genomic.fasta": {
+   "assembly": "GCF_001941505.1",
+   "species_taxid": "191493",
+   "species": "Corynebacterium sphenisci",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Corynebacterium_stationis_strain_622_DSM_20302_genomic.fasta": {
+   "assembly": "GCF_001941345.1",
+   "species_taxid": "1705",
+   "species": "Corynebacterium stationis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Croceibacter_atlanticus_HTCC2559_genomic.fasta": {
+   "assembly": "GCF_000196315.1",
+   "species_taxid": "313588",
+   "species": "Croceibacter atlanticus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Croceicoccus_naphthovorans_strain_PQ-2_genomic.fasta": {
+   "assembly": "GCF_001028705.1",
+   "species_taxid": "1348774",
+   "species": "Croceicoccus naphthovorans",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Cupriavidus_sp_USMAA1020_genomic.fasta": {
+   "assembly": "GCF_001854325.1",
+   "species_taxid": "367825",
+   "species": "Cupriavidus malaysiensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cyanothece_sp_ATCC_51142_genomic.fasta": {
+   "assembly": "GCF_000017845.1",
+   "species_taxid": "2546360",
+   "species": "Crocosphaera subtropica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cyclobacterium_amurskyense_strain_KCTC_12363_genomic.fasta": {
+   "assembly": "GCF_001050135.1",
+   "species_taxid": "320787",
+   "species": "Cyclobacterium amurskyense",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cyclobacterium_marinum_DSM_745_genomic.fasta": {
+   "assembly": "GCF_000222485.1",
+   "species_taxid": "104",
+   "species": "Cyclobacterium marinum",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Cycloclasticus_sp_P1_genomic.fasta": {
+   "assembly": "GCF_000299965.1",
+   "species_taxid": "385025",
+   "species": "Cycloclasticus sp. P1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Cycloclasticus_zancles_78-ME_genomic.fasta": {
+   "assembly": "GCF_000442595.1",
+   "species_taxid": "1329899",
+   "species": "Cycloclasticus zancles",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Deferribacter_desulfuricans_SSM1_genomic.fasta": {
+   "assembly": "GCF_000010985.1",
+   "species_taxid": "197162",
+   "species": "Deferribacter desulfuricans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Denitrovibrio_acetiphilus_DSM_12809_genomic.fasta": {
+   "assembly": "GCF_000025725.1",
+   "species_taxid": "118000",
+   "species": "Denitrovibrio acetiphilus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Desulfobacterium_autotrophicum_HRM2_genomic.fasta": {
+   "assembly": "GCF_000020365.1",
+   "species_taxid": "2296",
+   "species": "Desulforapulum autotrophicum",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Desulfobacula_toluolica_Tol2_genomic.fasta": {
+   "assembly": "GCF_000307105.1",
+   "species_taxid": "28223",
+   "species": "Desulfobacula toluolica",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Desulfocapsa_sulfexigens_DSM_10523_genomic.fasta": {
+   "assembly": "GCF_000341395.1",
+   "species_taxid": "65555",
+   "species": "Desulfocapsa sulfexigens",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Desulfococcus_multivorans_strain_DSM_2059_genomic.fasta": {
+   "assembly": "GCF_001854245.1",
+   "species_taxid": "897",
+   "species": "Desulfococcus multivorans",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Desulfotalea_psychrophila_LSv54_genomic.fasta": {
+   "assembly": "GCF_000025945.1",
+   "species_taxid": "84980",
+   "species": "Desulfotalea psychrophila",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Desulfotomaculum_reducens_MI-1_genomic.fasta": {
+   "assembly": "GCF_000016165.1",
+   "species_taxid": "59610",
+   "species": "Desulforamulus reducens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Desulfovibrio_africanus_str_Walvis_Bay_genomic.fasta": {
+   "assembly": "GCF_000212675.2",
+   "species_taxid": "873",
+   "species": "Desulfocurvibacter africanus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Desulfovibrio_desulfuricans_ND132_genomic.fasta": {
+   "assembly": "GCF_000189295.2",
+   "species_taxid": "641491",
+   "species": "Pseudodesulfovibrio mercurii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Desulfovibrio_hydrothermalis_AM13_genomic.fasta": {
+   "assembly": "GCF_000331025.1",
+   "species_taxid": "191026",
+   "species": "Maridesulfovibrio hydrothermalis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Desulfovibrio_piezophilus_strain_C1TLV30_genomic.fasta": {
+   "assembly": "GCF_000341895.1",
+   "species_taxid": "879567",
+   "species": "Pseudodesulfovibrio piezophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Desulfovibrio_salexigens_DSM_2638_genomic.fasta": {
+   "assembly": "GCF_000023445.1",
+   "species_taxid": "880",
+   "species": "Maridesulfovibrio salexigens",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Desulfurobacterium_thermolithotrophum_DSM_11699_genomic.fasta": {
+   "assembly": "GCF_000191045.1",
+   "species_taxid": "64160",
+   "species": "Desulfurobacterium thermolithotrophum",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Dinoroseobacter_shibae_DFL_12_genomic.fasta": {
+   "assembly": "GCF_000018145.1",
+   "species_taxid": "215813",
+   "species": "Dinoroseobacter shibae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Dokdonia_donghaensis_DSW-1_genomic.fasta": {
+   "assembly": "GCF_001653755.1",
+   "species_taxid": "326320",
+   "species": "Dokdonia donghaensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Dokdonia_sp_MED134_genomic.fasta": {
+   "assembly": "GCF_000152925.2",
+   "species_taxid": "313590",
+   "species": "Dokdonia sp. MED134",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Dokdonia_sp_PRO95_genomic.fasta": {
+   "assembly": "GCF_000355805.1",
+   "species_taxid": "1239415",
+   "species": "Dokdonia sp. PRO95",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Donghicola_sp_JLT3646_genomic.fasta": {
+   "assembly": "GCF_001908835.1",
+   "species_taxid": "1920883",
+   "species": "Marivivens sp. JLT3646",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Draconibacterium_orientale_strain_FH5_genomic.fasta": {
+   "assembly": "GCF_000626635.1",
+   "species_taxid": "1168034",
+   "species": "Draconibacterium orientale",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Echinicola_vietnamensis_DSM_17526_genomic.fasta": {
+   "assembly": "GCF_000325705.1",
+   "species_taxid": "390884",
+   "species": "Echinicola vietnamensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Edwardsiella_piscicida_strain_S11-285_genomic.fasta": {
+   "assembly": "GCF_001729265.1",
+   "species_taxid": "1263550",
+   "species": "Edwardsiella piscicida",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Edwardsiella_tarda_080813_genomic.fasta": {
+   "assembly": "GCF_000264765.2",
+   "species_taxid": "1821960",
+   "species": "Edwardsiella anguillarum",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Edwardsiella_tarda_EIB202_genomic.fasta": {
+   "assembly": "GCF_000020865.1",
+   "species_taxid": "1263550",
+   "species": "Edwardsiella piscicida",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Erythrobacter_gangjinensis_strain_JCM_15420_genomic.fasta": {
+   "assembly": "GCF_001886695.1",
+   "species_taxid": "502682",
+   "species": "Aurantiacibacter gangjinensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Erythrobacter_litoralis_HTCC2594_genomic.fasta": {
+   "assembly": "GCF_000013005.1",
+   "species_taxid": "39960",
+   "species": "Erythrobacter litoralis",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Erythrobacter_litoralis_strain_DSM_8509_genomic.fasta": {
+   "assembly": "GCF_001719165.1",
+   "species_taxid": "39960",
+   "species": "Erythrobacter litoralis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Erythrobacter_sp_s21-N3_genomic.fasta": {
+   "assembly": "GCF_001077815.2",
+   "species_taxid": "1648404",
+   "species": "Aurantiacibacter atlanticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Ferrimonas_balearica_DSM_9799_genomic.fasta": {
+   "assembly": "GCF_000148645.1",
+   "species_taxid": "44012",
+   "species": "Ferrimonas balearica",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Ferroglobus_placidus_DSM_10642_genomic.fasta": {
+   "assembly": "GCF_000025505.1",
+   "species_taxid": "54261",
+   "species": "Ferroglobus placidus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Fervidobacterium_pennivorans_strain_DYC_genomic.fasta": {
+   "assembly": "GCF_001644665.1",
+   "species_taxid": "3389972",
+   "species": "Fervidobacterium ngatamarikiense",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Fibrella_aestuarina_strain_BUZ_2_genomic.fasta": {
+   "assembly": "GCF_000331105.1",
+   "species_taxid": "651143",
+   "species": "Fibrella aestuarina",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Filomicrobium_sp_W1_genomic.fasta": {
+   "assembly": "GCF_000981565.1",
+   "species_taxid": "1608628",
+   "species": "Candidatus Filomicrobium marinum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flammeovirga_sp_MY04_genomic.fasta": {
+   "assembly": "GCF_001682195.1",
+   "species_taxid": "1191459",
+   "species": "Flammeovirga sp. MY04",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacteriaceae_bacterium_MAR_2010_188_genomic.fasta": {
+   "assembly": "GCF_900104375.1",
+   "species_taxid": "1250295",
+   "species": "Flavobacteriaceae bacterium MAR_2010_188",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_psychrophilum_FPG101_genomic.fasta": {
+   "assembly": "GCF_000754365.1",
+   "species_taxid": "96345",
+   "species": "Flavobacterium psychrophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_psychrophilum_FPG3_genomic.fasta": {
+   "assembly": "GCF_000754405.1",
+   "species_taxid": "96345",
+   "species": "Flavobacterium psychrophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_psychrophilum_V3-5_genomic.fasta": {
+   "assembly": "GCF_000831225.1",
+   "species_taxid": "96345",
+   "species": "Flavobacterium psychrophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_psychrophilum_V4-24_genomic.fasta": {
+   "assembly": "GCF_000831185.1",
+   "species_taxid": "96345",
+   "species": "Flavobacterium psychrophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_psychrophilum_strain_CSF259-93_genomic.fasta": {
+   "assembly": "GCF_000739395.1",
+   "species_taxid": "96345",
+   "species": "Flavobacterium psychrophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_psychrophilum_strain_MH1_genomic.fasta": {
+   "assembly": "GCF_000971605.2",
+   "species_taxid": "96345",
+   "species": "Flavobacterium psychrophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_psychrophilum_strain_PG2_genomic.fasta": {
+   "assembly": "GCF_000971645.2",
+   "species_taxid": "96345",
+   "species": "Flavobacterium psychrophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_psychrophilum_strain_VQ50_genomic.fasta": {
+   "assembly": "GCF_000971685.2",
+   "species_taxid": "96345",
+   "species": "Flavobacterium psychrophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_psychrophilum_v4-33_genomic.fasta": {
+   "assembly": "GCF_000831205.1",
+   "species_taxid": "96345",
+   "species": "Flavobacterium psychrophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flavobacterium_sp_LPB0076_genomic.fasta": {
+   "assembly": "GCF_001831475.1",
+   "species_taxid": "1763534",
+   "species": "Flavobacterium crassostreae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Flexibacter_litoralis_DSM_6794_genomic.fasta": {
+   "assembly": "GCF_000265505.1",
+   "species_taxid": "999",
+   "species": "Bernardetia litoralis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Flexistipes_sinusarabici_DSM_4947_genomic.fasta": {
+   "assembly": "GCF_000218625.1",
+   "species_taxid": "2352",
+   "species": "Flexistipes sinusarabici",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Formosa_agariphila_KMM_3901_genomic.fasta": {
+   "assembly": "GCF_000723205.1",
+   "species_taxid": "320324",
+   "species": "Formosa agariphila",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Formosa_haliotis_strain_LMG_28520_genomic.fasta": {
+   "assembly": "GCF_001685485.1",
+   "species_taxid": "1555194",
+   "species": "Formosa haliotis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Formosa_sp_Hel1_33_131_genomic.fasta": {
+   "assembly": "GCF_001735745.1",
+   "species_taxid": "1336794",
+   "species": "Formosa sp. Hel1_33_131",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Formosa_sp_Hel3_A1_48_genomic.fasta": {
+   "assembly": "GCF_001735715.1",
+   "species_taxid": "1336795",
+   "species": "Formosa sp. Hel3_A1_48",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Francisella_noatunensis_subsp_orientalis_LADL-07-285A_genomic.fasta": {
+   "assembly": "GCF_000505725.1",
+   "species_taxid": "299583",
+   "species": "Francisella orientalis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Francisella_sp_FSC1006_genomic.fasta": {
+   "assembly": "GCF_000764555.1",
+   "species_taxid": "653937",
+   "species": "Candidatus Francisella endociliophora",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Francisella_sp_TX077310_genomic.fasta": {
+   "assembly": "GCF_001895265.1",
+   "species_taxid": "573570",
+   "species": "Francisella uliginis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Geobacillus_kaustophilus_HTA426_genomic.fasta": {
+   "assembly": "GCF_000009785.1",
+   "species_taxid": "1462",
+   "species": "Geobacillus kaustophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Geoglobus_acetivorans_SBH6_genomic.fasta": {
+   "assembly": "GCF_000789255.1",
+   "species_taxid": "565033",
+   "species": "Geoglobus acetivorans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Geoglobus_ahangari_strain_234_genomic.fasta": {
+   "assembly": "GCF_001006045.1",
+   "species_taxid": "113653",
+   "species": "Geoglobus ahangari",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Gillisia_sp_Hel1_33_143_genomic.fasta": {
+   "assembly": "GCF_900104765.1",
+   "species_taxid": "1336796",
+   "species": "Gillisia sp. Hel1_33_143",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Glaciecola_nitratireducens_FR1064_genomic.fasta": {
+   "assembly": "GCF_000226565.1",
+   "species_taxid": "300231",
+   "species": "Brumicola nitratireducens",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Glaciecola_sp_4H-3-7+YE-5_genomic.fasta": {
+   "assembly": "GCF_000212335.1",
+   "species_taxid": "983545",
+   "species": "Glaciecola sp. 4H-3-7+YE-5",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Gramella_forsetii_KT0803_genomic.fasta": {
+   "assembly": "GCF_000060345.1",
+   "species_taxid": "411153",
+   "species": "Christiangramia forsetii",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Gramella_sp_LPB0144_genomic.fasta": {
+   "assembly": "GCF_001889005.1",
+   "species_taxid": "1913577",
+   "species": "Christiangramia salexigens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Gramella_sp_MAR_2010_102_genomic.fasta": {
+   "assembly": "GCF_900105035.1",
+   "species_taxid": "279359",
+   "species": "Christiangramia echinicola",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Gramella_sp_MAR_2010_147_genomic.fasta": {
+   "assembly": "GCF_900105135.1",
+   "species_taxid": "1250205",
+   "species": "Gramella sp. MAR_2010_147",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Hahella_chejuensis_KCTC_2396_genomic.fasta": {
+   "assembly": "GCF_000012985.1",
+   "species_taxid": "158327",
+   "species": "Hahella chejuensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Halanaeroarchaeum_sulfurireducens_strain_M27-SA2_genomic.fasta": {
+   "assembly": "GCF_001305655.1",
+   "species_taxid": "1604004",
+   "species": "Halanaeroarchaeum sulfurireducens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Haliangium_ochraceum_DSM_14365_genomic.fasta": {
+   "assembly": "GCF_000024805.1",
+   "species_taxid": "80816",
+   "species": "Haliangium ochraceum",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Haloarcula_hispanica_ATCC_33960_genomic.fasta": {
+   "assembly": "GCF_000223905.1",
+   "species_taxid": "51589",
+   "species": "Haloarcula hispanica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Haloarcula_sp_CBA1115_genomic.fasta": {
+   "assembly": "GCF_000827835.1",
+   "species_taxid": "1592728",
+   "species": "Haloarcula sp. CBA1115",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Haloferax_gibbonsii_strain_ARA6_genomic.fasta": {
+   "assembly": "GCF_001190965.1",
+   "species_taxid": "35746",
+   "species": "Haloferax gibbonsii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Haloferax_mediterranei_ATCC_33500_genomic.fasta": {
+   "assembly": "GCF_000306765.2",
+   "species_taxid": "2252",
+   "species": "Haloferax mediterranei",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Halogeometricum_borinquense_DSM_11551_genomic.fasta": {
+   "assembly": "GCF_000172995.2",
+   "species_taxid": "60847",
+   "species": "Halogeometricum borinquense",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Halolamina_sediminis_strain_Hb3_genomic.fasta": {
+   "assembly": "GCF_001886615.1",
+   "species_taxid": "1897729",
+   "species": "Halomonas aestuarii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Halolamina_sediminis_strain_halo7_genomic.fasta": {
+   "assembly": "GCF_001282785.1",
+   "species_taxid": "1480675",
+   "species": "Halolamina sediminis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Halomonas_elongata_DSM_2581_genomic.fasta": {
+   "assembly": "GCF_000196875.1",
+   "species_taxid": "2746",
+   "species": "Halomonas elongata",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Halomonas_sp_A3H3_genomic.fasta": {
+   "assembly": "GCF_000982975.1",
+   "species_taxid": "1346287",
+   "species": "Halomonas sp. A3H3",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Haloquadratum_walsbyi_C23_genomic.fasta": {
+   "assembly": "GCF_000237865.1",
+   "species_taxid": "293091",
+   "species": "Haloquadratum walsbyi",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Haloquadratum_walsbyi_DSM_16790_genomic.fasta": {
+   "assembly": "GCF_000009185.1",
+   "species_taxid": "293091",
+   "species": "Haloquadratum walsbyi",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Halorhabdus_tiamatea_SARL4B_genomic.fasta": {
+   "assembly": "GCF_000470655.1",
+   "species_taxid": "430914",
+   "species": "Halorhabdus tiamatea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Helicobacter_cetorum_MIT_00-7128_genomic.fasta": {
+   "assembly": "GCF_000259255.1",
+   "species_taxid": "138563",
+   "species": "Helicobacter cetorum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Helicobacter_cetorum_MIT_99-5656_genomic.fasta": {
+   "assembly": "GCF_000259275.1",
+   "species_taxid": "138563",
+   "species": "Helicobacter cetorum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Helicobacter_sp_MIT_01-6242_genomic.fasta": {
+   "assembly": "GCF_001693335.1",
+   "species_taxid": "222136",
+   "species": "Helicobacter enhydrae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Hippea_maritima_DSM_10411_genomic.fasta": {
+   "assembly": "GCF_000194135.1",
+   "species_taxid": "84405",
+   "species": "Hippea maritima",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Hirschia_baltica_ATCC_49814_genomic.fasta": {
+   "assembly": "GCF_000023785.1",
+   "species_taxid": "2724",
+   "species": "Hirschia baltica",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Hoeflea_sp_IMCC20628_genomic.fasta": {
+   "assembly": "GCF_001011155.1",
+   "species_taxid": "1620421",
+   "species": "Hoeflea sp. IMCC20628",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Hydrogenophaga_sp_LPB0072_genomic.fasta": {
+   "assembly": "GCF_001761385.1",
+   "species_taxid": "1763535",
+   "species": "Hydrogenophaga crassostreae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Hyperthermus_butylicus_DSM_5456_genomic.fasta": {
+   "assembly": "GCF_000015145.1",
+   "species_taxid": "54248",
+   "species": "Hyperthermus butylicus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Hyphomicrobium_nitrativorans_NL23_genomic.fasta": {
+   "assembly": "GCF_000503895.1",
+   "species_taxid": "1427356",
+   "species": "Hyphomicrobium nitrativorans",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Hyphomonas_neptunium_ATCC_15444_genomic.fasta": {
+   "assembly": "GCF_000013025.1",
+   "species_taxid": "81032",
+   "species": "Hyphomonas neptunium",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Idiomarina_loihiensis_L2TR_genomic.fasta": {
+   "assembly": "GCF_000008465.1",
+   "species_taxid": "135577",
+   "species": "Idiomarina loihiensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Ignicoccus_hospitalis_KIN4_I_genomic.fasta": {
+   "assembly": "GCF_000017945.1",
+   "species_taxid": "160233",
+   "species": "Ignicoccus hospitalis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Ignicoccus_islandicus_DSM_13165_genomic.fasta": {
+   "assembly": "GCF_001481685.1",
+   "species_taxid": "54259",
+   "species": "Ignicoccus islandicus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Ilumatobacter_coccineum_YM16-304_genomic.fasta": {
+   "assembly": "GCF_000348785.1",
+   "species_taxid": "467094",
+   "species": "Ilumatobacter coccineus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Ilyobacter_polytropus_DSM_2926_genomic.fasta": {
+   "assembly": "GCF_000165505.1",
+   "species_taxid": "167642",
+   "species": "Ilyobacter polytropus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Jannaschia_sp_CCS1_genomic.fasta": {
+   "assembly": "GCF_000013565.1",
+   "species_taxid": "290400",
+   "species": "Jannaschia sp. CCS1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Kangiella_geojedonensis_strain_YCS-5_genomic.fasta": {
+   "assembly": "GCF_000981765.1",
+   "species_taxid": "914150",
+   "species": "Kangiella geojedonensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Kangiella_koreensis_DSM_16069_genomic.fasta": {
+   "assembly": "GCF_000024085.1",
+   "species_taxid": "261964",
+   "species": "Kangiella koreensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Kangiella_sediminilitoris_strain_KCTC_23892_genomic.fasta": {
+   "assembly": "GCF_001708405.1",
+   "species_taxid": "1144748",
+   "species": "Kangiella sediminilitoris",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Kosmotoga_olearia_TBF_1951_genomic.fasta": {
+   "assembly": "GCF_000023325.1",
+   "species_taxid": "651457",
+   "species": "Kosmotoga olearia",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Kosmotoga_pacifica_strain_SLHLJ1_genomic.fasta": {
+   "assembly": "GCF_001027025.1",
+   "species_taxid": "1330330",
+   "species": "Kosmotoga pacifica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Krokinobacter_sp_4H-3-7-5_genomic.fasta": {
+   "assembly": "GCF_000212355.1",
+   "species_taxid": "983548",
+   "species": "Dokdonia sp. 4H-3-7-5",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Kytococcus_sedentarius_DSM_20547_genomic.fasta": {
+   "assembly": "GCF_000023925.1",
+   "species_taxid": "1276",
+   "species": "Kytococcus sedentarius",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Lacimicrobium_alkaliphilum_strain_KCTC_32984_genomic.fasta": {
+   "assembly": "GCF_001466725.1",
+   "species_taxid": "1526571",
+   "species": "Lacimicrobium alkaliphilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Lacinutrix_sp_5H-3-7-4_genomic.fasta": {
+   "assembly": "GCF_000211855.2",
+   "species_taxid": "983544",
+   "species": "Lacinutrix sp. 5H-3-7-4",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Lactococcus_garvieae_ATCC_49156_genomic.fasta": {
+   "assembly": "GCF_000269925.1",
+   "species_taxid": "1363",
+   "species": "Lactococcus garvieae",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Lactococcus_garvieae_Lg2_genomic.fasta": {
+   "assembly": "GCF_000269945.1",
+   "species_taxid": "1363",
+   "species": "Lactococcus garvieae",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Leisingera_methylohalidivorans_DSM_14336_genomic.fasta": {
+   "assembly": "GCF_000511355.1",
+   "species_taxid": "133924",
+   "species": "Leisingera methylohalidivorans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Leuconostoc_lactis_strain_WiKim40_genomic.fasta": {
+   "assembly": "GCF_001698145.1",
+   "species_taxid": "1246",
+   "species": "Leuconostoc lactis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Luteimonas_sp_JM171_genomic.fasta": {
+   "assembly": "GCF_001717465.1",
+   "species_taxid": "1896164",
+   "species": "Luteimonas sp. JM171",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Magnetococcus_marinus_MC-1_genomic.fasta": {
+   "assembly": "GCF_000014865.1",
+   "species_taxid": "1124597",
+   "species": "Magnetococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Magnetospira_sp_QH-2_genomic.fasta": {
+   "assembly": "GCF_000968135.1",
+   "species_taxid": "1288970",
+   "species": "Magnetospira sp. QH-2",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Maribacter_sp_1_2014MBL_MicDiv_genomic.fasta": {
+   "assembly": "GCF_001865655.1",
+   "species_taxid": "1644130",
+   "species": "Maribacter sp. 1_2014MBL_MicDiv",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Maribacter_sp_HTCC2170_genomic.fasta": {
+   "assembly": "GCF_000153165.2",
+   "species_taxid": "313603",
+   "species": "Maribacter sp. HTCC2170",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Maribacter_sp_MAR_2009_60_genomic.fasta": {
+   "assembly": "GCF_900105105.1",
+   "species_taxid": "320912",
+   "species": "Maribacter dokdonensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Maricaulis_maris_MCS10_genomic.fasta": {
+   "assembly": "GCF_000014745.1",
+   "species_taxid": "74318",
+   "species": "Maricaulis maris",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinithermus_hydrothermalis_DSM_14884_genomic.fasta": {
+   "assembly": "GCF_000195335.1",
+   "species_taxid": "186192",
+   "species": "Marinithermus hydrothermalis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Marinitoga_piezophila_KA3_genomic.fasta": {
+   "assembly": "GCF_000255135.1",
+   "species_taxid": "149715",
+   "species": "Marinitoga piezophila",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Marinitoga_sp_1137_genomic.fasta": {
+   "assembly": "GCF_001941525.1",
+   "species_taxid": "1545835",
+   "species": "Marinitoga sp. 1137",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacter_adhaerens_HP15_genomic.fasta": {
+   "assembly": "GCF_000166295.1",
+   "species_taxid": "1033846",
+   "species": "Marinobacter adhaerens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacter_aquaeolei_VT8_genomic.fasta": {
+   "assembly": "GCF_000015365.1",
+   "species_taxid": "2743",
+   "species": "Marinobacter nauticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacter_hydrocarbonoclasticus_ATCC_49840_genomic.fasta": {
+   "assembly": "GCF_000284615.1",
+   "species_taxid": "2743",
+   "species": "Marinobacter nauticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacter_psychrophilus_strain_20041_genomic.fasta": {
+   "assembly": "GCF_001043175.1",
+   "species_taxid": "330734",
+   "species": "Marinobacter psychrophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacter_salarius_R9SW1_genomic.fasta": {
+   "assembly": "GCF_000831005.1",
+   "species_taxid": "1420917",
+   "species": "Marinobacter salarius",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacter_similis_A3d10_genomic.fasta": {
+   "assembly": "GCF_000830985.1",
+   "species_taxid": "1420916",
+   "species": "Marinobacter similis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacter_sp_BSs20148_genomic.fasta": {
+   "assembly": "GCF_000283275.1",
+   "species_taxid": "490759",
+   "species": "Marinobacter sp. BSs20148",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacter_sp_CP1_genomic.fasta": {
+   "assembly": "GCF_001266795.1",
+   "species_taxid": "1671721",
+   "species": "Marinobacter sp. CP1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacter_sp_Hb8_genomic.fasta": {
+   "assembly": "GCF_001854125.1",
+   "species_taxid": "1874317",
+   "species": "Marinobacter salinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinobacterium_sp_ST58-10_genomic.fasta": {
+   "assembly": "GCF_001651805.1",
+   "species_taxid": "1821621",
+   "species": "Marinobacterium aestuarii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marinomonas_mediterranea_MMB-1_genomic.fasta": {
+   "assembly": "GCF_000192865.1",
+   "species_taxid": "119864",
+   "species": "Marinomonas mediterranea",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Marinomonas_posidonica_IVIA-Po-181_genomic.fasta": {
+   "assembly": "GCF_000214215.1",
+   "species_taxid": "936476",
+   "species": "Marinomonas posidonica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Marivirga_tractuosa_DSM_4126_genomic.fasta": {
+   "assembly": "GCF_000183425.1",
+   "species_taxid": "1006",
+   "species": "Marivirga tractuosa",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Mehyloceanibacter_caenitepidi_Gela4_genomic.fasta": {
+   "assembly": "GCF_000828475.1",
+   "species_taxid": "1384459",
+   "species": "Methyloceanibacter caenitepidi",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Mesorhizobium_sp_B7_genomic.fasta": {
+   "assembly": "GCF_001889605.1",
+   "species_taxid": "1670800",
+   "species": "Aquibium oceanicum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanocaldococcus_fervens_AG86_genomic.fasta": {
+   "assembly": "GCF_000023985.1",
+   "species_taxid": "83171",
+   "species": "Methanocaldococcus fervens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanocaldococcus_infernus_ME_genomic.fasta": {
+   "assembly": "GCF_000092305.1",
+   "species_taxid": "67760",
+   "species": "Methanocaldococcus infernus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanocaldococcus_jannaschii_DSM_2661_genomic.fasta": {
+   "assembly": "GCF_000091665.1",
+   "species_taxid": "2190",
+   "species": "Methanocaldococcus jannaschii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanocaldococcus_sp_FS406-22_genomic.fasta": {
+   "assembly": "GCF_000025525.1",
+   "species_taxid": "644281",
+   "species": "Methanocaldococcus sp. FS406-22",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanocaldococcus_sp_JH146_genomic.fasta": {
+   "assembly": "GCF_000739065.1",
+   "species_taxid": "1301915",
+   "species": "Methanocaldococcus bathoardescens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanocaldococcus_vulcanius_M7_genomic.fasta": {
+   "assembly": "GCF_000024625.1",
+   "species_taxid": "73913",
+   "species": "Methanocaldococcus vulcanius",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanococcoides_methylutens_MM1_genomic.fasta": {
+   "assembly": "GCF_000970325.1",
+   "species_taxid": "2226",
+   "species": "Methanococcoides methylutens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanococcus_aeolicus_Nankai-3_genomic.fasta": {
+   "assembly": "GCF_000017185.1",
+   "species_taxid": "42879",
+   "species": "Methanococcus aeolicus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanococcus_maripaludis_S2_genomic.fasta": {
+   "assembly": "GCF_000011585.1",
+   "species_taxid": "39152",
+   "species": "Methanococcus maripaludis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanococcus_maripaludis_X1_genomic.fasta": {
+   "assembly": "GCF_000220645.1",
+   "species_taxid": "39152",
+   "species": "Methanococcus maripaludis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanococcus_vannielii_SB_genomic.fasta": {
+   "assembly": "GCF_000017165.1",
+   "species_taxid": "2187",
+   "species": "Methanococcus vannielii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanoculleus_marisnigri_JR1_genomic.fasta": {
+   "assembly": "GCF_000015825.1",
+   "species_taxid": "2198",
+   "species": "Methanoculleus marisnigri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanohalobium_evestigatum_Z-7303_genomic.fasta": {
+   "assembly": "GCF_000196655.1",
+   "species_taxid": "2322",
+   "species": "Methanohalobium evestigatum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanohalophilus_halophilus_strain_Z-7982_genomic.fasta": {
+   "assembly": "GCF_001889405.1",
+   "species_taxid": "2177",
+   "species": "Methanohalophilus halophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanoplanus_petrolearius_DSM_11571_genomic.fasta": {
+   "assembly": "GCF_000147875.1",
+   "species_taxid": "54120",
+   "species": "Methanolacinia petrolearia",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanopyrus_kandleri_AV19_genomic.fasta": {
+   "assembly": "GCF_000007185.1",
+   "species_taxid": "2320",
+   "species": "Methanopyrus kandleri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanosarcina_acetivorans_C2A_genomic.fasta": {
+   "assembly": "GCF_000007345.1",
+   "species_taxid": "2214",
+   "species": "Methanosarcina acetivorans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanosarcina_siciliae_C2J_genomic.fasta": {
+   "assembly": "GCF_000970145.1",
+   "species_taxid": "38027",
+   "species": "Methanosarcina siciliae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanosarcina_siciliae_HI350_genomic.fasta": {
+   "assembly": "GCF_000970125.1",
+   "species_taxid": "38027",
+   "species": "Methanosarcina siciliae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanosarcina_siciliae_T4_M_genomic.fasta": {
+   "assembly": "GCF_000970085.1",
+   "species_taxid": "38027",
+   "species": "Methanosarcina siciliae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanosarcina_sp_MTP4_genomic.fasta": {
+   "assembly": "GCF_000970045.1",
+   "species_taxid": "1434100",
+   "species": "Methanosarcina sp. MTP4",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanosarcina_sp_WH1_genomic.fasta": {
+   "assembly": "GCF_000970005.1",
+   "species_taxid": "1434102",
+   "species": "Methanosarcina sp. WH1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanothermococcus_okinawensis_IH1_genomic.fasta": {
+   "assembly": "GCF_000179575.2",
+   "species_taxid": "155863",
+   "species": "Methanothermococcus okinawensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methanotorris_igneus_Kol_5_genomic.fasta": {
+   "assembly": "GCF_000214415.1",
+   "species_taxid": "2189",
+   "species": "Methanotorris igneus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methylomonas_methanica_MC09_genomic.fasta": {
+   "assembly": "GCF_000214665.1",
+   "species_taxid": "421",
+   "species": "Methylomonas methanica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Methylophaga_sp_JAM1_genomic.fasta": {
+   "assembly": "GCF_000260985.3",
+   "species_taxid": "754476",
+   "species": "Methylophaga nitratireducenticrescens",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Methylophaga_sp_JAM7_genomic.fasta": {
+   "assembly": "GCF_000260965.1",
+   "species_taxid": "754477",
+   "species": "Methylophaga frappieri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Microbacterium_sp_LKL04_genomic.fasta": {
+   "assembly": "GCF_900102005.1",
+   "species_taxid": "912630",
+   "species": "Microbacterium sp. LKL04",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Micromonospora_krabiensis_strain_DSM_45344_genomic.fasta": {
+   "assembly": "GCF_900091425.1",
+   "species_taxid": "307121",
+   "species": "Micromonospora krabiensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Mollicutes_bacterium_Candidatus_Izimaplasma_HR1_genomic.fasta": {
+   "assembly": "GCF_000755705.1",
+   "species_taxid": "1541959",
+   "species": "Candidatus Izimoplasma sp. HR1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Moorea_producens_PAL-8-15-08-1_genomic.fasta": {
+   "assembly": "GCF_001767235.1",
+   "species_taxid": "1155739",
+   "species": "Moorena producens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Muricauda_lutaonensis_strain_CC-HSB-11_genomic.fasta": {
+   "assembly": "GCF_000963865.1",
+   "species_taxid": "516051",
+   "species": "Flagellimonas lutaonensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Muricauda_ruestringensis_DSM_13258_genomic.fasta": {
+   "assembly": "GCF_000224085.1",
+   "species_taxid": "111501",
+   "species": "Flagellimonas ruestringensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Mycobacterium_chelonae_CCUG_47445_genomic.fasta": {
+   "assembly": "GCF_001632805.1",
+   "species_taxid": "1774",
+   "species": "Mycobacteroides chelonae",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Mycobacterium_chubuense_NBB4_genomic.fasta": {
+   "assembly": "GCF_000266905.1",
+   "species_taxid": "1800",
+   "species": "Mycolicibacterium chubuense",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Mycobacterium_rhodesiae_NBB3_genomic.fasta": {
+   "assembly": "GCF_000230895.2",
+   "species_taxid": "36814",
+   "species": "Mycolicibacterium rhodesiae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Myroides_profundi_D25_genomic.fasta": {
+   "assembly": "GCF_000833025.1",
+   "species_taxid": "480520",
+   "species": "Myroides profundi",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Myxococcus_fulvus_HW-1_genomic.fasta": {
+   "assembly": "GCF_000219105.1",
+   "species_taxid": "35",
+   "species": "Corallococcus macrosporus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nanoarchaeum_equitans_Kin4-M_genomic.fasta": {
+   "assembly": "GCF_000008085.1",
+   "species_taxid": "160232",
+   "species": "Nanoarchaeum equitans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nanohaloarchaea_archaeon_SG9_genomic.fasta": {
+   "assembly": "GCA_001761425.1",
+   "species_taxid": "1737403",
+   "species": "Nanohaloarchaea archaeon SG9",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nautilia_profundicola_AmH_genomic.fasta": {
+   "assembly": "GCF_000021725.1",
+   "species_taxid": "244787",
+   "species": "Nautilia profundicola",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Neorickettsia_helminthoeca_str_Oregon_genomic.fasta": {
+   "assembly": "GCF_000632985.1",
+   "species_taxid": "33994",
+   "species": "Neorickettsia helminthoeca",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Nitratifractor_salsuginis_DSM_16511_genomic.fasta": {
+   "assembly": "GCF_000186245.1",
+   "species_taxid": "269261",
+   "species": "Nitratifractor salsuginis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nitratiruptor_sp_SB155-2_genomic.fasta": {
+   "assembly": "GCF_000010325.1",
+   "species_taxid": "387092",
+   "species": "Nitratiruptor sp. SB155-2",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nitrosococcus_halophilus_Nc_4_genomic.fasta": {
+   "assembly": "GCF_000024725.1",
+   "species_taxid": "133539",
+   "species": "Nitrosococcus halophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nitrosococcus_oceani_ATCC_19707_genomic.fasta": {
+   "assembly": "GCF_000012805.1",
+   "species_taxid": "1229",
+   "species": "Nitrosococcus oceani",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Nitrosopumilus_maritimus_SCM1_genomic.fasta": {
+   "assembly": "GCF_000018465.1",
+   "species_taxid": "338192",
+   "species": "Nitrosopumilus maritimus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nocardia_seriolae_strain_EM150506_genomic.fasta": {
+   "assembly": "GCF_001865855.1",
+   "species_taxid": "37332",
+   "species": "Nocardia seriolae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nocardiopsis_dassonvillei_strain_NOCA502F_genomic.fasta": {
+   "assembly": "GCF_001877055.1",
+   "species_taxid": "2014",
+   "species": "Nocardiopsis dassonvillei",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nodularia_spumigena_CCY9414_genomic.fasta": {
+   "assembly": "GCF_000340565.2",
+   "species_taxid": "70799",
+   "species": "Nodularia spumigena",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nonlabens_dokdonensis_DSW-6_genomic.fasta": {
+   "assembly": "GCF_000332115.1",
+   "species_taxid": "328515",
+   "species": "Nonlabens dokdonensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nonlabens_marinus_S1-08_genomic.fasta": {
+   "assembly": "GCF_000831385.1",
+   "species_taxid": "930802",
+   "species": "Nonlabens marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nonlabens_sp_Hel1_33_55_genomic.fasta": {
+   "assembly": "GCF_900101765.1",
+   "species_taxid": "1336802",
+   "species": "Nonlabens sp. Hel1_33_55",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Nonlabens_sp_MIC269_genomic.fasta": {
+   "assembly": "GCF_001430865.1",
+   "species_taxid": "1476901",
+   "species": "Nonlabens sp. MIC269",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Novosphingobium_pentaromativorans_US6-1_genomic.fasta": {
+   "assembly": "GCF_000767465.1",
+   "species_taxid": "205844",
+   "species": "Novosphingobium pentaromativorans",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Novosphingobium_sp_PP1Y_genomic.fasta": {
+   "assembly": "GCF_000253255.1",
+   "species_taxid": "702113",
+   "species": "Novosphingobium sp. PP1Y",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Oceanithermus_profundus_DSM_14977_genomic.fasta": {
+   "assembly": "GCF_000183745.1",
+   "species_taxid": "187137",
+   "species": "Oceanithermus profundus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Oceanobacillus_iheyensis_HTE831_genomic.fasta": {
+   "assembly": "GCF_000011245.1",
+   "species_taxid": "182710",
+   "species": "Oceanobacillus iheyensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Octadecabacter_antarcticus_307_genomic.fasta": {
+   "assembly": "GCF_000155675.2",
+   "species_taxid": "1217908",
+   "species": "Octadecabacter antarcticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Octadecabacter_arcticus_238_genomic.fasta": {
+   "assembly": "GCF_000155735.2",
+   "species_taxid": "53946",
+   "species": "Octadecabacter arcticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Octadecabacter_temperatus_strain_SB1_genomic.fasta": {
+   "assembly": "GCF_001187845.1",
+   "species_taxid": "1458307",
+   "species": "Octadecabacter temperatus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Owenweeksia_hongkongensis_DSM_17368_genomic.fasta": {
+   "assembly": "GCF_000236705.1",
+   "species_taxid": "253245",
+   "species": "Owenweeksia hongkongensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Paenibacillus_durus_DSM_1735_genomic.fasta": {
+   "assembly": "GCF_000756615.1",
+   "species_taxid": "44251",
+   "species": "Paenibacillus durus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Paenibacillus_sp_LPB0068_genomic.fasta": {
+   "assembly": "GCF_001857945.1",
+   "species_taxid": "1763538",
+   "species": "Paenibacillus crassostreae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Palaeococcus_pacificus_DY20341_genomic.fasta": {
+   "assembly": "GCF_000725425.1",
+   "species_taxid": "971279",
+   "species": "Palaeococcus pacificus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Paraglaciecola_psychrophila_170_genomic.fasta": {
+   "assembly": "GCF_000347635.1",
+   "species_taxid": "326544",
+   "species": "Paraglaciecola psychrophila",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Paraoerskovia_marina_strain_DSM_22126_genomic.fasta": {
+   "assembly": "GCF_900105445.1",
+   "species_taxid": "545619",
+   "species": "Paraoerskovia marina",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Parvularcula_bermudensis_HTCC2503_genomic.fasta": {
+   "assembly": "GCF_000152825.2",
+   "species_taxid": "208216",
+   "species": "Parvularcula bermudensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Pelagibacterium_halotolerans_B2_genomic.fasta": {
+   "assembly": "GCF_000230555.1",
+   "species_taxid": "531813",
+   "species": "Pelagibacterium halotolerans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pelobacter_acetylenicus_strain_DSM_3247_genomic.fasta": {
+   "assembly": "GCF_001887715.1",
+   "species_taxid": "29542",
+   "species": "Syntrophotalea acetylenica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pelobacter_carbinolicus_DSM_2380_genomic.fasta": {
+   "assembly": "GCF_000012885.1",
+   "species_taxid": "19",
+   "species": "Syntrophotalea carbinolica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Persephonella_marina_EX-H1_genomic.fasta": {
+   "assembly": "GCF_000021565.1",
+   "species_taxid": "309805",
+   "species": "Persephonella marina",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Phaeobacter_gallaeciensis_210_Roseobacter_gallaeciensis_genomic.fasta": {
+   "assembly": "GCF_000154745.2",
+   "species_taxid": "221822",
+   "species": "Phaeobacter inhibens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Phaeobacter_gallaeciensis_DSM_26640_genomic.fasta": {
+   "assembly": "GCF_000511385.1",
+   "species_taxid": "60890",
+   "species": "Phaeobacter gallaeciensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Phaeobacter_gallaeciensis_strain_JL2886_genomic.fasta": {
+   "assembly": "GCF_001678945.1",
+   "species_taxid": "60890",
+   "species": "Phaeobacter gallaeciensis",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Photobacterium_profundum_SS9_genomic.fasta": {
+   "assembly": "GCF_000196255.1",
+   "species_taxid": "74109",
+   "species": "Photobacterium profundum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Phycisphaera_mikurensis_NBRC_102666_genomic.fasta": {
+   "assembly": "GCF_000284115.1",
+   "species_taxid": "547188",
+   "species": "Phycisphaera mikurensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_AY3800B_genomic.fasta": {
+   "assembly": "GCF_001746795.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_AY6297B_genomic.fasta": {
+   "assembly": "GCF_001932855.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_AY6492A_genomic.fasta": {
+   "assembly": "GCF_001932595.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_AY6532B_genomic.fasta": {
+   "assembly": "GCF_001932875.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_CGR02_genomic.fasta": {
+   "assembly": "GCF_001534725.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_PM21567A_genomic.fasta": {
+   "assembly": "GCF_001932735.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_PM22180B_genomic.fasta": {
+   "assembly": "GCF_001932895.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_PM25344B_genomic.fasta": {
+   "assembly": "GCF_001932955.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_PM31429B_genomic.fasta": {
+   "assembly": "GCF_001932915.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_PM37984A_genomic.fasta": {
+   "assembly": "GCF_001932775.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_PM49811B_genomic.fasta": {
+   "assembly": "GCF_001932815.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_PM51819A_genomic.fasta": {
+   "assembly": "GCF_001932795.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_PM58386B_genomic.fasta": {
+   "assembly": "GCF_001932835.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Piscirickettsia_salmonis_strain_PSCGR01_genomic.fasta": {
+   "assembly": "GCF_001514395.1",
+   "species_taxid": "1238",
+   "species": "Piscirickettsia salmonis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Planktomarina_temperata_RCA23_genomic.fasta": {
+   "assembly": "GCF_000738435.1",
+   "species_taxid": "1284658",
+   "species": "Planktomarina temperata",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Planococcus_antarcticus_DSM_14505_genomic.fasta": {
+   "assembly": "GCF_001687565.2",
+   "species_taxid": "161360",
+   "species": "Planococcus antarcticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Planococcus_donghaensis_strain_DSM_22276_genomic.fasta": {
+   "assembly": "GCF_001687665.2",
+   "species_taxid": "414778",
+   "species": "Planococcus donghaensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Planococcus_kocurii_strain_ATCC_43650_genomic.fasta": {
+   "assembly": "GCF_001465835.2",
+   "species_taxid": "1374",
+   "species": "Planococcus kocurii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Polaribacter_sp_Hel1_33_78_genomic.fasta": {
+   "assembly": "GCF_900106075.1",
+   "species_taxid": "1336804",
+   "species": "Polaribacter sp. Hel1_33_78",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Polaribacter_sp_LPB0003_genomic.fasta": {
+   "assembly": "GCF_001761365.1",
+   "species_taxid": "1774273",
+   "species": "Polaribacter vadi",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Polaribacter_sp_MED152_genomic.fasta": {
+   "assembly": "GCF_000152945.2",
+   "species_taxid": "313598",
+   "species": "Polaribacter sp. MED152",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_AS9601_genomic.fasta": {
+   "assembly": "GCF_000015645.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_str_MIT_9211_genomic.fasta": {
+   "assembly": "GCF_000018585.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_str_MIT_9215_genomic.fasta": {
+   "assembly": "GCF_000018065.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_str_MIT_9301_genomic.fasta": {
+   "assembly": "GCF_000015965.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_str_MIT_9303_genomic.fasta": {
+   "assembly": "GCF_000015705.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_str_MIT_9312_genomic.fasta": {
+   "assembly": "GCF_000012645.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_str_MIT_9313_genomic.fasta": {
+   "assembly": "GCF_000011485.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_str_MIT_9515_genomic.fasta": {
+   "assembly": "GCF_000015665.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_str_NATL1A_genomic.fasta": {
+   "assembly": "GCF_000015685.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_str_NATL2A_genomic.fasta": {
+   "assembly": "GCF_000012465.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_subsp_marinus_str_CCMP1375_genomic.fasta": {
+   "assembly": "GCF_000007925.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_marinus_subsp_pastoris_str_CCMP1986_genomic.fasta": {
+   "assembly": "GCF_000011465.1",
+   "species_taxid": "1219",
+   "species": "Prochlorococcus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_sp_MIT_0604_genomic.fasta": {
+   "assembly": "GCF_000757845.1",
+   "species_taxid": "1501268",
+   "species": "Prochlorococcus sp. MIT 0604",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prochlorococcus_sp_MIT_0801_genomic.fasta": {
+   "assembly": "GCF_000757865.1",
+   "species_taxid": "1501269",
+   "species": "Prochlorococcus sp. MIT 0801",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Prosthecochloris_sp_CIB_2401_genomic.fasta": {
+   "assembly": "GCF_001687065.1",
+   "species_taxid": "1868325",
+   "species": "Prosthecochloris sp. CIB 2401",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudanabaena_sp_PCC_7367_genomic.fasta": {
+   "assembly": "GCF_000317065.1",
+   "species_taxid": "3457544",
+   "species": "Thalassoporum mexicanum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudoalteromonas_atlantica_T6c_genomic.fasta": {
+   "assembly": "GCF_000014225.1",
+   "species_taxid": "3042615",
+   "species": "Paraglaciecola sp. T6c",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudoalteromonas_haloplanktis_TAC125_genomic.fasta": {
+   "assembly": "GCF_000026085.1",
+   "species_taxid": "166935",
+   "species": "Pseudoalteromonas translucida",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudoalteromonas_issachenkonii_strain_KCTC_12958_genomic.fasta": {
+   "assembly": "GCF_001455325.1",
+   "species_taxid": "152297",
+   "species": "Pseudoalteromonas issachenkonii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudoalteromonas_luteoviolacea_strain_S4054_genomic.fasta": {
+   "assembly": "GCF_001750185.1",
+   "species_taxid": "43657",
+   "species": "Pseudoalteromonas luteoviolacea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudoalteromonas_phenolica_strain_KCTC_12086_genomic.fasta": {
+   "assembly": "GCF_001444405.1",
+   "species_taxid": "161398",
+   "species": "Pseudoalteromonas phenolica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudoalteromonas_rubra_strain_SCSIO_6842_genomic.fasta": {
+   "assembly": "GCF_001482385.1",
+   "species_taxid": "43658",
+   "species": "Pseudoalteromonas rubra",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudoalteromonas_sp_OCN003_genomic.fasta": {
+   "assembly": "GCF_000788395.1",
+   "species_taxid": "1348114",
+   "species": "Pseudoalteromonas piratica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudoalteromonas_sp_SM9913_genomic.fasta": {
+   "assembly": "GCF_000184065.1",
+   "species_taxid": "234831",
+   "species": "Pseudoalteromonas sp. SM9913",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudoalteromonas_translucida_KMM_520_genomic.fasta": {
+   "assembly": "GCF_001465295.1",
+   "species_taxid": "166935",
+   "species": "Pseudoalteromonas translucida",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudomonas_balearica_DSM_6083_genomic.fasta": {
+   "assembly": "GCF_000818015.1",
+   "species_taxid": "74829",
+   "species": "Stutzerimonas balearica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudomonas_litoralis_strain_2SM5_genomic.fasta": {
+   "assembly": "GCF_900105005.1",
+   "species_taxid": "797277",
+   "species": "Halopseudomonas litoralis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudomonas_pohangensis_strain_DSM_17875_genomic.fasta": {
+   "assembly": "GCF_900105995.1",
+   "species_taxid": "364197",
+   "species": "Pseudomonas pohangensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudomonas_sp_MT-1_genomic.fasta": {
+   "assembly": "GCF_000828755.1",
+   "species_taxid": "150396",
+   "species": "Pseudomonas sp. MT-1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudomonas_stutzeri_CCUG_29243_genomic.fasta": {
+   "assembly": "GCF_000267545.1",
+   "species_taxid": "316",
+   "species": "Stutzerimonas stutzeri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudomonas_stutzeri_strain_19SMN4_genomic.fasta": {
+   "assembly": "GCF_000661915.1",
+   "species_taxid": "3022791",
+   "species": "Stutzerimonas decontaminans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudomonas_stutzeri_strain_273_genomic.fasta": {
+   "assembly": "GCF_001648195.1",
+   "species_taxid": "316",
+   "species": "Stutzerimonas stutzeri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudomonas_xanthomarina_strain_LMG_23572_genomic.fasta": {
+   "assembly": "GCF_900108535.1",
+   "species_taxid": "271420",
+   "species": "Stutzerimonas xanthomarina",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pseudovibrio_sp_FO-BEG1_genomic.fasta": {
+   "assembly": "GCF_000236645.1",
+   "species_taxid": "911045",
+   "species": "Pseudovibrio sp. FO-BEG1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Psychrobacter_sp_AntiMn-1_genomic.fasta": {
+   "assembly": "GCF_001854065.1",
+   "species_taxid": "1720344",
+   "species": "Psychrobacter sp. AntiMn-1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Psychrobacter_sp_G_genomic.fasta": {
+   "assembly": "GCF_000418305.1",
+   "species_taxid": "571800",
+   "species": "Psychrobacter sp. G",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Psychrobacter_sp_P11F6_genomic.fasta": {
+   "assembly": "GCF_001435295.1",
+   "species_taxid": "1699621",
+   "species": "Psychrobacter sp. P11F6",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Psychrobacter_sp_P11G3_genomic.fasta": {
+   "assembly": "GCF_001435845.1",
+   "species_taxid": "1699623",
+   "species": "Psychrobacter sp. P11G3",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Psychroflexus_torquis_ATCC_700755_genomic.fasta": {
+   "assembly": "GCF_000153485.2",
+   "species_taxid": "57029",
+   "species": "Psychroflexus torquis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Psychromonas_ingrahamii_37_genomic.fasta": {
+   "assembly": "GCF_000015285.1",
+   "species_taxid": "357794",
+   "species": "Psychromonas ingrahamii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Psychromonas_sp_CNPT3_genomic.fasta": {
+   "assembly": "GCF_000153405.2",
+   "species_taxid": "314282",
+   "species": "Psychromonas sp. CNPT3",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pusillimonas_sp_T7-7_genomic.fasta": {
+   "assembly": "GCF_000209655.1",
+   "species_taxid": "1007105",
+   "species": "Pusillimonas sp. T7-7",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pyrobaculum_aerophilum_str_IM2_genomic.fasta": {
+   "assembly": "GCF_000007225.1",
+   "species_taxid": "13773",
+   "species": "Pyrobaculum aerophilum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pyrococcus_abyssi_GE5_genomic.fasta": {
+   "assembly": "GCF_000195935.2",
+   "species_taxid": "29292",
+   "species": "Pyrococcus abyssi",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pyrococcus_furiosus_DSM_3638_genomic.fasta": {
+   "assembly": "GCF_000007305.1",
+   "species_taxid": "2261",
+   "species": "Pyrococcus furiosus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pyrococcus_horikoshii_OT3_genomic.fasta": {
+   "assembly": "GCF_000011105.1",
+   "species_taxid": "53953",
+   "species": "Pyrococcus horikoshii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pyrococcus_sp_NA2_genomic.fasta": {
+   "assembly": "GCF_000211475.1",
+   "species_taxid": "342949",
+   "species": "Pyrococcus sp. NA2",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pyrococcus_sp_ST04_genomic.fasta": {
+   "assembly": "GCF_000263735.1",
+   "species_taxid": "1183377",
+   "species": "Pyrococcus sp. ST04",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pyrococcus_yayanosii_CH1_genomic.fasta": {
+   "assembly": "GCF_000215995.1",
+   "species_taxid": "1008460",
+   "species": "Pyrococcus yayanosii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pyrodictium_delaneyi_strain_Su06_genomic.fasta": {
+   "assembly": "GCF_001412615.1",
+   "species_taxid": "1273541",
+   "species": "Pyrodictium delaneyi",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Pyrolobus_fumarii_1A_genomic.fasta": {
+   "assembly": "GCF_000223395.1",
+   "species_taxid": "54252",
+   "species": "Pyrolobus fumarii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Renibacterium_salmoninarum_ATCC_33209_genomic.fasta": {
+   "assembly": "GCF_000018885.1",
+   "species_taxid": "1646",
+   "species": "Renibacterium salmoninarum",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Rhodobacter_sp_LPB0142_genomic.fasta": {
+   "assembly": "GCF_001856665.1",
+   "species_taxid": "1850250",
+   "species": "Rhodobacter xanthinilyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Rhodobacter_sphaeroides_strain_MBTLJ-13_genomic.fasta": {
+   "assembly": "GCF_001685625.1",
+   "species_taxid": "1063",
+   "species": "Cereibacter sphaeroides",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Rhodococcus_erythropolis_PR4_genomic.fasta": {
+   "assembly": "GCF_000010105.1",
+   "species_taxid": "1833",
+   "species": "Rhodococcus erythropolis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Rhodococcus_sp_008_genomic.fasta": {
+   "assembly": "GCF_001682295.1",
+   "species_taxid": "1723645",
+   "species": "Rhodococcus sp. 008",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Rhodococcus_sp_B7740_genomic.fasta": {
+   "assembly": "GCF_000954115.1",
+   "species_taxid": "1564114",
+   "species": "Rhodococcus sp. B7740",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Rhodococcus_sp_WMMA185_genomic.fasta": {
+   "assembly": "GCF_001767395.1",
+   "species_taxid": "679318",
+   "species": "Rhodococcus sp. WMMA185",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Rhodoferax_ferrireducens_T118_genomic.fasta": {
+   "assembly": "GCF_000013605.1",
+   "species_taxid": "192843",
+   "species": "Rhodoferax ferrireducens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Rhodothermus_marinus_DSM_4252_genomic.fasta": {
+   "assembly": "GCF_000024845.1",
+   "species_taxid": "29549",
+   "species": "Rhodothermus marinus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Rhodothermus_marinus_SG05JP17-172_genomic.fasta": {
+   "assembly": "GCF_000224745.1",
+   "species_taxid": "29549",
+   "species": "Rhodothermus marinus",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Rivularia_sp_PCC_7116_genomic.fasta": {
+   "assembly": "GCF_000316665.1",
+   "species_taxid": "373994",
+   "species": "Rivularia sp. PCC 7116",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Robiginitalea_biformata_HTCC2501_genomic.fasta": {
+   "assembly": "GCF_000024125.1",
+   "species_taxid": "252307",
+   "species": "Robiginitalea biformata",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Roseibacterium_elongatum_DSM_19469_genomic.fasta": {
+   "assembly": "GCF_000590925.1",
+   "species_taxid": "159346",
+   "species": "Roseicyclus elongatus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Roseobacter_denitrificans_OCh_114_genomic.fasta": {
+   "assembly": "GCF_000014045.1",
+   "species_taxid": "2434",
+   "species": "Roseobacter denitrificans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Roseobacter_litoralis_Och_149_genomic.fasta": {
+   "assembly": "GCF_000154785.2",
+   "species_taxid": "42443",
+   "species": "Roseobacter litoralis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Ruegeria_pomeroyi_DSS-3_genomic.fasta": {
+   "assembly": "GCF_000011965.2",
+   "species_taxid": "89184",
+   "species": "Ruegeria pomeroyi",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Ruegeria_sp_TM1040_genomic.fasta": {
+   "assembly": "GCF_000014065.1",
+   "species_taxid": "292414",
+   "species": "Ruegeria sp. TM1040",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Ruminiclostridium_thermocellum_DSM_2360_strain_LQRI_genomic.fasta": {
+   "assembly": "GCF_001692755.1",
+   "species_taxid": "1515",
+   "species": "Acetivibrio thermocellus",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Saccharophagus_degradans_2-40_genomic.fasta": {
+   "assembly": "GCF_000013665.1",
+   "species_taxid": "86304",
+   "species": "Saccharophagus degradans",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Salegentibacter_sp_T436_genomic.fasta": {
+   "assembly": "GCF_001932675.1",
+   "species_taxid": "1729720",
+   "species": "Salegentibacter sp. T436",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Salinibacter_ruber_DSM_13855_genomic.fasta": {
+   "assembly": "GCF_000013045.1",
+   "species_taxid": "146919",
+   "species": "Salinibacter ruber",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Salinibacter_ruber_M8_genomic.fasta": {
+   "assembly": "GCF_000090405.2",
+   "species_taxid": "146919",
+   "species": "Salinibacter ruber",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Salinispora_tropica_CNB-440_genomic.fasta": {
+   "assembly": "GCF_000016425.1",
+   "species_taxid": "168695",
+   "species": "Salinispora tropica",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Salmonella_enterica_subsp_enterica_serovar_Typhimurium_22495_genomic.fasta": {
+   "assembly": "GCF_001886995.1",
+   "species_taxid": "28901",
+   "species": "Salmonella enterica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Salmonella_enterica_subsp_enterica_serovar_Typhimurium_22792_genomic.fasta": {
+   "assembly": "GCF_001887015.1",
+   "species_taxid": "28901",
+   "species": "Salmonella enterica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Saprospira_grandis_str_Lewin_genomic.fasta": {
+   "assembly": "GCF_000250635.1",
+   "species_taxid": "1008",
+   "species": "Saprospira grandis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Sedimenticola_sp_SIP-G1_genomic.fasta": {
+   "assembly": "GCF_001007875.1",
+   "species_taxid": "1543721",
+   "species": "Sedimenticola thiotaurini",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Sediminicola_sp_YIK13_genomic.fasta": {
+   "assembly": "GCF_001430825.1",
+   "species_taxid": "1453352",
+   "species": "Sediminicola sp. YIK13",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Serinicoccus_sp_JLT9_genomic.fasta": {
+   "assembly": "GCF_001685415.1",
+   "species_taxid": "1758689",
+   "species": "Serinicoccus hydrothermalis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_amazonensis_SB2B_genomic.fasta": {
+   "assembly": "GCF_000015245.1",
+   "species_taxid": "60478",
+   "species": "Shewanella amazonensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_baltica_BA175_genomic.fasta": {
+   "assembly": "GCF_000147735.2",
+   "species_taxid": "62322",
+   "species": "Shewanella baltica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_baltica_OS117_genomic.fasta": {
+   "assembly": "GCF_000215895.1",
+   "species_taxid": "62322",
+   "species": "Shewanella baltica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_baltica_OS155_genomic.fasta": {
+   "assembly": "GCF_000015845.1",
+   "species_taxid": "62322",
+   "species": "Shewanella baltica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_baltica_OS185_genomic.fasta": {
+   "assembly": "GCF_000017325.1",
+   "species_taxid": "62322",
+   "species": "Shewanella baltica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_baltica_OS195_genomic.fasta": {
+   "assembly": "GCF_000018765.1",
+   "species_taxid": "62322",
+   "species": "Shewanella baltica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_baltica_OS223_genomic.fasta": {
+   "assembly": "GCF_000021665.1",
+   "species_taxid": "62322",
+   "species": "Shewanella baltica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_baltica_OS678_genomic.fasta": {
+   "assembly": "GCF_000178875.2",
+   "species_taxid": "62322",
+   "species": "Shewanella baltica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_denitrificans_OS217_genomic.fasta": {
+   "assembly": "GCF_000013765.1",
+   "species_taxid": "192073",
+   "species": "Shewanella denitrificans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_frigidimarina_NCIMB_400_genomic.fasta": {
+   "assembly": "GCF_000014705.1",
+   "species_taxid": "56812",
+   "species": "Shewanella frigidimarina",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_halifaxensis_HAW-EB4_genomic.fasta": {
+   "assembly": "GCF_000019185.1",
+   "species_taxid": "271098",
+   "species": "Shewanella halifaxensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_loihica_PV-4_genomic.fasta": {
+   "assembly": "GCF_000016065.1",
+   "species_taxid": "359303",
+   "species": "Shewanella loihica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_pealeana_ATCC_700345_genomic.fasta": {
+   "assembly": "GCF_000018285.1",
+   "species_taxid": "70864",
+   "species": "Shewanella pealeana",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_piezotolerans_WP3_genomic.fasta": {
+   "assembly": "GCF_000014885.1",
+   "species_taxid": "404011",
+   "species": "Shewanella piezotolerans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_sediminis_HAW-EB3_genomic.fasta": {
+   "assembly": "GCF_000018025.1",
+   "species_taxid": "271097",
+   "species": "Shewanella sediminis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_sp_ANA-3_genomic.fasta": {
+   "assembly": "GCF_000203935.1",
+   "species_taxid": "94122",
+   "species": "Shewanella sp. ANA-3",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_sp_MR-4_genomic.fasta": {
+   "assembly": "GCF_000014685.1",
+   "species_taxid": "60480",
+   "species": "Shewanella sp. MR-4",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_sp_W3-18-1_genomic.fasta": {
+   "assembly": "GCF_000015185.1",
+   "species_taxid": "351745",
+   "species": "Shewanella sp. W3-18-1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_violacea_DSS12_genomic.fasta": {
+   "assembly": "GCF_000091325.1",
+   "species_taxid": "60217",
+   "species": "Shewanella violacea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Shewanella_woodyi_ATCC_51908_genomic.fasta": {
+   "assembly": "GCF_000019525.1",
+   "species_taxid": "60961",
+   "species": "Shewanella woodyi",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Siansivirga_zeaxanthinifaciens_CC-SAMT-1_genomic.fasta": {
+   "assembly": "GCF_000941055.1",
+   "species_taxid": "762954",
+   "species": "Siansivirga zeaxanthinifaciens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Simiduia_agarivorans_SA1_genomic.fasta": {
+   "assembly": "GCF_000305785.2",
+   "species_taxid": "447471",
+   "species": "Simiduia agarivorans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Sphingopyxis_alaskensis_RB2256_genomic.fasta": {
+   "assembly": "GCF_000013985.1",
+   "species_taxid": "117207",
+   "species": "Sphingopyxis alaskensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Sphingopyxis_sp_LPB0140_genomic.fasta": {
+   "assembly": "GCF_001889025.1",
+   "species_taxid": "1913578",
+   "species": "Allosphingorhabdus lutea",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Spiribacter_salinus_M19-40_genomic.fasta": {
+   "assembly": "GCF_000319575.2",
+   "species_taxid": "1335746",
+   "species": "Spiribacter salinus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Spiribacter_sp_UAH-SP71_genomic.fasta": {
+   "assembly": "GCF_000485905.1",
+   "species_taxid": "1335757",
+   "species": "Spiribacter curvatus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Spirochaeta_sp_L21-RPul-D2_genomic.fasta": {
+   "assembly": "GCF_000507245.1",
+   "species_taxid": "1307761",
+   "species": "Salinispira pacifica",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Spirochaeta_thermophila_DSM_6578_genomic.fasta": {
+   "assembly": "GCF_000184345.1",
+   "species_taxid": "154",
+   "species": "Winmispira thermophila",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Spongiibacter_sp_IMCC21906_genomic.fasta": {
+   "assembly": "GCF_001010805.1",
+   "species_taxid": "1620392",
+   "species": "Spongiibacter sp. IMCC21906",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Staphylothermus_hellenicus_DSM_12710_genomic.fasta": {
+   "assembly": "GCF_000092465.1",
+   "species_taxid": "84599",
+   "species": "Staphylothermus hellenicus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Staphylothermus_marinus_F1_genomic.fasta": {
+   "assembly": "GCF_000015945.1",
+   "species_taxid": "2280",
+   "species": "Staphylothermus marinus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Stappia_sp_ES058_genomic.fasta": {
+   "assembly": "GCF_900105595.1",
+   "species_taxid": "1881061",
+   "species": "Stappia sp. ES.058",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Streptococcus_agalactiae_strain_GX026_genomic.fasta": {
+   "assembly": "GCF_001190865.1",
+   "species_taxid": "1311",
+   "species": "Streptococcus agalactiae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Streptococcus_agalactiae_strain_GX064_genomic.fasta": {
+   "assembly": "GCF_001190845.1",
+   "species_taxid": "1311",
+   "species": "Streptococcus agalactiae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Streptococcus_agalactiae_strain_HN016_genomic.fasta": {
+   "assembly": "GCF_001190805.1",
+   "species_taxid": "1311",
+   "species": "Streptococcus agalactiae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Streptococcus_iniae_SF1_genomic.fasta": {
+   "assembly": "GCF_000403625.1",
+   "species_taxid": "1346",
+   "species": "Streptococcus iniae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Streptococcus_iniae_strain_ISET0901_genomic.fasta": {
+   "assembly": "GCA_000648525.1",
+   "species_taxid": "1346",
+   "species": "Streptococcus iniae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Streptococcus_iniae_strain_YSFST01-82_genomic.fasta": {
+   "assembly": "GCF_000831485.1",
+   "species_taxid": "1346",
+   "species": "Streptococcus iniae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Streptococcus_parauberis_KCTC_11537_genomic.fasta": {
+   "assembly": "GCF_000213825.1",
+   "species_taxid": "1348",
+   "species": "Streptococcus parauberis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Streptomyces_sp_CNQ-509_genomic.fasta": {
+   "assembly": "GCF_001011035.1",
+   "species_taxid": "444103",
+   "species": "Streptomyces sp. CNQ-509",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Streptomyces_sp_PVA_94-07_genomic.fasta": {
+   "assembly": "GCF_000495755.1",
+   "species_taxid": "1225337",
+   "species": "Streptomyces sp. PVA_94-07",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Sulfitobacter_sp_AM1-D1_genomic.fasta": {
+   "assembly": "GCF_001886735.1",
+   "species_taxid": "1917485",
+   "species": "Sulfitobacter alexandrii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Sulfobacillus_acidophilus_TPY_genomic.fasta": {
+   "assembly": "GCF_000219855.1",
+   "species_taxid": "53633",
+   "species": "Sulfobacillus acidophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Sulfurimonas_autotrophica_DSM_16294_genomic.fasta": {
+   "assembly": "GCF_000147355.1",
+   "species_taxid": "202747",
+   "species": "Sulfurimonas autotrophica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Sulfurimonas_denitrificans_DSM_1251_genomic.fasta": {
+   "assembly": "GCF_000012965.1",
+   "species_taxid": "39766",
+   "species": "Sulfurimonas denitrificans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Sulfurovum_sp_NBC37-1_genomic.fasta": {
+   "assembly": "GCF_000010345.1",
+   "species_taxid": "387093",
+   "species": "Sulfurovum sp. NBC37-1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_CC9311_genomic.fasta": {
+   "assembly": "GCF_000014585.1",
+   "species_taxid": "64471",
+   "species": "Synechococcus sp. CC9311",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_CC9605_genomic.fasta": {
+   "assembly": "GCF_000012625.1",
+   "species_taxid": "110662",
+   "species": "Synechococcus sp. CC9605",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_CC9902_genomic.fasta": {
+   "assembly": "GCF_000012505.1",
+   "species_taxid": "316279",
+   "species": "Synechococcus sp. CC9902",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_KORDI-100_genomic.fasta": {
+   "assembly": "GCF_000737535.1",
+   "species_taxid": "1280380",
+   "species": "Synechococcus sp. KORDI-100",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_KORDI-49_genomic.fasta": {
+   "assembly": "GCF_000737575.1",
+   "species_taxid": "585423",
+   "species": "Synechococcus sp. KORDI-49",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_KORDI_52_genomic.fasta": {
+   "assembly": "GCF_000737595.1",
+   "species_taxid": "585425",
+   "species": "Synechococcus sp. KORDI-52",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_PCC_7002_genomic.fasta": {
+   "assembly": "GCF_000019485.1",
+   "species_taxid": "32049",
+   "species": "Picosynechococcus sp. PCC 7002",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_RCC307_genomic.fasta": {
+   "assembly": "GCF_000063525.1",
+   "species_taxid": "316278",
+   "species": "Synechococcus sp. RCC307",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_WH_7803_genomic.fasta": {
+   "assembly": "GCF_000063505.1",
+   "species_taxid": "32051",
+   "species": "Synechococcus sp. WH 7803",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_WH_8020_genomic.fasta": {
+   "assembly": "GCF_001040845.1",
+   "species_taxid": "32052",
+   "species": "Synechococcus sp. WH 8020",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Synechococcus_sp_WH_8102_genomic.fasta": {
+   "assembly": "GCF_000195975.1",
+   "species_taxid": "2881428",
+   "species": "Parasynechococcus marenigrum",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Synechococcus_sp_WH_8109_genomic.fasta": {
+   "assembly": "GCF_000161795.2",
+   "species_taxid": "166314",
+   "species": "Synechococcus sp. WH 8109",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Tenacibaculum_sp_LPB0136_genomic.fasta": {
+   "assembly": "GCF_001889045.1",
+   "species_taxid": "1850252",
+   "species": "Tenacibaculum todarodis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Teredinibacter_turnerae_T7901_genomic.fasta": {
+   "assembly": "GCF_000023025.1",
+   "species_taxid": "2426",
+   "species": "Teredinibacter turnerae",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Thalassolituus_oleivorans_MIL-1_genomic.fasta": {
+   "assembly": "GCF_000355675.1",
+   "species_taxid": "187493",
+   "species": "Thalassolituus oleivorans",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Thalassolituus_oleivorans_R6-15_genomic.fasta": {
+   "assembly": "GCF_000582555.1",
+   "species_taxid": "187493",
+   "species": "Thalassolituus oleivorans",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Thalassolituus_oleivorans_strain_K188_genomic.fasta": {
+   "assembly": "GCF_001932535.1",
+   "species_taxid": "187493",
+   "species": "Thalassolituus oleivorans",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Thalassotalea_sp_LPB0090_genomic.fasta": {
+   "assembly": "GCF_001831495.1",
+   "species_taxid": "1763536",
+   "species": "Thalassotalea crassostreae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermaerobacter_marianensis_DSM_12885_genomic.fasta": {
+   "assembly": "GCF_000184705.1",
+   "species_taxid": "73919",
+   "species": "Thermaerobacter marianensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Thermoanaerobacter_siderophilus_SR4_genomic.fasta": {
+   "assembly": "GCF_000262445.1",
+   "species_taxid": "106578",
+   "species": "Thermoanaerobacter siderophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_barophilus_CH5_genomic.fasta": {
+   "assembly": "GCF_001433455.1",
+   "species_taxid": "55802",
+   "species": "Thermococcus barophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_barophilus_MP_genomic.fasta": {
+   "assembly": "GCF_000151105.2",
+   "species_taxid": "55802",
+   "species": "Thermococcus barophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_eurythermalis_A501_genomic.fasta": {
+   "assembly": "GCF_000769655.1",
+   "species_taxid": "1505907",
+   "species": "Thermococcus eurythermalis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_gammatolerans_EJ3_genomic.fasta": {
+   "assembly": "GCF_000022365.1",
+   "species_taxid": "187878",
+   "species": "Thermococcus gammatolerans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_litoralis_DSM_5473_genomic.fasta": {
+   "assembly": "GCF_000246985.2",
+   "species_taxid": "2265",
+   "species": "Thermococcus litoralis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_nautili_strain_30-1_genomic.fasta": {
+   "assembly": "GCF_000585495.1",
+   "species_taxid": "195522",
+   "species": "Thermococcus nautili",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_onnurineus_NA1_genomic.fasta": {
+   "assembly": "GCF_000018365.1",
+   "species_taxid": "342948",
+   "species": "Thermococcus onnurineus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_sp_4557_genomic.fasta": {
+   "assembly": "GCF_000221185.1",
+   "species_taxid": "1042877",
+   "species": "Thermococcus sp. 4557",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_sp_AM4_genomic.fasta": {
+   "assembly": "GCF_000151205.2",
+   "species_taxid": "246969",
+   "species": "Thermococcus sp. AM4",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_sp_CDGS_genomic.fasta": {
+   "assembly": "GCF_001647085.1",
+   "species_taxid": "1712654",
+   "species": "Thermococcus piezophilus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_sp_CL1_genomic.fasta": {
+   "assembly": "GCF_000265525.1",
+   "species_taxid": "163003",
+   "species": "Thermococcus cleftensis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermococcus_sp_ES1_genomic.fasta": {
+   "assembly": "GCF_000517445.1",
+   "species_taxid": "582419",
+   "species": "Thermococcus paralvinellae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermodesulfatator_indicus_DSM_15286_genomic.fasta": {
+   "assembly": "GCF_000217795.1",
+   "species_taxid": "171695",
+   "species": "Thermodesulfatator indicus",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Thermoplasma_volcanium_GSS1_genomic.fasta": {
+   "assembly": "GCF_000011185.1",
+   "species_taxid": "50339",
+   "species": "Thermoplasma volcanium",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermosediminibacter_oceani_DSM_16646_genomic.fasta": {
+   "assembly": "GCF_000144645.1",
+   "species_taxid": "291990",
+   "species": "Thermosediminibacter oceani",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Thermosipho_melanesiensis_BI429_genomic.fasta": {
+   "assembly": "GCF_000016905.1",
+   "species_taxid": "46541",
+   "species": "Thermosipho melanesiensis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Thermosipho_melanesiensis_strain_431_genomic.fasta": {
+   "assembly": "GCF_001941385.1",
+   "species_taxid": "46541",
+   "species": "Thermosipho melanesiensis",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Thermosipho_sp_1063_genomic.fasta": {
+   "assembly": "GCF_001941365.1",
+   "species_taxid": "1462747",
+   "species": "Thermosipho sp. 1063",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_maritima_MSB8_1_genomic.fasta": {
+   "assembly": "GCF_000390265.1",
+   "species_taxid": "2336",
+   "species": "Thermotoga maritima",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_maritima_MSB8_2_genomic.fasta": {
+   "assembly": "GCF_000230655.2",
+   "species_taxid": "2336",
+   "species": "Thermotoga maritima",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_maritima_MSB8_3_genomic.fasta": {
+   "assembly": "GCF_000978555.1",
+   "species_taxid": "2336",
+   "species": "Thermotoga maritima",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_maritima_MSB8_4_genomic.fasta": {
+   "assembly": "GCF_000008545.1",
+   "species_taxid": "2336",
+   "species": "Thermotoga maritima",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_maritima_strain_Tma100_genomic.fasta": {
+   "assembly": "GCF_000978575.1",
+   "species_taxid": "2336",
+   "species": "Thermotoga maritima",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_maritima_strain_Tma200_genomic.fasta": {
+   "assembly": "GCF_000978535.1",
+   "species_taxid": "2336",
+   "species": "Thermotoga maritima",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_neapolitana_DSM_4359_genomic.fasta": {
+   "assembly": "GCF_000018945.1",
+   "species_taxid": "2337",
+   "species": "Thermotoga neapolitana",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_sp_2812B_genomic.fasta": {
+   "assembly": "GCF_000789335.1",
+   "species_taxid": "1157948",
+   "species": "Thermotoga sp. 2812B",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_sp_Cell2_genomic.fasta": {
+   "assembly": "GCF_000789375.1",
+   "species_taxid": "1157947",
+   "species": "Thermotoga sp. Cell2",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_sp_RQ2_genomic.fasta": {
+   "assembly": "GCF_000019625.1",
+   "species_taxid": "126740",
+   "species": "Thermotoga sp. RQ2",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermotoga_sp_RQ7_genomic.fasta": {
+   "assembly": "GCF_000832145.1",
+   "species_taxid": "126738",
+   "species": "Thermotoga sp. RQ7",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thermovirga_lienii_DSM_17291_genomic.fasta": {
+   "assembly": "GCF_000233775.1",
+   "species_taxid": "336261",
+   "species": "Thermovirga lienii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thiocystis_violascens_DSM_198_genomic.fasta": {
+   "assembly": "GCF_000227745.2",
+   "species_taxid": "73141",
+   "species": "Thiocystis violascens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Thioflavicoccus_mobilis_8321_genomic.fasta": {
+   "assembly": "GCF_000327045.1",
+   "species_taxid": "80679",
+   "species": "Thioflavicoccus mobilis",
+   "assembly_same": true,
+   "species_same": true
+  },
+  "Thiolapillus_brandeum_Hiromi_1_genomic.fasta": {
+   "assembly": "GCF_000828615.1",
+   "species_taxid": "1076588",
+   "species": "Thiolapillus brandeum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Tistrella_mobilis_KA081020-065_genomic.fasta": {
+   "assembly": "GCF_000264455.2",
+   "species_taxid": "171437",
+   "species": "Tistrella mobilis",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Trichodesmium_erythraeum_IMS101_genomic.fasta": {
+   "assembly": "GCF_000014265.1",
+   "species_taxid": "1206",
+   "species": "Trichodesmium erythraeum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Verrucomicrobia_bacterium_L21-Fru-AB_genomic.fasta": {
+   "assembly": "GCF_001017655.1",
+   "species_taxid": "1307763",
+   "species": "Kiritimatiella glycovorans",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Verrucosispora_maris_AB-18-032_genomic.fasta": {
+   "assembly": "GCF_000204155.1",
+   "species_taxid": "1003110",
+   "species": "Micromonospora maris",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_alginolyticus_strain_ATCC_33787_genomic.fasta": {
+   "assembly": "GCF_001469735.1",
+   "species_taxid": "663",
+   "species": "Vibrio alginolyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_alginolyticus_strain_ZJ-T_genomic.fasta": {
+   "assembly": "GCF_001679745.1",
+   "species_taxid": "663",
+   "species": "Vibrio alginolyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_anguillarum_775_genomic.fasta": {
+   "assembly": "GCF_000217675.1",
+   "species_taxid": "55601",
+   "species": "Vibrio anguillarum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_anguillarum_M3_genomic.fasta": {
+   "assembly": "GCF_000462975.1",
+   "species_taxid": "55601",
+   "species": "Vibrio anguillarum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_anguillarum_NB10_genomic.fasta": {
+   "assembly": "GCF_000786425.1",
+   "species_taxid": "55601",
+   "species": "Vibrio anguillarum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_anguillarum_strain_90-11-286_genomic.fasta": {
+   "assembly": "GCF_001660505.1",
+   "species_taxid": "55601",
+   "species": "Vibrio anguillarum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_breoganii_strain_FF50_genomic.fasta": {
+   "assembly": "GCF_001677275.1",
+   "species_taxid": "553239",
+   "species": "Vibrio breoganii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_campbellii_ATCC_BAA-1116_genomic.fasta": {
+   "assembly": "GCF_000017705.1",
+   "species_taxid": "680",
+   "species": "Vibrio campbellii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_cholerae_strain_Env-390_genomic.fasta": {
+   "assembly": "GCF_001854425.1",
+   "species_taxid": "666",
+   "species": "Vibrio cholerae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_coralliilyticus_OCN014_genomic.fasta": {
+   "assembly": "GCF_000763535.1",
+   "species_taxid": "190893",
+   "species": "Vibrio coralliilyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_coralliilyticus_RE98_genomic.fasta": {
+   "assembly": "GCF_000772065.1",
+   "species_taxid": "190893",
+   "species": "Vibrio coralliilyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_coralliilyticus_strain_58_genomic.fasta": {
+   "assembly": "GCF_001693615.1",
+   "species_taxid": "190893",
+   "species": "Vibrio coralliilyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_fischeri_ES114_genomic.fasta": {
+   "assembly": "GCF_000011805.1",
+   "species_taxid": "668",
+   "species": "Aliivibrio fischeri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_fischeri_MJ11_genomic.fasta": {
+   "assembly": "GCF_000020845.1",
+   "species_taxid": "668",
+   "species": "Aliivibrio fischeri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_furnissii_NCTC_11218_genomic.fasta": {
+   "assembly": "GCF_000184325.1",
+   "species_taxid": "29494",
+   "species": "Vibrio furnissii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_natriegens_NBRC_15636_ATCC_14048_DSM_759_genomic.fasta": {
+   "assembly": "GCF_001680025.1",
+   "species_taxid": "691",
+   "species": "Vibrio natriegens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_natriegens_strain_CCUG_16371_genomic.fasta": {
+   "assembly": "GCF_001680045.1",
+   "species_taxid": "691",
+   "species": "Vibrio natriegens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_natriegens_strain_CCUG_16373_genomic.fasta": {
+   "assembly": "GCF_001680065.1",
+   "species_taxid": "691",
+   "species": "Vibrio natriegens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_natriegens_strain_CCUG_16374_genomic.fasta": {
+   "assembly": "GCF_001680085.1",
+   "species_taxid": "691",
+   "species": "Vibrio natriegens",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_nigripulchritudo_str_SFn1_genomic.fasta": {
+   "assembly": "GCF_000801275.2",
+   "species_taxid": "28173",
+   "species": "Vibrio nigripulchritudo",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_parahaemolyticus_BB22OP_genomic.fasta": {
+   "assembly": "GCF_000328405.1",
+   "species_taxid": "670",
+   "species": "Vibrio parahaemolyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_parahaemolyticus_UCM-V493_genomic.fasta": {
+   "assembly": "GCF_000568495.1",
+   "species_taxid": "670",
+   "species": "Vibrio parahaemolyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_parahaemolyticus_strain_CHN25_genomic.fasta": {
+   "assembly": "GCF_001700835.1",
+   "species_taxid": "670",
+   "species": "Vibrio parahaemolyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_parahaemolyticus_strain_FORC_018_genomic.fasta": {
+   "assembly": "GCF_001887055.1",
+   "species_taxid": "670",
+   "species": "Vibrio parahaemolyticus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_scophthalmi_strain_VS-05_genomic.fasta": {
+   "assembly": "GCF_001687805.1",
+   "species_taxid": "45658",
+   "species": "Vibrio scophthalmi",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_scophthalmi_strain_VS-12_genomic.fasta": {
+   "assembly": "GCF_001685465.1",
+   "species_taxid": "45658",
+   "species": "Vibrio scophthalmi",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_sp_EJY3_genomic.fasta": {
+   "assembly": "GCF_000241385.1",
+   "species_taxid": "1116375",
+   "species": "Vibrio sp. EJY3",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_sp_Ex25_genomic.fasta": {
+   "assembly": "GCF_000024825.1",
+   "species_taxid": "150340",
+   "species": "Vibrio antiquarius",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_tubiashii_ATCC_19109_genomic.fasta": {
+   "assembly": "GCF_000772105.1",
+   "species_taxid": "29498",
+   "species": "Vibrio tubiashii",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Vibrio_vulnificus_strain_93U204_genomic.fasta": {
+   "assembly": "GCF_000746665.1",
+   "species_taxid": "672",
+   "species": "Vibrio vulnificus",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Weissella_ceti_strain_WS08_genomic.fasta": {
+   "assembly": "GCF_000732905.1",
+   "species_taxid": "887702",
+   "species": "Weissella tructae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Weissella_ceti_strain_WS105_genomic.fasta": {
+   "assembly": "GCF_000750535.1",
+   "species_taxid": "759620",
+   "species": "Weissella ceti",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Weissella_ceti_strain_WS74_genomic.fasta": {
+   "assembly": "GCF_000750515.1",
+   "species_taxid": "759620",
+   "species": "Weissella ceti",
+   "assembly_same": false,
+   "species_same": true
+  },
+  "Wenyingzhuangia_fucanilytica_strain_CZ1127_genomic.fasta": {
+   "assembly": "GCF_001697185.1",
+   "species_taxid": "1790137",
+   "species": "Wenyingzhuangia fucanilytica",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Wenzhouxiangella_marina_strain_KCTC_42284_genomic.fasta": {
+   "assembly": "GCF_001187785.1",
+   "species_taxid": "1579979",
+   "species": "Wenzhouxiangella marina",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Winogradskyella_sp_PG-2_genomic.fasta": {
+   "assembly": "GCF_000828715.1",
+   "species_taxid": "754409",
+   "species": "Winogradskyella sp. PG-2",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Woeseia_oceani_strain_XK5_genomic.fasta": {
+   "assembly": "GCF_001677435.1",
+   "species_taxid": "1548547",
+   "species": "Woeseia oceani",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Yangia_sp_CCB-MM3_genomic.fasta": {
+   "assembly": "GCF_001687105.1",
+   "species_taxid": "1792508",
+   "species": "Salipiger sp. CCB-MM3",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Yersinia_aldovae_670-83_genomic.fasta": {
+   "assembly": "GCF_000834395.1",
+   "species_taxid": "29483",
+   "species": "Yersinia aldovae",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Yersinia_ruckeri_YRB_genomic.fasta": {
+   "assembly": "GCF_000834255.1",
+   "species_taxid": "29486",
+   "species": "Yersinia ruckeri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Yersinia_ruckeri_strain_Big_Creek_74_genomic.fasta": {
+   "assembly": "GCF_000964565.1",
+   "species_taxid": "29486",
+   "species": "Yersinia ruckeri",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "Zunongwangia_profunda_SM-A87_genomic.fasta": {
+   "assembly": "GCF_000023465.1",
+   "species_taxid": "398743",
+   "species": "Zunongwangia profunda",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "alpha_proteobacterium_HIMB59_genomic.fasta": {
+   "assembly": "GCF_000299115.1",
+   "species_taxid": "744985",
+   "species": "alpha proteobacterium HIMB59",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "alpha_proteobacterium_HIMB5_genomic.fasta": {
+   "assembly": "GCF_000299095.1",
+   "species_taxid": "859653",
+   "species": "alpha proteobacterium HIMB5",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "bacterium_AB1_strain_AB1-8_genomic.fasta": {
+   "assembly": "GCA_001729625.1",
+   "species_taxid": "1898108",
+   "species": "bacterium AB1",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "endosymbiont_of_unidentified_scaly_snail_isolate_Monju_genomic.fasta": {
+   "assembly": "GCF_000801295.1",
+   "species_taxid": "1248727",
+   "species": "endosymbiont of unidentified scaly snail isolate Monju",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "haloarchaeon_HSR6_genomic.fasta": {
+   "assembly": "GCF_001886955.1",
+   "species_taxid": "1873524",
+   "species": "Halodesulfurarchaeum formicicum",
+   "assembly_same": false,
+   "species_same": false
+  },
+  "hermovibrio_ammonificans_HB-1_genomic.fasta": {
+   "assembly": "GCF_000185805.1",
+   "species_taxid": "228745",
+   "species": "Thermovibrio ammonificans",
+   "assembly_same": false,
+   "species_same": false
+  }
+ }
+}

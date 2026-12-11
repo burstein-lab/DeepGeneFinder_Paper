@@ -1,0 +1,30 @@
+{
+ "union_genomes": 1204,
+ "union_genera": 841,
+ "slice_genomes": 132,
+ "slice_table4": 105,
+ "slice_table25": 27,
+ "slice_genera": [
+  "absconditabacteria",
+  "altimarinota",
+  "gracilibacteria",
+  "mycoplasma",
+  "mycoplasmoides",
+  "mycoplasmopsis",
+  "spiroplasma",
+  "strigamonas",
+  "ureaplasma"
+ ],
+ "genus_panel_genomes": 100,
+ "genus_panel_genera": 58,
+ "genus_panel_genera_in_union": [],
+ "genus_panel_genera_in_slice": [],
+ "species_panel_genera_in_slice": [],
+ "species_panel_accessions_in_slice": [],
+ "genus_panel_accessions_in_slice": [],
+ "sources": {
+  "union": "manifests/training_genomes.csv",
+  "slice": "scripts/data/full_table/full_table_genomes.tsv (split=train)",
+  "slice_manifest": "manifests/training_slice_t4t25.csv"
+ }
+}

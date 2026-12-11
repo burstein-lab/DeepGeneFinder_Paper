@@ -1,0 +1,106 @@
+{
+ "a: Balrog": {
+  "P2_F1": 0.6470677641116775,
+  "throughput_mbp_s": 0.003
+ },
+ "a: DGF lean_cl1_edge_fast_c004w16": {
+  "P2_F1": 0.8368436389066961,
+  "P2_P": 0.8535576294358913,
+  "P2_R": 0.8207716490425836,
+  "throughput_mbp_s": 902.9578232677154
+ },
+ "a: DGF lean_cl1_edge_fast_c016w24": {
+  "P2_F1": 0.8609091226396435,
+  "P2_P": 0.8764494770630249,
+  "P2_R": 0.8459102600743069,
+  "throughput_mbp_s": 341.451218305368
+ },
+ "a: DGF lean_cl1_edge_fast_c048": {
+  "P2_F1": 0.8742546413526728,
+  "P2_P": 0.8927775593131472,
+  "P2_R": 0.8564847099171192,
+  "throughput_mbp_s": 123.98734518362359
+ },
+ "a: DeepGeneFinder": {
+  "P2_F1": 0.8784698141467594,
+  "throughput_mbp_s": 52.71635374403721
+ },
+ "a: FragGeneScan": {
+  "P2_F1": 0.7674355464551964,
+  "throughput_mbp_s": 9.744
+ },
+ "a: GeneLM": {
+  "P2_F1": 0.770480671582148,
+  "throughput_mbp_s": 0.002
+ },
+ "a: GeneMarkS-2": {
+  "P2_F1": 0.8341300519201299,
+  "throughput_mbp_s": 0.061
+ },
+ "a: Glimmer3": {
+  "P2_F1": 0.6913931875481293,
+  "throughput_mbp_s": 0.14
+ },
+ "a: MetaGeneMark-2": {
+  "P2_F1": 0.8589495992206593,
+  "throughput_mbp_s": 0.691
+ },
+ "a: Prodigal (meta)": {
+  "P2_F1": 0.8483121138683142,
+  "throughput_mbp_s": 14.35
+ },
+ "a: Prodigal (single)": {
+  "P2_F1": 0.8226844860280007,
+  "throughput_mbp_s": 6.967
+ },
+ "b: Balrog": {
+  "P2_F1": 0.6470677641116775,
+  "P2_P": 0.6621086506597758,
+  "P2_R": 0.6326950557302087
+ },
+ "b: DeepGeneFinder": {
+  "P2_F1": 0.8784698141467594,
+  "P2_P": 0.8960314818337455,
+  "P2_R": 0.8615833095170049
+ },
+ "b: FragGeneScan": {
+  "P2_F1": 0.7674355464551964,
+  "P2_P": 0.759513653310046,
+  "P2_R": 0.7755244355530152
+ },
+ "b: GeneLM": {
+  "P2_F1": 0.770480671582148,
+  "P2_P": 0.8121437077199828,
+  "P2_R": 0.7328836810517291
+ },
+ "b: GeneMarkS-2": {
+  "P2_F1": 0.8341300519201299,
+  "P2_P": 0.8344449656213891,
+  "P2_R": 0.8338153758216633
+ },
+ "b: Glimmer3": {
+  "P2_F1": 0.6913931875481293,
+  "P2_P": 0.6418198376404,
+  "P2_R": 0.7492655044298371
+ },
+ "b: MetaGeneMark-2": {
+  "P2_F1": 0.8589495992206593,
+  "P2_P": 0.8561062027300188,
+  "P2_R": 0.861811946270363
+ },
+ "b: Prodigal (meta)": {
+  "P2_F1": 0.8483121138683142,
+  "P2_P": 0.8443158526504128,
+  "P2_R": 0.8523463846813375
+ },
+ "b: Prodigal (single)": {
+  "P2_F1": 0.8226844860280007,
+  "P2_P": 0.8171728906082583,
+  "P2_R": 0.8282709345527294
+ },
+ "sources": {
+  "F1_P_R": "data/cami/cami_p012.json sets.megahit_novel_genus.all (P2)",
+  "speed_variants": "data/cami/variants/results/megahit_novel_genus.json (P2) and data/cami/maxthreads/variants/calls/megahit/dgf_cpp_<variant>_v3.npz metadata (mbp_per_s)",
+  "throughput": "data/cami/runtime_short.json sets.megahit (mbp_per_s)"
+ }
+}

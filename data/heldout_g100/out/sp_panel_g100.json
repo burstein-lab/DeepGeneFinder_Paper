@@ -1,0 +1,4751 @@
+{
+  "panel_genomes": [
+    "agrobacterium_fabrum_c58",
+    "aliivibrio_fischeri_es114",
+    "aliivibrio_salmonicida_lfi1238",
+    "allorhizobium_ampelinum_s4",
+    "azotobacter_vinelandii",
+    "burkholderia_ambifaria_ammd",
+    "burkholderia_lata",
+    "burkholderia_thailandensis_e264",
+    "campylobacter_hominis_atcc_baa",
+    "campylobacter_jejuni_jejuni_nctc",
+    "caulobacter_vibrioides_na1000",
+    "chlamydia_caviae_gpic",
+    "chlamydia_felis_fe_c",
+    "chlamydia_muridarum_nigg",
+    "chlamydia_pneumoniae_tw_183",
+    "chlamydia_trachomatis_d_uw",
+    "clostridioides_difficile",
+    "colwellia_psychrerythraea_34h",
+    "coxiella_burnetii_rsa_493",
+    "deinococcus_deserti_vcd115",
+    "deinococcus_geothermalis_dsm_11300",
+    "deinococcus_radiodurans_r1_atcc",
+    "desulfatibacillum_aliphaticivorans",
+    "dichelobacter_nodosus_vcs1703a",
+    "escherichia_coli_k_12",
+    "escherichia_coli_o157_h7",
+    "formosa_agariphila_kmm_3901",
+    "gloeothece_citriformis_pcc_7424",
+    "haemophilus_influenzae",
+    "halothermothrix_orenii_h_168",
+    "helicobacter_acinonychis_sheeba",
+    "helicobacter_hepaticus_atcc_51449",
+    "helicobacter_pylori",
+    "histophilus_somni_2336",
+    "legionella_pneumophila",
+    "leptolyngbya_boryana_iam_m",
+    "leptothrix_cholodnii_6",
+    "listeria_monocytogenes_egd_e",
+    "magnetococcus_marinus_mc_1",
+    "martinezella_rhizogenes",
+    "methylococcus_capsulatus_bath",
+    "mycobacterium_avium_hominissuis",
+    "mycobacterium_tuberculosis_h37rv",
+    "neisseria_gonorrhoeae",
+    "neisseria_meningitidis",
+    "nitratidesulfovibrio_vulgaris_dp4",
+    "nostoc_punctiforme_pcc_73102",
+    "oleidesulfovibrio_alaskensis_g20",
+    "pediococcus_pentosaceus_atcc_25745",
+    "prochlorococcus_marinus_mit_9515",
+    "proteus_mirabilis_hi4320",
+    "pseudomonas_aeruginosa_pao1",
+    "pseudomonas_entomophila_l48",
+    "pseudomonas_fluorescens",
+    "pseudomonas_protegens_cha0",
+    "pseudomonas_putida_nbrc_14164",
+    "pseudomonas_syringae_tomato_dc3000",
+    "rhodobacter_capsulatus_sb_1003",
+    "rhodopseudomonas_palustris",
+    "rickettsia_akari_hartford",
+    "rickettsia_bellii_rml369_c",
+    "rickettsia_conorii_malish_7",
+    "rickettsia_rickettsii_sheila_smith",
+    "rickettsia_typhi_wilmington",
+    "roseiflexus_castenholzii_dsm_13941",
+    "rubrobacter_xylanophilus_dsm_9941",
+    "salmonella_enterica_enterica_typhimurium",
+    "sinorhizobium_meliloti",
+    "sorangium_cellulosum_so_ce56",
+    "staphylococcus_aureus_aureus_nctc",
+    "staphylococcus_epidermidis",
+    "staphylococcus_haemolyticus",
+    "staphylococcus_saprophyticus_saprophyticus_atcc",
+    "staphylococcus_xylosus",
+    "strawberry_lethal_yellows_phytoplasma",
+    "streptococcus_agalactiae",
+    "streptococcus_gordonii",
+    "streptococcus_pneumoniae",
+    "streptococcus_pyogenes",
+    "streptococcus_thermophilus",
+    "thermotoga_maritima_msb8",
+    "thermotoga_neapolitana_dsm_4359",
+    "thermotoga_petrophila_rku_1",
+    "thermus_aquaticus_y51mc23",
+    "thermus_thermophilus_hb8",
+    "treponema_denticola_atcc_35405",
+    "treponema_pallidum_pallidum_nichols",
+    "trichodesmium_erythraeum_ims101",
+    "trichormus_variabilis_0441",
+    "tropheryma_whipplei_tw08_27",
+    "vibrio_alginolyticus",
+    "vibrio_anguillarum",
+    "vibrio_cholerae",
+    "vibrio_parahaemolyticus_rimd_2210633",
+    "wolbachia_endosymbiont_of_culex",
+    "wolbachia_endosymbiont_of_drosophila",
+    "wolbachia_endosymbiont_strain_trs",
+    "xanthobacter_versatilis",
+    "yersinia_enterocolitica_palearctica_y11",
+    "yersinia_pestis_co92"
+  ],
+  "n_genomes": 100,
+  "excluded_non_c11": [
+    "malacoplasma_penetrans_hf_2",
+    "mesomycoplasma_hyopneumoniae_j",
+    "mesoplasma_florum_l1",
+    "mycoplasma_capricolum_capricolum_atcc",
+    "mycoplasma_mobile_163k",
+    "mycoplasmopsis_agalactiae_pg2",
+    "ureaplasma_parvum_3_atcc"
+  ],
+  "start_metrics": {
+    "DGF cl1": {
+      "method": "DGF cl1",
+      "start_F1_micro": 0.9322,
+      "start_F1_macro": 0.938,
+      "start_acc_micro": 0.938,
+      "exact_recall_micro": 0.9265,
+      "detection_recall_micro": 0.9877,
+      "n_verified": 50183,
+      "n_detected": 49567,
+      "n_exact": 46493,
+      "n_genomes": 100,
+      "subset": false,
+      "per_genome": {
+        "agrobacterium_fabrum_c58": [
+          672,
+          593,
+          679
+        ],
+        "aliivibrio_fischeri_es114": [
+          585,
+          562,
+          585
+        ],
+        "aliivibrio_salmonicida_lfi1238": [
+          423,
+          408,
+          424
+        ],
+        "allorhizobium_ampelinum_s4": [
+          282,
+          272,
+          283
+        ],
+        "azotobacter_vinelandii": [
+          441,
+          430,
+          441
+        ],
+        "burkholderia_ambifaria_ammd": [
+          410,
+          400,
+          411
+        ],
+        "burkholderia_lata": [
+          474,
+          453,
+          475
+        ],
+        "burkholderia_thailandensis_e264": [
+          433,
+          401,
+          434
+        ],
+        "campylobacter_hominis_atcc_baa": [
+          230,
+          225,
+          230
+        ],
+        "campylobacter_jejuni_jejuni_nctc": [
+          478,
+          462,
+          479
+        ],
+        "caulobacter_vibrioides_na1000": [
+          587,
+          517,
+          594
+        ],
+        "chlamydia_caviae_gpic": [
+          266,
+          255,
+          268
+        ],
+        "chlamydia_felis_fe_c": [
+          222,
+          215,
+          224
+        ],
+        "chlamydia_muridarum_nigg": [
+          404,
+          368,
+          406
+        ],
+        "chlamydia_pneumoniae_tw_183": [
+          414,
+          392,
+          422
+        ],
+        "chlamydia_trachomatis_d_uw": [
+          409,
+          379,
+          413
+        ],
+        "clostridioides_difficile": [
+          317,
+          302,
+          317
+        ],
+        "colwellia_psychrerythraea_34h": [
+          439,
+          412,
+          440
+        ],
+        "coxiella_burnetii_rsa_493": [
+          395,
+          365,
+          400
+        ],
+        "deinococcus_deserti_vcd115": [
+          168,
+          160,
+          168
+        ],
+        "deinococcus_geothermalis_dsm_11300": [
+          260,
+          240,
+          261
+        ],
+        "deinococcus_radiodurans_r1_atcc": [
+          507,
+          422,
+          508
+        ],
+        "desulfatibacillum_aliphaticivorans": [
+          174,
+          168,
+          177
+        ],
+        "dichelobacter_nodosus_vcs1703a": [
+          243,
+          234,
+          243
+        ],
+        "escherichia_coli_k_12": [
+          4066,
+          3886,
+          4243
+        ],
+        "escherichia_coli_o157_h7": [
+          3347,
+          3198,
+          3427
+        ],
+        "formosa_agariphila_kmm_3901": [
+          39,
+          29,
+          39
+        ],
+        "gloeothece_citriformis_pcc_7424": [
+          267,
+          260,
+          271
+        ],
+        "haemophilus_influenzae": [
+          1103,
+          1026,
+          1108
+        ],
+        "halothermothrix_orenii_h_168": [
+          179,
+          174,
+          179
+        ],
+        "helicobacter_acinonychis_sheeba": [
+          260,
+          253,
+          260
+        ],
+        "helicobacter_hepaticus_atcc_51449": [
+          318,
+          307,
+          320
+        ],
+        "helicobacter_pylori": [
+          260,
+          251,
+          261
+        ],
+        "histophilus_somni_2336": [
+          422,
+          407,
+          422
+        ],
+        "legionella_pneumophila": [
+          427,
+          394,
+          430
+        ],
+        "leptolyngbya_boryana_iam_m": [
+          21,
+          21,
+          21
+        ],
+        "leptothrix_cholodnii_6": [
+          260,
+          256,
+          260
+        ],
+        "listeria_monocytogenes_egd_e": [
+          633,
+          609,
+          634
+        ],
+        "magnetococcus_marinus_mc_1": [
+          270,
+          246,
+          275
+        ],
+        "martinezella_rhizogenes": [
+          291,
+          279,
+          295
+        ],
+        "methylococcus_capsulatus_bath": [
+          453,
+          419,
+          458
+        ],
+        "mycobacterium_avium_hominissuis": [
+          436,
+          382,
+          439
+        ],
+        "mycobacterium_tuberculosis_h37rv": [
+          2234,
+          1835,
+          2321
+        ],
+        "neisseria_gonorrhoeae": [
+          472,
+          454,
+          473
+        ],
+        "neisseria_meningitidis": [
+          544,
+          519,
+          549
+        ],
+        "nitratidesulfovibrio_vulgaris_dp4": [
+          378,
+          355,
+          379
+        ],
+        "nostoc_punctiforme_pcc_73102": [
+          319,
+          311,
+          327
+        ],
+        "oleidesulfovibrio_alaskensis_g20": [
+          303,
+          292,
+          305
+        ],
+        "pediococcus_pentosaceus_atcc_25745": [
+          272,
+          269,
+          272
+        ],
+        "prochlorococcus_marinus_mit_9515": [
+          298,
+          288,
+          306
+        ],
+        "proteus_mirabilis_hi4320": [
+          512,
+          497,
+          514
+        ],
+        "pseudomonas_aeruginosa_pao1": [
+          1519,
+          1437,
+          1521
+        ],
+        "pseudomonas_entomophila_l48": [
+          502,
+          491,
+          503
+        ],
+        "pseudomonas_fluorescens": [
+          222,
+          211,
+          223
+        ],
+        "pseudomonas_protegens_cha0": [
+          548,
+          529,
+          550
+        ],
+        "pseudomonas_putida_nbrc_14164": [
+          417,
+          399,
+          418
+        ],
+        "pseudomonas_syringae_tomato_dc3000": [
+          678,
+          647,
+          682
+        ],
+        "rhodobacter_capsulatus_sb_1003": [
+          245,
+          235,
+          247
+        ],
+        "rhodopseudomonas_palustris": [
+          477,
+          440,
+          477
+        ],
+        "rickettsia_akari_hartford": [
+          237,
+          230,
+          238
+        ],
+        "rickettsia_bellii_rml369_c": [
+          437,
+          414,
+          438
+        ],
+        "rickettsia_conorii_malish_7": [
+          482,
+          447,
+          493
+        ],
+        "rickettsia_rickettsii_sheila_smith": [
+          242,
+          235,
+          244
+        ],
+        "rickettsia_typhi_wilmington": [
+          402,
+          389,
+          404
+        ],
+        "roseiflexus_castenholzii_dsm_13941": [
+          211,
+          206,
+          212
+        ],
+        "rubrobacter_xylanophilus_dsm_9941": [
+          25,
+          23,
+          26
+        ],
+        "salmonella_enterica_enterica_typhimurium": [
+          1835,
+          1744,
+          1852
+        ],
+        "sinorhizobium_meliloti": [
+          804,
+          753,
+          807
+        ],
+        "sorangium_cellulosum_so_ce56": [
+          213,
+          191,
+          213
+        ],
+        "staphylococcus_aureus_aureus_nctc": [
+          1010,
+          959,
+          1011
+        ],
+        "staphylococcus_epidermidis": [
+          756,
+          726,
+          756
+        ],
+        "staphylococcus_haemolyticus": [
+          581,
+          575,
+          581
+        ],
+        "staphylococcus_saprophyticus_saprophyticus_atcc": [
+          599,
+          587,
+          599
+        ],
+        "staphylococcus_xylosus": [
+          28,
+          28,
+          28
+        ],
+        "strawberry_lethal_yellows_phytoplasma": [
+          82,
+          80,
+          82
+        ],
+        "streptococcus_agalactiae": [
+          386,
+          373,
+          386
+        ],
+        "streptococcus_gordonii": [
+          241,
+          239,
+          241
+        ],
+        "streptococcus_pneumoniae": [
+          523,
+          499,
+          524
+        ],
+        "streptococcus_pyogenes": [
+          450,
+          430,
+          450
+        ],
+        "streptococcus_thermophilus": [
+          352,
+          337,
+          353
+        ],
+        "thermotoga_maritima_msb8": [
+          553,
+          488,
+          562
+        ],
+        "thermotoga_neapolitana_dsm_4359": [
+          192,
+          177,
+          193
+        ],
+        "thermotoga_petrophila_rku_1": [
+          283,
+          269,
+          289
+        ],
+        "thermus_aquaticus_y51mc23": [
+          29,
+          27,
+          30
+        ],
+        "thermus_thermophilus_hb8": [
+          476,
+          443,
+          478
+        ],
+        "treponema_denticola_atcc_35405": [
+          255,
+          245,
+          258
+        ],
+        "treponema_pallidum_pallidum_nichols": [
+          506,
+          376,
+          551
+        ],
+        "trichodesmium_erythraeum_ims101": [
+          343,
+          332,
+          345
+        ],
+        "trichormus_variabilis_0441": [
+          457,
+          440,
+          465
+        ],
+        "tropheryma_whipplei_tw08_27": [
+          206,
+          153,
+          214
+        ],
+        "vibrio_alginolyticus": [
+          30,
+          29,
+          30
+        ],
+        "vibrio_anguillarum": [
+          22,
+          20,
+          22
+        ],
+        "vibrio_cholerae": [
+          879,
+          791,
+          884
+        ],
+        "vibrio_parahaemolyticus_rimd_2210633": [
+          795,
+          751,
+          797
+        ],
+        "wolbachia_endosymbiont_of_culex": [
+          159,
+          153,
+          160
+        ],
+        "wolbachia_endosymbiont_of_drosophila": [
+          207,
+          190,
+          209
+        ],
+        "wolbachia_endosymbiont_strain_trs": [
+          192,
+          176,
+          194
+        ],
+        "xanthobacter_versatilis": [
+          218,
+          208,
+          218
+        ],
+        "yersinia_enterocolitica_palearctica_y11": [
+          623,
+          581,
+          626
+        ],
+        "yersinia_pestis_co92": [
+          1021,
+          938,
+          1029
+        ]
+      }
+    },
+    "GeneMarkS2": {
+      "method": "GeneMarkS2",
+      "start_F1_micro": 0.9107,
+      "start_F1_macro": 0.9183,
+      "start_acc_micro": 0.9148,
+      "exact_recall_micro": 0.9066,
+      "detection_recall_micro": 0.9911,
+      "n_verified": 50183,
+      "n_detected": 49734,
+      "n_exact": 45498,
+      "n_genomes": 100,
+      "subset": false,
+      "per_genome": {
+        "agrobacterium_fabrum_c58": [
+          674,
+          576,
+          679
+        ],
+        "aliivibrio_fischeri_es114": [
+          585,
+          556,
+          585
+        ],
+        "aliivibrio_salmonicida_lfi1238": [
+          422,
+          400,
+          424
+        ],
+        "allorhizobium_ampelinum_s4": [
+          283,
+          269,
+          283
+        ],
+        "azotobacter_vinelandii": [
+          441,
+          418,
+          441
+        ],
+        "burkholderia_ambifaria_ammd": [
+          410,
+          383,
+          411
+        ],
+        "burkholderia_lata": [
+          475,
+          441,
+          475
+        ],
+        "burkholderia_thailandensis_e264": [
+          432,
+          380,
+          434
+        ],
+        "campylobacter_hominis_atcc_baa": [
+          230,
+          225,
+          230
+        ],
+        "campylobacter_jejuni_jejuni_nctc": [
+          478,
+          463,
+          479
+        ],
+        "caulobacter_vibrioides_na1000": [
+          590,
+          503,
+          594
+        ],
+        "chlamydia_caviae_gpic": [
+          266,
+          251,
+          268
+        ],
+        "chlamydia_felis_fe_c": [
+          221,
+          208,
+          224
+        ],
+        "chlamydia_muridarum_nigg": [
+          401,
+          357,
+          406
+        ],
+        "chlamydia_pneumoniae_tw_183": [
+          419,
+          387,
+          422
+        ],
+        "chlamydia_trachomatis_d_uw": [
+          409,
+          354,
+          413
+        ],
+        "clostridioides_difficile": [
+          317,
+          303,
+          317
+        ],
+        "colwellia_psychrerythraea_34h": [
+          440,
+          408,
+          440
+        ],
+        "coxiella_burnetii_rsa_493": [
+          396,
+          351,
+          400
+        ],
+        "deinococcus_deserti_vcd115": [
+          166,
+          158,
+          168
+        ],
+        "deinococcus_geothermalis_dsm_11300": [
+          260,
+          236,
+          261
+        ],
+        "deinococcus_radiodurans_r1_atcc": [
+          506,
+          411,
+          508
+        ],
+        "desulfatibacillum_aliphaticivorans": [
+          175,
+          169,
+          177
+        ],
+        "dichelobacter_nodosus_vcs1703a": [
+          242,
+          230,
+          243
+        ],
+        "escherichia_coli_k_12": [
+          4117,
+          3821,
+          4243
+        ],
+        "escherichia_coli_o157_h7": [
+          3372,
+          3146,
+          3427
+        ],
+        "formosa_agariphila_kmm_3901": [
+          39,
+          28,
+          39
+        ],
+        "gloeothece_citriformis_pcc_7424": [
+          268,
+          260,
+          271
+        ],
+        "haemophilus_influenzae": [
+          1105,
+          1018,
+          1108
+        ],
+        "halothermothrix_orenii_h_168": [
+          179,
+          172,
+          179
+        ],
+        "helicobacter_acinonychis_sheeba": [
+          259,
+          251,
+          260
+        ],
+        "helicobacter_hepaticus_atcc_51449": [
+          320,
+          304,
+          320
+        ],
+        "helicobacter_pylori": [
+          259,
+          244,
+          261
+        ],
+        "histophilus_somni_2336": [
+          422,
+          406,
+          422
+        ],
+        "legionella_pneumophila": [
+          427,
+          384,
+          430
+        ],
+        "leptolyngbya_boryana_iam_m": [
+          21,
+          21,
+          21
+        ],
+        "leptothrix_cholodnii_6": [
+          260,
+          246,
+          260
+        ],
+        "listeria_monocytogenes_egd_e": [
+          633,
+          609,
+          634
+        ],
+        "magnetococcus_marinus_mc_1": [
+          273,
+          244,
+          275
+        ],
+        "martinezella_rhizogenes": [
+          294,
+          273,
+          295
+        ],
+        "methylococcus_capsulatus_bath": [
+          453,
+          405,
+          458
+        ],
+        "mycobacterium_avium_hominissuis": [
+          438,
+          374,
+          439
+        ],
+        "mycobacterium_tuberculosis_h37rv": [
+          2270,
+          1717,
+          2321
+        ],
+        "neisseria_gonorrhoeae": [
+          473,
+          408,
+          473
+        ],
+        "neisseria_meningitidis": [
+          548,
+          491,
+          549
+        ],
+        "nitratidesulfovibrio_vulgaris_dp4": [
+          378,
+          342,
+          379
+        ],
+        "nostoc_punctiforme_pcc_73102": [
+          321,
+          310,
+          327
+        ],
+        "oleidesulfovibrio_alaskensis_g20": [
+          304,
+          290,
+          305
+        ],
+        "pediococcus_pentosaceus_atcc_25745": [
+          270,
+          264,
+          272
+        ],
+        "prochlorococcus_marinus_mit_9515": [
+          301,
+          282,
+          306
+        ],
+        "proteus_mirabilis_hi4320": [
+          511,
+          482,
+          514
+        ],
+        "pseudomonas_aeruginosa_pao1": [
+          1519,
+          1391,
+          1521
+        ],
+        "pseudomonas_entomophila_l48": [
+          501,
+          479,
+          503
+        ],
+        "pseudomonas_fluorescens": [
+          221,
+          209,
+          223
+        ],
+        "pseudomonas_protegens_cha0": [
+          549,
+          516,
+          550
+        ],
+        "pseudomonas_putida_nbrc_14164": [
+          417,
+          387,
+          418
+        ],
+        "pseudomonas_syringae_tomato_dc3000": [
+          680,
+          635,
+          682
+        ],
+        "rhodobacter_capsulatus_sb_1003": [
+          246,
+          225,
+          247
+        ],
+        "rhodopseudomonas_palustris": [
+          477,
+          423,
+          477
+        ],
+        "rickettsia_akari_hartford": [
+          234,
+          217,
+          238
+        ],
+        "rickettsia_bellii_rml369_c": [
+          438,
+          409,
+          438
+        ],
+        "rickettsia_conorii_malish_7": [
+          488,
+          440,
+          493
+        ],
+        "rickettsia_rickettsii_sheila_smith": [
+          244,
+          228,
+          244
+        ],
+        "rickettsia_typhi_wilmington": [
+          404,
+          380,
+          404
+        ],
+        "roseiflexus_castenholzii_dsm_13941": [
+          210,
+          199,
+          212
+        ],
+        "rubrobacter_xylanophilus_dsm_9941": [
+          25,
+          24,
+          26
+        ],
+        "salmonella_enterica_enterica_typhimurium": [
+          1839,
+          1706,
+          1852
+        ],
+        "sinorhizobium_meliloti": [
+          800,
+          722,
+          807
+        ],
+        "sorangium_cellulosum_so_ce56": [
+          212,
+          187,
+          213
+        ],
+        "staphylococcus_aureus_aureus_nctc": [
+          1010,
+          964,
+          1011
+        ],
+        "staphylococcus_epidermidis": [
+          755,
+          733,
+          756
+        ],
+        "staphylococcus_haemolyticus": [
+          581,
+          568,
+          581
+        ],
+        "staphylococcus_saprophyticus_saprophyticus_atcc": [
+          599,
+          593,
+          599
+        ],
+        "staphylococcus_xylosus": [
+          28,
+          27,
+          28
+        ],
+        "strawberry_lethal_yellows_phytoplasma": [
+          82,
+          79,
+          82
+        ],
+        "streptococcus_agalactiae": [
+          385,
+          364,
+          386
+        ],
+        "streptococcus_gordonii": [
+          240,
+          236,
+          241
+        ],
+        "streptococcus_pneumoniae": [
+          523,
+          492,
+          524
+        ],
+        "streptococcus_pyogenes": [
+          450,
+          428,
+          450
+        ],
+        "streptococcus_thermophilus": [
+          352,
+          332,
+          353
+        ],
+        "thermotoga_maritima_msb8": [
+          559,
+          474,
+          562
+        ],
+        "thermotoga_neapolitana_dsm_4359": [
+          193,
+          177,
+          193
+        ],
+        "thermotoga_petrophila_rku_1": [
+          287,
+          268,
+          289
+        ],
+        "thermus_aquaticus_y51mc23": [
+          30,
+          24,
+          30
+        ],
+        "thermus_thermophilus_hb8": [
+          477,
+          436,
+          478
+        ],
+        "treponema_denticola_atcc_35405": [
+          256,
+          242,
+          258
+        ],
+        "treponema_pallidum_pallidum_nichols": [
+          507,
+          356,
+          551
+        ],
+        "trichodesmium_erythraeum_ims101": [
+          339,
+          317,
+          345
+        ],
+        "trichormus_variabilis_0441": [
+          460,
+          430,
+          465
+        ],
+        "tropheryma_whipplei_tw08_27": [
+          214,
+          152,
+          214
+        ],
+        "vibrio_alginolyticus": [
+          30,
+          29,
+          30
+        ],
+        "vibrio_anguillarum": [
+          22,
+          22,
+          22
+        ],
+        "vibrio_cholerae": [
+          883,
+          787,
+          884
+        ],
+        "vibrio_parahaemolyticus_rimd_2210633": [
+          796,
+          753,
+          797
+        ],
+        "wolbachia_endosymbiont_of_culex": [
+          158,
+          145,
+          160
+        ],
+        "wolbachia_endosymbiont_of_drosophila": [
+          207,
+          184,
+          209
+        ],
+        "wolbachia_endosymbiont_strain_trs": [
+          193,
+          169,
+          194
+        ],
+        "xanthobacter_versatilis": [
+          218,
+          204,
+          218
+        ],
+        "yersinia_enterocolitica_palearctica_y11": [
+          622,
+          572,
+          626
+        ],
+        "yersinia_pestis_co92": [
+          1021,
+          935,
+          1029
+        ]
+      }
+    },
+    "Prodigal single": {
+      "method": "Prodigal single",
+      "start_F1_micro": 0.9211,
+      "start_F1_macro": 0.9291,
+      "start_acc_micro": 0.9244,
+      "exact_recall_micro": 0.9178,
+      "detection_recall_micro": 0.9928,
+      "n_verified": 50183,
+      "n_detected": 49823,
+      "n_exact": 46056,
+      "n_genomes": 100,
+      "subset": false,
+      "per_genome": {
+        "agrobacterium_fabrum_c58": [
+          675,
+          587,
+          679
+        ],
+        "aliivibrio_fischeri_es114": [
+          585,
+          563,
+          585
+        ],
+        "aliivibrio_salmonicida_lfi1238": [
+          424,
+          405,
+          424
+        ],
+        "allorhizobium_ampelinum_s4": [
+          283,
+          266,
+          283
+        ],
+        "azotobacter_vinelandii": [
+          441,
+          425,
+          441
+        ],
+        "burkholderia_ambifaria_ammd": [
+          411,
+          401,
+          411
+        ],
+        "burkholderia_lata": [
+          475,
+          444,
+          475
+        ],
+        "burkholderia_thailandensis_e264": [
+          432,
+          394,
+          434
+        ],
+        "campylobacter_hominis_atcc_baa": [
+          230,
+          226,
+          230
+        ],
+        "campylobacter_jejuni_jejuni_nctc": [
+          478,
+          458,
+          479
+        ],
+        "caulobacter_vibrioides_na1000": [
+          589,
+          509,
+          594
+        ],
+        "chlamydia_caviae_gpic": [
+          268,
+          256,
+          268
+        ],
+        "chlamydia_felis_fe_c": [
+          224,
+          219,
+          224
+        ],
+        "chlamydia_muridarum_nigg": [
+          406,
+          367,
+          406
+        ],
+        "chlamydia_pneumoniae_tw_183": [
+          421,
+          397,
+          422
+        ],
+        "chlamydia_trachomatis_d_uw": [
+          413,
+          381,
+          413
+        ],
+        "clostridioides_difficile": [
+          317,
+          300,
+          317
+        ],
+        "colwellia_psychrerythraea_34h": [
+          439,
+          408,
+          440
+        ],
+        "coxiella_burnetii_rsa_493": [
+          399,
+          352,
+          400
+        ],
+        "deinococcus_deserti_vcd115": [
+          168,
+          152,
+          168
+        ],
+        "deinococcus_geothermalis_dsm_11300": [
+          261,
+          236,
+          261
+        ],
+        "deinococcus_radiodurans_r1_atcc": [
+          507,
+          425,
+          508
+        ],
+        "desulfatibacillum_aliphaticivorans": [
+          176,
+          171,
+          177
+        ],
+        "dichelobacter_nodosus_vcs1703a": [
+          242,
+          232,
+          243
+        ],
+        "escherichia_coli_k_12": [
+          4137,
+          3905,
+          4243
+        ],
+        "escherichia_coli_o157_h7": [
+          3379,
+          3179,
+          3427
+        ],
+        "formosa_agariphila_kmm_3901": [
+          39,
+          31,
+          39
+        ],
+        "gloeothece_citriformis_pcc_7424": [
+          267,
+          261,
+          271
+        ],
+        "haemophilus_influenzae": [
+          1103,
+          1029,
+          1108
+        ],
+        "halothermothrix_orenii_h_168": [
+          179,
+          173,
+          179
+        ],
+        "helicobacter_acinonychis_sheeba": [
+          260,
+          254,
+          260
+        ],
+        "helicobacter_hepaticus_atcc_51449": [
+          319,
+          304,
+          320
+        ],
+        "helicobacter_pylori": [
+          258,
+          246,
+          261
+        ],
+        "histophilus_somni_2336": [
+          422,
+          404,
+          422
+        ],
+        "legionella_pneumophila": [
+          429,
+          389,
+          430
+        ],
+        "leptolyngbya_boryana_iam_m": [
+          21,
+          20,
+          21
+        ],
+        "leptothrix_cholodnii_6": [
+          260,
+          254,
+          260
+        ],
+        "listeria_monocytogenes_egd_e": [
+          633,
+          601,
+          634
+        ],
+        "magnetococcus_marinus_mc_1": [
+          273,
+          243,
+          275
+        ],
+        "martinezella_rhizogenes": [
+          294,
+          276,
+          295
+        ],
+        "methylococcus_capsulatus_bath": [
+          455,
+          415,
+          458
+        ],
+        "mycobacterium_avium_hominissuis": [
+          438,
+          370,
+          439
+        ],
+        "mycobacterium_tuberculosis_h37rv": [
+          2280,
+          1807,
+          2321
+        ],
+        "neisseria_gonorrhoeae": [
+          470,
+          432,
+          473
+        ],
+        "neisseria_meningitidis": [
+          543,
+          500,
+          549
+        ],
+        "nitratidesulfovibrio_vulgaris_dp4": [
+          378,
+          348,
+          379
+        ],
+        "nostoc_punctiforme_pcc_73102": [
+          323,
+          309,
+          327
+        ],
+        "oleidesulfovibrio_alaskensis_g20": [
+          305,
+          295,
+          305
+        ],
+        "pediococcus_pentosaceus_atcc_25745": [
+          271,
+          270,
+          272
+        ],
+        "prochlorococcus_marinus_mit_9515": [
+          301,
+          287,
+          306
+        ],
+        "proteus_mirabilis_hi4320": [
+          512,
+          493,
+          514
+        ],
+        "pseudomonas_aeruginosa_pao1": [
+          1515,
+          1423,
+          1521
+        ],
+        "pseudomonas_entomophila_l48": [
+          502,
+          483,
+          503
+        ],
+        "pseudomonas_fluorescens": [
+          221,
+          210,
+          223
+        ],
+        "pseudomonas_protegens_cha0": [
+          548,
+          525,
+          550
+        ],
+        "pseudomonas_putida_nbrc_14164": [
+          417,
+          391,
+          418
+        ],
+        "pseudomonas_syringae_tomato_dc3000": [
+          681,
+          628,
+          682
+        ],
+        "rhodobacter_capsulatus_sb_1003": [
+          246,
+          229,
+          247
+        ],
+        "rhodopseudomonas_palustris": [
+          477,
+          438,
+          477
+        ],
+        "rickettsia_akari_hartford": [
+          237,
+          225,
+          238
+        ],
+        "rickettsia_bellii_rml369_c": [
+          438,
+          408,
+          438
+        ],
+        "rickettsia_conorii_malish_7": [
+          490,
+          441,
+          493
+        ],
+        "rickettsia_rickettsii_sheila_smith": [
+          244,
+          233,
+          244
+        ],
+        "rickettsia_typhi_wilmington": [
+          404,
+          377,
+          404
+        ],
+        "roseiflexus_castenholzii_dsm_13941": [
+          212,
+          203,
+          212
+        ],
+        "rubrobacter_xylanophilus_dsm_9941": [
+          26,
+          26,
+          26
+        ],
+        "salmonella_enterica_enterica_typhimurium": [
+          1839,
+          1719,
+          1852
+        ],
+        "sinorhizobium_meliloti": [
+          804,
+          739,
+          807
+        ],
+        "sorangium_cellulosum_so_ce56": [
+          212,
+          190,
+          213
+        ],
+        "staphylococcus_aureus_aureus_nctc": [
+          1011,
+          948,
+          1011
+        ],
+        "staphylococcus_epidermidis": [
+          756,
+          718,
+          756
+        ],
+        "staphylococcus_haemolyticus": [
+          581,
+          565,
+          581
+        ],
+        "staphylococcus_saprophyticus_saprophyticus_atcc": [
+          598,
+          582,
+          599
+        ],
+        "staphylococcus_xylosus": [
+          27,
+          27,
+          28
+        ],
+        "strawberry_lethal_yellows_phytoplasma": [
+          82,
+          80,
+          82
+        ],
+        "streptococcus_agalactiae": [
+          385,
+          367,
+          386
+        ],
+        "streptococcus_gordonii": [
+          241,
+          240,
+          241
+        ],
+        "streptococcus_pneumoniae": [
+          523,
+          498,
+          524
+        ],
+        "streptococcus_pyogenes": [
+          449,
+          425,
+          450
+        ],
+        "streptococcus_thermophilus": [
+          352,
+          326,
+          353
+        ],
+        "thermotoga_maritima_msb8": [
+          561,
+          484,
+          562
+        ],
+        "thermotoga_neapolitana_dsm_4359": [
+          193,
+          179,
+          193
+        ],
+        "thermotoga_petrophila_rku_1": [
+          289,
+          266,
+          289
+        ],
+        "thermus_aquaticus_y51mc23": [
+          30,
+          29,
+          30
+        ],
+        "thermus_thermophilus_hb8": [
+          477,
+          439,
+          478
+        ],
+        "treponema_denticola_atcc_35405": [
+          254,
+          233,
+          258
+        ],
+        "treponema_pallidum_pallidum_nichols": [
+          513,
+          375,
+          551
+        ],
+        "trichodesmium_erythraeum_ims101": [
+          345,
+          328,
+          345
+        ],
+        "trichormus_variabilis_0441": [
+          461,
+          432,
+          465
+        ],
+        "tropheryma_whipplei_tw08_27": [
+          213,
+          163,
+          214
+        ],
+        "vibrio_alginolyticus": [
+          30,
+          28,
+          30
+        ],
+        "vibrio_anguillarum": [
+          22,
+          22,
+          22
+        ],
+        "vibrio_cholerae": [
+          882,
+          788,
+          884
+        ],
+        "vibrio_parahaemolyticus_rimd_2210633": [
+          796,
+          746,
+          797
+        ],
+        "wolbachia_endosymbiont_of_culex": [
+          159,
+          143,
+          160
+        ],
+        "wolbachia_endosymbiont_of_drosophila": [
+          208,
+          183,
+          209
+        ],
+        "wolbachia_endosymbiont_strain_trs": [
+          193,
+          174,
+          194
+        ],
+        "xanthobacter_versatilis": [
+          218,
+          206,
+          218
+        ],
+        "yersinia_enterocolitica_palearctica_y11": [
+          624,
+          575,
+          626
+        ],
+        "yersinia_pestis_co92": [
+          1024,
+          930,
+          1029
+        ]
+      }
+    },
+    "Prodigal meta": {
+      "method": "Prodigal meta",
+      "start_F1_micro": 0.9076,
+      "start_F1_macro": 0.9128,
+      "start_acc_micro": 0.9113,
+      "exact_recall_micro": 0.9038,
+      "detection_recall_micro": 0.9918,
+      "n_verified": 50183,
+      "n_detected": 49771,
+      "n_exact": 45357,
+      "n_genomes": 100,
+      "subset": false,
+      "per_genome": {
+        "agrobacterium_fabrum_c58": [
+          676,
+          584,
+          679
+        ],
+        "aliivibrio_fischeri_es114": [
+          584,
+          514,
+          585
+        ],
+        "aliivibrio_salmonicida_lfi1238": [
+          423,
+          354,
+          424
+        ],
+        "allorhizobium_ampelinum_s4": [
+          283,
+          266,
+          283
+        ],
+        "azotobacter_vinelandii": [
+          441,
+          418,
+          441
+        ],
+        "burkholderia_ambifaria_ammd": [
+          411,
+          402,
+          411
+        ],
+        "burkholderia_lata": [
+          475,
+          440,
+          475
+        ],
+        "burkholderia_thailandensis_e264": [
+          432,
+          394,
+          434
+        ],
+        "campylobacter_hominis_atcc_baa": [
+          230,
+          222,
+          230
+        ],
+        "campylobacter_jejuni_jejuni_nctc": [
+          478,
+          459,
+          479
+        ],
+        "caulobacter_vibrioides_na1000": [
+          592,
+          506,
+          594
+        ],
+        "chlamydia_caviae_gpic": [
+          267,
+          256,
+          268
+        ],
+        "chlamydia_felis_fe_c": [
+          223,
+          215,
+          224
+        ],
+        "chlamydia_muridarum_nigg": [
+          406,
+          362,
+          406
+        ],
+        "chlamydia_pneumoniae_tw_183": [
+          421,
+          392,
+          422
+        ],
+        "chlamydia_trachomatis_d_uw": [
+          413,
+          372,
+          413
+        ],
+        "clostridioides_difficile": [
+          317,
+          287,
+          317
+        ],
+        "colwellia_psychrerythraea_34h": [
+          438,
+          370,
+          440
+        ],
+        "coxiella_burnetii_rsa_493": [
+          399,
+          355,
+          400
+        ],
+        "deinococcus_deserti_vcd115": [
+          168,
+          147,
+          168
+        ],
+        "deinococcus_geothermalis_dsm_11300": [
+          260,
+          235,
+          261
+        ],
+        "deinococcus_radiodurans_r1_atcc": [
+          506,
+          421,
+          508
+        ],
+        "desulfatibacillum_aliphaticivorans": [
+          173,
+          160,
+          177
+        ],
+        "dichelobacter_nodosus_vcs1703a": [
+          243,
+          226,
+          243
+        ],
+        "escherichia_coli_k_12": [
+          4140,
+          3911,
+          4243
+        ],
+        "escherichia_coli_o157_h7": [
+          3381,
+          3189,
+          3427
+        ],
+        "formosa_agariphila_kmm_3901": [
+          39,
+          31,
+          39
+        ],
+        "gloeothece_citriformis_pcc_7424": [
+          269,
+          264,
+          271
+        ],
+        "haemophilus_influenzae": [
+          1106,
+          1034,
+          1108
+        ],
+        "halothermothrix_orenii_h_168": [
+          178,
+          174,
+          179
+        ],
+        "helicobacter_acinonychis_sheeba": [
+          260,
+          235,
+          260
+        ],
+        "helicobacter_hepaticus_atcc_51449": [
+          319,
+          301,
+          320
+        ],
+        "helicobacter_pylori": [
+          259,
+          247,
+          261
+        ],
+        "histophilus_somni_2336": [
+          422,
+          402,
+          422
+        ],
+        "legionella_pneumophila": [
+          428,
+          384,
+          430
+        ],
+        "leptolyngbya_boryana_iam_m": [
+          21,
+          21,
+          21
+        ],
+        "leptothrix_cholodnii_6": [
+          260,
+          250,
+          260
+        ],
+        "listeria_monocytogenes_egd_e": [
+          633,
+          580,
+          634
+        ],
+        "magnetococcus_marinus_mc_1": [
+          273,
+          241,
+          275
+        ],
+        "martinezella_rhizogenes": [
+          294,
+          279,
+          295
+        ],
+        "methylococcus_capsulatus_bath": [
+          456,
+          413,
+          458
+        ],
+        "mycobacterium_avium_hominissuis": [
+          438,
+          369,
+          439
+        ],
+        "mycobacterium_tuberculosis_h37rv": [
+          2256,
+          1737,
+          2321
+        ],
+        "neisseria_gonorrhoeae": [
+          470,
+          436,
+          473
+        ],
+        "neisseria_meningitidis": [
+          544,
+          502,
+          549
+        ],
+        "nitratidesulfovibrio_vulgaris_dp4": [
+          377,
+          337,
+          379
+        ],
+        "nostoc_punctiforme_pcc_73102": [
+          321,
+          309,
+          327
+        ],
+        "oleidesulfovibrio_alaskensis_g20": [
+          304,
+          285,
+          305
+        ],
+        "pediococcus_pentosaceus_atcc_25745": [
+          270,
+          258,
+          272
+        ],
+        "prochlorococcus_marinus_mit_9515": [
+          295,
+          283,
+          306
+        ],
+        "proteus_mirabilis_hi4320": [
+          513,
+          478,
+          514
+        ],
+        "pseudomonas_aeruginosa_pao1": [
+          1517,
+          1416,
+          1521
+        ],
+        "pseudomonas_entomophila_l48": [
+          497,
+          472,
+          503
+        ],
+        "pseudomonas_fluorescens": [
+          222,
+          210,
+          223
+        ],
+        "pseudomonas_protegens_cha0": [
+          541,
+          509,
+          550
+        ],
+        "pseudomonas_putida_nbrc_14164": [
+          417,
+          388,
+          418
+        ],
+        "pseudomonas_syringae_tomato_dc3000": [
+          681,
+          622,
+          682
+        ],
+        "rhodobacter_capsulatus_sb_1003": [
+          246,
+          231,
+          247
+        ],
+        "rhodopseudomonas_palustris": [
+          477,
+          432,
+          477
+        ],
+        "rickettsia_akari_hartford": [
+          237,
+          227,
+          238
+        ],
+        "rickettsia_bellii_rml369_c": [
+          438,
+          405,
+          438
+        ],
+        "rickettsia_conorii_malish_7": [
+          490,
+          441,
+          493
+        ],
+        "rickettsia_rickettsii_sheila_smith": [
+          244,
+          233,
+          244
+        ],
+        "rickettsia_typhi_wilmington": [
+          404,
+          376,
+          404
+        ],
+        "roseiflexus_castenholzii_dsm_13941": [
+          212,
+          194,
+          212
+        ],
+        "rubrobacter_xylanophilus_dsm_9941": [
+          26,
+          24,
+          26
+        ],
+        "salmonella_enterica_enterica_typhimurium": [
+          1842,
+          1716,
+          1852
+        ],
+        "sinorhizobium_meliloti": [
+          803,
+          735,
+          807
+        ],
+        "sorangium_cellulosum_so_ce56": [
+          211,
+          190,
+          213
+        ],
+        "staphylococcus_aureus_aureus_nctc": [
+          1011,
+          905,
+          1011
+        ],
+        "staphylococcus_epidermidis": [
+          754,
+          676,
+          756
+        ],
+        "staphylococcus_haemolyticus": [
+          580,
+          545,
+          581
+        ],
+        "staphylococcus_saprophyticus_saprophyticus_atcc": [
+          598,
+          554,
+          599
+        ],
+        "staphylococcus_xylosus": [
+          27,
+          25,
+          28
+        ],
+        "strawberry_lethal_yellows_phytoplasma": [
+          81,
+          74,
+          82
+        ],
+        "streptococcus_agalactiae": [
+          384,
+          350,
+          386
+        ],
+        "streptococcus_gordonii": [
+          241,
+          238,
+          241
+        ],
+        "streptococcus_pneumoniae": [
+          523,
+          491,
+          524
+        ],
+        "streptococcus_pyogenes": [
+          449,
+          416,
+          450
+        ],
+        "streptococcus_thermophilus": [
+          352,
+          327,
+          353
+        ],
+        "thermotoga_maritima_msb8": [
+          560,
+          453,
+          562
+        ],
+        "thermotoga_neapolitana_dsm_4359": [
+          193,
+          174,
+          193
+        ],
+        "thermotoga_petrophila_rku_1": [
+          286,
+          254,
+          289
+        ],
+        "thermus_aquaticus_y51mc23": [
+          30,
+          27,
+          30
+        ],
+        "thermus_thermophilus_hb8": [
+          477,
+          430,
+          478
+        ],
+        "treponema_denticola_atcc_35405": [
+          256,
+          233,
+          258
+        ],
+        "treponema_pallidum_pallidum_nichols": [
+          513,
+          376,
+          551
+        ],
+        "trichodesmium_erythraeum_ims101": [
+          337,
+          305,
+          345
+        ],
+        "trichormus_variabilis_0441": [
+          460,
+          431,
+          465
+        ],
+        "tropheryma_whipplei_tw08_27": [
+          213,
+          163,
+          214
+        ],
+        "vibrio_alginolyticus": [
+          30,
+          28,
+          30
+        ],
+        "vibrio_anguillarum": [
+          22,
+          22,
+          22
+        ],
+        "vibrio_cholerae": [
+          883,
+          783,
+          884
+        ],
+        "vibrio_parahaemolyticus_rimd_2210633": [
+          795,
+          744,
+          797
+        ],
+        "wolbachia_endosymbiont_of_culex": [
+          159,
+          146,
+          160
+        ],
+        "wolbachia_endosymbiont_of_drosophila": [
+          207,
+          183,
+          209
+        ],
+        "wolbachia_endosymbiont_strain_trs": [
+          192,
+          173,
+          194
+        ],
+        "xanthobacter_versatilis": [
+          218,
+          204,
+          218
+        ],
+        "yersinia_enterocolitica_palearctica_y11": [
+          624,
+          578,
+          626
+        ],
+        "yersinia_pestis_co92": [
+          1026,
+          921,
+          1029
+        ]
+      }
+    },
+    "MetaGeneMark2": {
+      "method": "MetaGeneMark2",
+      "start_F1_micro": 0.9004,
+      "start_F1_macro": 0.901,
+      "start_acc_micro": 0.906,
+      "exact_recall_micro": 0.8949,
+      "detection_recall_micro": 0.9877,
+      "n_verified": 50183,
+      "n_detected": 49567,
+      "n_exact": 44908,
+      "n_genomes": 100,
+      "subset": false,
+      "per_genome": {
+        "agrobacterium_fabrum_c58": [
+          675,
+          573,
+          679
+        ],
+        "aliivibrio_fischeri_es114": [
+          582,
+          537,
+          585
+        ],
+        "aliivibrio_salmonicida_lfi1238": [
+          422,
+          391,
+          424
+        ],
+        "allorhizobium_ampelinum_s4": [
+          283,
+          265,
+          283
+        ],
+        "azotobacter_vinelandii": [
+          441,
+          423,
+          441
+        ],
+        "burkholderia_ambifaria_ammd": [
+          411,
+          375,
+          411
+        ],
+        "burkholderia_lata": [
+          475,
+          433,
+          475
+        ],
+        "burkholderia_thailandensis_e264": [
+          432,
+          384,
+          434
+        ],
+        "campylobacter_hominis_atcc_baa": [
+          229,
+          209,
+          230
+        ],
+        "campylobacter_jejuni_jejuni_nctc": [
+          478,
+          458,
+          479
+        ],
+        "caulobacter_vibrioides_na1000": [
+          589,
+          503,
+          594
+        ],
+        "chlamydia_caviae_gpic": [
+          266,
+          245,
+          268
+        ],
+        "chlamydia_felis_fe_c": [
+          222,
+          205,
+          224
+        ],
+        "chlamydia_muridarum_nigg": [
+          402,
+          348,
+          406
+        ],
+        "chlamydia_pneumoniae_tw_183": [
+          413,
+          371,
+          422
+        ],
+        "chlamydia_trachomatis_d_uw": [
+          406,
+          347,
+          413
+        ],
+        "clostridioides_difficile": [
+          316,
+          289,
+          317
+        ],
+        "colwellia_psychrerythraea_34h": [
+          438,
+          391,
+          440
+        ],
+        "coxiella_burnetii_rsa_493": [
+          394,
+          348,
+          400
+        ],
+        "deinococcus_deserti_vcd115": [
+          167,
+          158,
+          168
+        ],
+        "deinococcus_geothermalis_dsm_11300": [
+          261,
+          238,
+          261
+        ],
+        "deinococcus_radiodurans_r1_atcc": [
+          505,
+          417,
+          508
+        ],
+        "desulfatibacillum_aliphaticivorans": [
+          173,
+          162,
+          177
+        ],
+        "dichelobacter_nodosus_vcs1703a": [
+          243,
+          225,
+          243
+        ],
+        "escherichia_coli_k_12": [
+          4120,
+          3843,
+          4243
+        ],
+        "escherichia_coli_o157_h7": [
+          3369,
+          3159,
+          3427
+        ],
+        "formosa_agariphila_kmm_3901": [
+          39,
+          30,
+          39
+        ],
+        "gloeothece_citriformis_pcc_7424": [
+          260,
+          241,
+          271
+        ],
+        "haemophilus_influenzae": [
+          1100,
+          1006,
+          1108
+        ],
+        "halothermothrix_orenii_h_168": [
+          176,
+          164,
+          179
+        ],
+        "helicobacter_acinonychis_sheeba": [
+          258,
+          244,
+          260
+        ],
+        "helicobacter_hepaticus_atcc_51449": [
+          319,
+          295,
+          320
+        ],
+        "helicobacter_pylori": [
+          258,
+          242,
+          261
+        ],
+        "histophilus_somni_2336": [
+          421,
+          395,
+          422
+        ],
+        "legionella_pneumophila": [
+          426,
+          376,
+          430
+        ],
+        "leptolyngbya_boryana_iam_m": [
+          20,
+          18,
+          21
+        ],
+        "leptothrix_cholodnii_6": [
+          260,
+          248,
+          260
+        ],
+        "listeria_monocytogenes_egd_e": [
+          633,
+          580,
+          634
+        ],
+        "magnetococcus_marinus_mc_1": [
+          272,
+          243,
+          275
+        ],
+        "martinezella_rhizogenes": [
+          294,
+          279,
+          295
+        ],
+        "methylococcus_capsulatus_bath": [
+          453,
+          418,
+          458
+        ],
+        "mycobacterium_avium_hominissuis": [
+          438,
+          380,
+          439
+        ],
+        "mycobacterium_tuberculosis_h37rv": [
+          2267,
+          1742,
+          2321
+        ],
+        "neisseria_gonorrhoeae": [
+          471,
+          394,
+          473
+        ],
+        "neisseria_meningitidis": [
+          547,
+          472,
+          549
+        ],
+        "nitratidesulfovibrio_vulgaris_dp4": [
+          376,
+          346,
+          379
+        ],
+        "nostoc_punctiforme_pcc_73102": [
+          313,
+          279,
+          327
+        ],
+        "oleidesulfovibrio_alaskensis_g20": [
+          304,
+          288,
+          305
+        ],
+        "pediococcus_pentosaceus_atcc_25745": [
+          268,
+          261,
+          272
+        ],
+        "prochlorococcus_marinus_mit_9515": [
+          293,
+          271,
+          306
+        ],
+        "proteus_mirabilis_hi4320": [
+          512,
+          478,
+          514
+        ],
+        "pseudomonas_aeruginosa_pao1": [
+          1521,
+          1411,
+          1521
+        ],
+        "pseudomonas_entomophila_l48": [
+          501,
+          481,
+          503
+        ],
+        "pseudomonas_fluorescens": [
+          221,
+          211,
+          223
+        ],
+        "pseudomonas_protegens_cha0": [
+          548,
+          524,
+          550
+        ],
+        "pseudomonas_putida_nbrc_14164": [
+          417,
+          392,
+          418
+        ],
+        "pseudomonas_syringae_tomato_dc3000": [
+          680,
+          633,
+          682
+        ],
+        "rhodobacter_capsulatus_sb_1003": [
+          246,
+          226,
+          247
+        ],
+        "rhodopseudomonas_palustris": [
+          477,
+          432,
+          477
+        ],
+        "rickettsia_akari_hartford": [
+          234,
+          219,
+          238
+        ],
+        "rickettsia_bellii_rml369_c": [
+          434,
+          398,
+          438
+        ],
+        "rickettsia_conorii_malish_7": [
+          480,
+          438,
+          493
+        ],
+        "rickettsia_rickettsii_sheila_smith": [
+          243,
+          228,
+          244
+        ],
+        "rickettsia_typhi_wilmington": [
+          403,
+          375,
+          404
+        ],
+        "roseiflexus_castenholzii_dsm_13941": [
+          211,
+          196,
+          212
+        ],
+        "rubrobacter_xylanophilus_dsm_9941": [
+          25,
+          23,
+          26
+        ],
+        "salmonella_enterica_enterica_typhimurium": [
+          1840,
+          1702,
+          1852
+        ],
+        "sinorhizobium_meliloti": [
+          800,
+          722,
+          807
+        ],
+        "sorangium_cellulosum_so_ce56": [
+          212,
+          186,
+          213
+        ],
+        "staphylococcus_aureus_aureus_nctc": [
+          1009,
+          951,
+          1011
+        ],
+        "staphylococcus_epidermidis": [
+          754,
+          716,
+          756
+        ],
+        "staphylococcus_haemolyticus": [
+          580,
+          564,
+          581
+        ],
+        "staphylococcus_saprophyticus_saprophyticus_atcc": [
+          598,
+          584,
+          599
+        ],
+        "staphylococcus_xylosus": [
+          27,
+          27,
+          28
+        ],
+        "strawberry_lethal_yellows_phytoplasma": [
+          80,
+          72,
+          82
+        ],
+        "streptococcus_agalactiae": [
+          383,
+          355,
+          386
+        ],
+        "streptococcus_gordonii": [
+          241,
+          229,
+          241
+        ],
+        "streptococcus_pneumoniae": [
+          520,
+          487,
+          524
+        ],
+        "streptococcus_pyogenes": [
+          448,
+          415,
+          450
+        ],
+        "streptococcus_thermophilus": [
+          349,
+          321,
+          353
+        ],
+        "thermotoga_maritima_msb8": [
+          557,
+          474,
+          562
+        ],
+        "thermotoga_neapolitana_dsm_4359": [
+          193,
+          178,
+          193
+        ],
+        "thermotoga_petrophila_rku_1": [
+          286,
+          268,
+          289
+        ],
+        "thermus_aquaticus_y51mc23": [
+          28,
+          22,
+          30
+        ],
+        "thermus_thermophilus_hb8": [
+          475,
+          377,
+          478
+        ],
+        "treponema_denticola_atcc_35405": [
+          253,
+          233,
+          258
+        ],
+        "treponema_pallidum_pallidum_nichols": [
+          473,
+          308,
+          551
+        ],
+        "trichodesmium_erythraeum_ims101": [
+          334,
+          313,
+          345
+        ],
+        "trichormus_variabilis_0441": [
+          455,
+          407,
+          465
+        ],
+        "tropheryma_whipplei_tw08_27": [
+          201,
+          132,
+          214
+        ],
+        "vibrio_alginolyticus": [
+          30,
+          26,
+          30
+        ],
+        "vibrio_anguillarum": [
+          22,
+          21,
+          22
+        ],
+        "vibrio_cholerae": [
+          878,
+          776,
+          884
+        ],
+        "vibrio_parahaemolyticus_rimd_2210633": [
+          794,
+          731,
+          797
+        ],
+        "wolbachia_endosymbiont_of_culex": [
+          158,
+          145,
+          160
+        ],
+        "wolbachia_endosymbiont_of_drosophila": [
+          206,
+          176,
+          209
+        ],
+        "wolbachia_endosymbiont_strain_trs": [
+          191,
+          170,
+          194
+        ],
+        "xanthobacter_versatilis": [
+          218,
+          197,
+          218
+        ],
+        "yersinia_enterocolitica_palearctica_y11": [
+          622,
+          555,
+          626
+        ],
+        "yersinia_pestis_co92": [
+          1021,
+          894,
+          1029
+        ]
+      }
+    },
+    "GeneLM": {
+      "method": "GeneLM",
+      "start_F1_micro": 0.8982,
+      "start_F1_macro": 0.8976,
+      "start_acc_micro": 0.9047,
+      "exact_recall_micro": 0.8919,
+      "detection_recall_micro": 0.9859,
+      "n_verified": 50183,
+      "n_detected": 49473,
+      "n_exact": 44757,
+      "n_genomes": 100,
+      "subset": false,
+      "per_genome": {
+        "agrobacterium_fabrum_c58": [
+          676,
+          582,
+          679
+        ],
+        "aliivibrio_fischeri_es114": [
+          581,
+          554,
+          585
+        ],
+        "aliivibrio_salmonicida_lfi1238": [
+          420,
+          393,
+          424
+        ],
+        "allorhizobium_ampelinum_s4": [
+          283,
+          262,
+          283
+        ],
+        "azotobacter_vinelandii": [
+          439,
+          422,
+          441
+        ],
+        "burkholderia_ambifaria_ammd": [
+          411,
+          395,
+          411
+        ],
+        "burkholderia_lata": [
+          475,
+          448,
+          475
+        ],
+        "burkholderia_thailandensis_e264": [
+          432,
+          391,
+          434
+        ],
+        "campylobacter_hominis_atcc_baa": [
+          228,
+          214,
+          230
+        ],
+        "campylobacter_jejuni_jejuni_nctc": [
+          471,
+          437,
+          479
+        ],
+        "caulobacter_vibrioides_na1000": [
+          585,
+          500,
+          594
+        ],
+        "chlamydia_caviae_gpic": [
+          265,
+          233,
+          268
+        ],
+        "chlamydia_felis_fe_c": [
+          222,
+          189,
+          224
+        ],
+        "chlamydia_muridarum_nigg": [
+          399,
+          319,
+          406
+        ],
+        "chlamydia_pneumoniae_tw_183": [
+          413,
+          339,
+          422
+        ],
+        "chlamydia_trachomatis_d_uw": [
+          405,
+          333,
+          413
+        ],
+        "clostridioides_difficile": [
+          314,
+          298,
+          317
+        ],
+        "colwellia_psychrerythraea_34h": [
+          439,
+          398,
+          440
+        ],
+        "coxiella_burnetii_rsa_493": [
+          397,
+          345,
+          400
+        ],
+        "deinococcus_deserti_vcd115": [
+          168,
+          157,
+          168
+        ],
+        "deinococcus_geothermalis_dsm_11300": [
+          258,
+          237,
+          261
+        ],
+        "deinococcus_radiodurans_r1_atcc": [
+          502,
+          414,
+          508
+        ],
+        "desulfatibacillum_aliphaticivorans": [
+          170,
+          156,
+          177
+        ],
+        "dichelobacter_nodosus_vcs1703a": [
+          242,
+          225,
+          243
+        ],
+        "escherichia_coli_k_12": [
+          4101,
+          3820,
+          4243
+        ],
+        "escherichia_coli_o157_h7": [
+          3368,
+          3170,
+          3427
+        ],
+        "formosa_agariphila_kmm_3901": [
+          39,
+          30,
+          39
+        ],
+        "gloeothece_citriformis_pcc_7424": [
+          260,
+          234,
+          271
+        ],
+        "haemophilus_influenzae": [
+          1101,
+          1008,
+          1108
+        ],
+        "halothermothrix_orenii_h_168": [
+          179,
+          173,
+          179
+        ],
+        "helicobacter_acinonychis_sheeba": [
+          259,
+          239,
+          260
+        ],
+        "helicobacter_hepaticus_atcc_51449": [
+          320,
+          289,
+          320
+        ],
+        "helicobacter_pylori": [
+          260,
+          240,
+          261
+        ],
+        "histophilus_somni_2336": [
+          421,
+          395,
+          422
+        ],
+        "legionella_pneumophila": [
+          422,
+          363,
+          430
+        ],
+        "leptolyngbya_boryana_iam_m": [
+          21,
+          20,
+          21
+        ],
+        "leptothrix_cholodnii_6": [
+          255,
+          243,
+          260
+        ],
+        "listeria_monocytogenes_egd_e": [
+          633,
+          600,
+          634
+        ],
+        "magnetococcus_marinus_mc_1": [
+          274,
+          236,
+          275
+        ],
+        "martinezella_rhizogenes": [
+          293,
+          272,
+          295
+        ],
+        "methylococcus_capsulatus_bath": [
+          450,
+          391,
+          458
+        ],
+        "mycobacterium_avium_hominissuis": [
+          436,
+          382,
+          439
+        ],
+        "mycobacterium_tuberculosis_h37rv": [
+          2244,
+          1699,
+          2321
+        ],
+        "neisseria_gonorrhoeae": [
+          473,
+          434,
+          473
+        ],
+        "neisseria_meningitidis": [
+          548,
+          502,
+          549
+        ],
+        "nitratidesulfovibrio_vulgaris_dp4": [
+          378,
+          343,
+          379
+        ],
+        "nostoc_punctiforme_pcc_73102": [
+          316,
+          284,
+          327
+        ],
+        "oleidesulfovibrio_alaskensis_g20": [
+          303,
+          275,
+          305
+        ],
+        "pediococcus_pentosaceus_atcc_25745": [
+          270,
+          265,
+          272
+        ],
+        "prochlorococcus_marinus_mit_9515": [
+          284,
+          238,
+          306
+        ],
+        "proteus_mirabilis_hi4320": [
+          511,
+          485,
+          514
+        ],
+        "pseudomonas_aeruginosa_pao1": [
+          1515,
+          1415,
+          1521
+        ],
+        "pseudomonas_entomophila_l48": [
+          502,
+          490,
+          503
+        ],
+        "pseudomonas_fluorescens": [
+          223,
+          215,
+          223
+        ],
+        "pseudomonas_protegens_cha0": [
+          550,
+          531,
+          550
+        ],
+        "pseudomonas_putida_nbrc_14164": [
+          416,
+          396,
+          418
+        ],
+        "pseudomonas_syringae_tomato_dc3000": [
+          679,
+          641,
+          682
+        ],
+        "rhodobacter_capsulatus_sb_1003": [
+          245,
+          232,
+          247
+        ],
+        "rhodopseudomonas_palustris": [
+          472,
+          436,
+          477
+        ],
+        "rickettsia_akari_hartford": [
+          232,
+          213,
+          238
+        ],
+        "rickettsia_bellii_rml369_c": [
+          430,
+          387,
+          438
+        ],
+        "rickettsia_conorii_malish_7": [
+          462,
+          406,
+          493
+        ],
+        "rickettsia_rickettsii_sheila_smith": [
+          237,
+          222,
+          244
+        ],
+        "rickettsia_typhi_wilmington": [
+          397,
+          361,
+          404
+        ],
+        "roseiflexus_castenholzii_dsm_13941": [
+          211,
+          188,
+          212
+        ],
+        "rubrobacter_xylanophilus_dsm_9941": [
+          26,
+          25,
+          26
+        ],
+        "salmonella_enterica_enterica_typhimurium": [
+          1844,
+          1710,
+          1852
+        ],
+        "sinorhizobium_meliloti": [
+          802,
+          725,
+          807
+        ],
+        "sorangium_cellulosum_so_ce56": [
+          210,
+          187,
+          213
+        ],
+        "staphylococcus_aureus_aureus_nctc": [
+          1008,
+          956,
+          1011
+        ],
+        "staphylococcus_epidermidis": [
+          755,
+          713,
+          756
+        ],
+        "staphylococcus_haemolyticus": [
+          578,
+          566,
+          581
+        ],
+        "staphylococcus_saprophyticus_saprophyticus_atcc": [
+          598,
+          590,
+          599
+        ],
+        "staphylococcus_xylosus": [
+          28,
+          27,
+          28
+        ],
+        "strawberry_lethal_yellows_phytoplasma": [
+          80,
+          78,
+          82
+        ],
+        "streptococcus_agalactiae": [
+          382,
+          363,
+          386
+        ],
+        "streptococcus_gordonii": [
+          241,
+          236,
+          241
+        ],
+        "streptococcus_pneumoniae": [
+          522,
+          492,
+          524
+        ],
+        "streptococcus_pyogenes": [
+          445,
+          415,
+          450
+        ],
+        "streptococcus_thermophilus": [
+          351,
+          326,
+          353
+        ],
+        "thermotoga_maritima_msb8": [
+          559,
+          428,
+          562
+        ],
+        "thermotoga_neapolitana_dsm_4359": [
+          192,
+          158,
+          193
+        ],
+        "thermotoga_petrophila_rku_1": [
+          288,
+          242,
+          289
+        ],
+        "thermus_aquaticus_y51mc23": [
+          30,
+          26,
+          30
+        ],
+        "thermus_thermophilus_hb8": [
+          476,
+          431,
+          478
+        ],
+        "treponema_denticola_atcc_35405": [
+          258,
+          233,
+          258
+        ],
+        "treponema_pallidum_pallidum_nichols": [
+          483,
+          300,
+          551
+        ],
+        "trichodesmium_erythraeum_ims101": [
+          330,
+          298,
+          345
+        ],
+        "trichormus_variabilis_0441": [
+          448,
+          391,
+          465
+        ],
+        "tropheryma_whipplei_tw08_27": [
+          197,
+          119,
+          214
+        ],
+        "vibrio_alginolyticus": [
+          30,
+          28,
+          30
+        ],
+        "vibrio_anguillarum": [
+          22,
+          19,
+          22
+        ],
+        "vibrio_cholerae": [
+          882,
+          771,
+          884
+        ],
+        "vibrio_parahaemolyticus_rimd_2210633": [
+          796,
+          730,
+          797
+        ],
+        "wolbachia_endosymbiont_of_culex": [
+          160,
+          141,
+          160
+        ],
+        "wolbachia_endosymbiont_of_drosophila": [
+          209,
+          176,
+          209
+        ],
+        "wolbachia_endosymbiont_strain_trs": [
+          191,
+          156,
+          194
+        ],
+        "xanthobacter_versatilis": [
+          218,
+          206,
+          218
+        ],
+        "yersinia_enterocolitica_palearctica_y11": [
+          624,
+          568,
+          626
+        ],
+        "yersinia_pestis_co92": [
+          1025,
+          923,
+          1029
+        ]
+      }
+    },
+    "FragGeneScan": {
+      "method": "FragGeneScan",
+      "start_F1_micro": 0.8411,
+      "start_F1_macro": 0.848,
+      "start_acc_micro": 0.8517,
+      "exact_recall_micro": 0.8307,
+      "detection_recall_micro": 0.9753,
+      "n_verified": 50183,
+      "n_detected": 48945,
+      "n_exact": 41688,
+      "n_genomes": 100,
+      "subset": false,
+      "per_genome": {
+        "agrobacterium_fabrum_c58": [
+          671,
+          554,
+          679
+        ],
+        "aliivibrio_fischeri_es114": [
+          580,
+          524,
+          585
+        ],
+        "aliivibrio_salmonicida_lfi1238": [
+          423,
+          368,
+          424
+        ],
+        "allorhizobium_ampelinum_s4": [
+          280,
+          236,
+          283
+        ],
+        "azotobacter_vinelandii": [
+          437,
+          383,
+          441
+        ],
+        "burkholderia_ambifaria_ammd": [
+          409,
+          342,
+          411
+        ],
+        "burkholderia_lata": [
+          473,
+          393,
+          475
+        ],
+        "burkholderia_thailandensis_e264": [
+          431,
+          346,
+          434
+        ],
+        "campylobacter_hominis_atcc_baa": [
+          226,
+          211,
+          230
+        ],
+        "campylobacter_jejuni_jejuni_nctc": [
+          459,
+          413,
+          479
+        ],
+        "caulobacter_vibrioides_na1000": [
+          576,
+          457,
+          594
+        ],
+        "chlamydia_caviae_gpic": [
+          254,
+          235,
+          268
+        ],
+        "chlamydia_felis_fe_c": [
+          212,
+          195,
+          224
+        ],
+        "chlamydia_muridarum_nigg": [
+          396,
+          340,
+          406
+        ],
+        "chlamydia_pneumoniae_tw_183": [
+          401,
+          356,
+          422
+        ],
+        "chlamydia_trachomatis_d_uw": [
+          401,
+          344,
+          413
+        ],
+        "clostridioides_difficile": [
+          313,
+          257,
+          317
+        ],
+        "colwellia_psychrerythraea_34h": [
+          437,
+          378,
+          440
+        ],
+        "coxiella_burnetii_rsa_493": [
+          390,
+          329,
+          400
+        ],
+        "deinococcus_deserti_vcd115": [
+          164,
+          132,
+          168
+        ],
+        "deinococcus_geothermalis_dsm_11300": [
+          257,
+          216,
+          261
+        ],
+        "deinococcus_radiodurans_r1_atcc": [
+          499,
+          382,
+          508
+        ],
+        "desulfatibacillum_aliphaticivorans": [
+          172,
+          157,
+          177
+        ],
+        "dichelobacter_nodosus_vcs1703a": [
+          238,
+          218,
+          243
+        ],
+        "escherichia_coli_k_12": [
+          4046,
+          3505,
+          4243
+        ],
+        "escherichia_coli_o157_h7": [
+          3302,
+          2833,
+          3427
+        ],
+        "formosa_agariphila_kmm_3901": [
+          39,
+          32,
+          39
+        ],
+        "gloeothece_citriformis_pcc_7424": [
+          259,
+          239,
+          271
+        ],
+        "haemophilus_influenzae": [
+          1097,
+          961,
+          1108
+        ],
+        "halothermothrix_orenii_h_168": [
+          176,
+          145,
+          179
+        ],
+        "helicobacter_acinonychis_sheeba": [
+          257,
+          235,
+          260
+        ],
+        "helicobacter_hepaticus_atcc_51449": [
+          318,
+          280,
+          320
+        ],
+        "helicobacter_pylori": [
+          255,
+          223,
+          261
+        ],
+        "histophilus_somni_2336": [
+          419,
+          381,
+          422
+        ],
+        "legionella_pneumophila": [
+          427,
+          377,
+          430
+        ],
+        "leptolyngbya_boryana_iam_m": [
+          21,
+          20,
+          21
+        ],
+        "leptothrix_cholodnii_6": [
+          259,
+          222,
+          260
+        ],
+        "listeria_monocytogenes_egd_e": [
+          630,
+          521,
+          634
+        ],
+        "magnetococcus_marinus_mc_1": [
+          271,
+          229,
+          275
+        ],
+        "martinezella_rhizogenes": [
+          289,
+          263,
+          295
+        ],
+        "methylococcus_capsulatus_bath": [
+          449,
+          351,
+          458
+        ],
+        "mycobacterium_avium_hominissuis": [
+          427,
+          318,
+          439
+        ],
+        "mycobacterium_tuberculosis_h37rv": [
+          2182,
+          1518,
+          2321
+        ],
+        "neisseria_gonorrhoeae": [
+          470,
+          383,
+          473
+        ],
+        "neisseria_meningitidis": [
+          547,
+          454,
+          549
+        ],
+        "nitratidesulfovibrio_vulgaris_dp4": [
+          375,
+          308,
+          379
+        ],
+        "nostoc_punctiforme_pcc_73102": [
+          316,
+          289,
+          327
+        ],
+        "oleidesulfovibrio_alaskensis_g20": [
+          301,
+          267,
+          305
+        ],
+        "pediococcus_pentosaceus_atcc_25745": [
+          270,
+          224,
+          272
+        ],
+        "prochlorococcus_marinus_mit_9515": [
+          281,
+          261,
+          306
+        ],
+        "proteus_mirabilis_hi4320": [
+          511,
+          446,
+          514
+        ],
+        "pseudomonas_aeruginosa_pao1": [
+          1492,
+          1266,
+          1521
+        ],
+        "pseudomonas_entomophila_l48": [
+          499,
+          431,
+          503
+        ],
+        "pseudomonas_fluorescens": [
+          218,
+          206,
+          223
+        ],
+        "pseudomonas_protegens_cha0": [
+          539,
+          465,
+          550
+        ],
+        "pseudomonas_putida_nbrc_14164": [
+          415,
+          368,
+          418
+        ],
+        "pseudomonas_syringae_tomato_dc3000": [
+          675,
+          581,
+          682
+        ],
+        "rhodobacter_capsulatus_sb_1003": [
+          242,
+          204,
+          247
+        ],
+        "rhodopseudomonas_palustris": [
+          473,
+          393,
+          477
+        ],
+        "rickettsia_akari_hartford": [
+          235,
+          223,
+          238
+        ],
+        "rickettsia_bellii_rml369_c": [
+          429,
+          390,
+          438
+        ],
+        "rickettsia_conorii_malish_7": [
+          479,
+          437,
+          493
+        ],
+        "rickettsia_rickettsii_sheila_smith": [
+          241,
+          229,
+          244
+        ],
+        "rickettsia_typhi_wilmington": [
+          401,
+          363,
+          404
+        ],
+        "roseiflexus_castenholzii_dsm_13941": [
+          211,
+          185,
+          212
+        ],
+        "rubrobacter_xylanophilus_dsm_9941": [
+          24,
+          15,
+          26
+        ],
+        "salmonella_enterica_enterica_typhimurium": [
+          1806,
+          1551,
+          1852
+        ],
+        "sinorhizobium_meliloti": [
+          798,
+          671,
+          807
+        ],
+        "sorangium_cellulosum_so_ce56": [
+          210,
+          164,
+          213
+        ],
+        "staphylococcus_aureus_aureus_nctc": [
+          1002,
+          857,
+          1011
+        ],
+        "staphylococcus_epidermidis": [
+          748,
+          640,
+          756
+        ],
+        "staphylococcus_haemolyticus": [
+          573,
+          506,
+          581
+        ],
+        "staphylococcus_saprophyticus_saprophyticus_atcc": [
+          589,
+          525,
+          599
+        ],
+        "staphylococcus_xylosus": [
+          27,
+          26,
+          28
+        ],
+        "strawberry_lethal_yellows_phytoplasma": [
+          80,
+          71,
+          82
+        ],
+        "streptococcus_agalactiae": [
+          384,
+          337,
+          386
+        ],
+        "streptococcus_gordonii": [
+          240,
+          219,
+          241
+        ],
+        "streptococcus_pneumoniae": [
+          521,
+          455,
+          524
+        ],
+        "streptococcus_pyogenes": [
+          447,
+          389,
+          450
+        ],
+        "streptococcus_thermophilus": [
+          351,
+          320,
+          353
+        ],
+        "thermotoga_maritima_msb8": [
+          522,
+          413,
+          562
+        ],
+        "thermotoga_neapolitana_dsm_4359": [
+          186,
+          162,
+          193
+        ],
+        "thermotoga_petrophila_rku_1": [
+          265,
+          224,
+          289
+        ],
+        "thermus_aquaticus_y51mc23": [
+          27,
+          18,
+          30
+        ],
+        "thermus_thermophilus_hb8": [
+          453,
+          367,
+          478
+        ],
+        "treponema_denticola_atcc_35405": [
+          246,
+          213,
+          258
+        ],
+        "treponema_pallidum_pallidum_nichols": [
+          492,
+          362,
+          551
+        ],
+        "trichodesmium_erythraeum_ims101": [
+          335,
+          312,
+          345
+        ],
+        "trichormus_variabilis_0441": [
+          453,
+          401,
+          465
+        ],
+        "tropheryma_whipplei_tw08_27": [
+          204,
+          144,
+          214
+        ],
+        "vibrio_alginolyticus": [
+          30,
+          25,
+          30
+        ],
+        "vibrio_anguillarum": [
+          22,
+          17,
+          22
+        ],
+        "vibrio_cholerae": [
+          878,
+          743,
+          884
+        ],
+        "vibrio_parahaemolyticus_rimd_2210633": [
+          794,
+          707,
+          797
+        ],
+        "wolbachia_endosymbiont_of_culex": [
+          154,
+          139,
+          160
+        ],
+        "wolbachia_endosymbiont_of_drosophila": [
+          200,
+          174,
+          209
+        ],
+        "wolbachia_endosymbiont_strain_trs": [
+          187,
+          160,
+          194
+        ],
+        "xanthobacter_versatilis": [
+          216,
+          196,
+          218
+        ],
+        "yersinia_enterocolitica_palearctica_y11": [
+          621,
+          515,
+          626
+        ],
+        "yersinia_pestis_co92": [
+          1018,
+          858,
+          1029
+        ]
+      }
+    },
+    "Glimmer3": {
+      "method": "Glimmer3",
+      "start_F1_micro": 0.8644,
+      "start_F1_macro": 0.873,
+      "start_acc_micro": 0.8694,
+      "exact_recall_micro": 0.8595,
+      "detection_recall_micro": 0.9886,
+      "n_verified": 50183,
+      "n_detected": 49609,
+      "n_exact": 43130,
+      "n_genomes": 100,
+      "subset": false,
+      "per_genome": {
+        "agrobacterium_fabrum_c58": [
+          671,
+          542,
+          679
+        ],
+        "aliivibrio_fischeri_es114": [
+          585,
+          550,
+          585
+        ],
+        "aliivibrio_salmonicida_lfi1238": [
+          421,
+          368,
+          424
+        ],
+        "allorhizobium_ampelinum_s4": [
+          283,
+          234,
+          283
+        ],
+        "azotobacter_vinelandii": [
+          441,
+          413,
+          441
+        ],
+        "burkholderia_ambifaria_ammd": [
+          410,
+          348,
+          411
+        ],
+        "burkholderia_lata": [
+          475,
+          400,
+          475
+        ],
+        "burkholderia_thailandensis_e264": [
+          433,
+          342,
+          434
+        ],
+        "campylobacter_hominis_atcc_baa": [
+          230,
+          227,
+          230
+        ],
+        "campylobacter_jejuni_jejuni_nctc": [
+          479,
+          455,
+          479
+        ],
+        "caulobacter_vibrioides_na1000": [
+          589,
+          488,
+          594
+        ],
+        "chlamydia_caviae_gpic": [
+          266,
+          235,
+          268
+        ],
+        "chlamydia_felis_fe_c": [
+          220,
+          207,
+          224
+        ],
+        "chlamydia_muridarum_nigg": [
+          403,
+          341,
+          406
+        ],
+        "chlamydia_pneumoniae_tw_183": [
+          416,
+          367,
+          422
+        ],
+        "chlamydia_trachomatis_d_uw": [
+          407,
+          349,
+          413
+        ],
+        "clostridioides_difficile": [
+          317,
+          298,
+          317
+        ],
+        "colwellia_psychrerythraea_34h": [
+          440,
+          404,
+          440
+        ],
+        "coxiella_burnetii_rsa_493": [
+          396,
+          344,
+          400
+        ],
+        "deinococcus_deserti_vcd115": [
+          167,
+          143,
+          168
+        ],
+        "deinococcus_geothermalis_dsm_11300": [
+          261,
+          225,
+          261
+        ],
+        "deinococcus_radiodurans_r1_atcc": [
+          506,
+          406,
+          508
+        ],
+        "desulfatibacillum_aliphaticivorans": [
+          176,
+          151,
+          177
+        ],
+        "dichelobacter_nodosus_vcs1703a": [
+          241,
+          221,
+          243
+        ],
+        "escherichia_coli_k_12": [
+          4089,
+          3611,
+          4243
+        ],
+        "escherichia_coli_o157_h7": [
+          3372,
+          3012,
+          3427
+        ],
+        "formosa_agariphila_kmm_3901": [
+          39,
+          27,
+          39
+        ],
+        "gloeothece_citriformis_pcc_7424": [
+          267,
+          245,
+          271
+        ],
+        "haemophilus_influenzae": [
+          1105,
+          986,
+          1108
+        ],
+        "halothermothrix_orenii_h_168": [
+          178,
+          171,
+          179
+        ],
+        "helicobacter_acinonychis_sheeba": [
+          259,
+          244,
+          260
+        ],
+        "helicobacter_hepaticus_atcc_51449": [
+          320,
+          297,
+          320
+        ],
+        "helicobacter_pylori": [
+          259,
+          241,
+          261
+        ],
+        "histophilus_somni_2336": [
+          422,
+          397,
+          422
+        ],
+        "legionella_pneumophila": [
+          425,
+          366,
+          430
+        ],
+        "leptolyngbya_boryana_iam_m": [
+          21,
+          19,
+          21
+        ],
+        "leptothrix_cholodnii_6": [
+          260,
+          213,
+          260
+        ],
+        "listeria_monocytogenes_egd_e": [
+          630,
+          593,
+          634
+        ],
+        "magnetococcus_marinus_mc_1": [
+          273,
+          230,
+          275
+        ],
+        "martinezella_rhizogenes": [
+          292,
+          246,
+          295
+        ],
+        "methylococcus_capsulatus_bath": [
+          454,
+          367,
+          458
+        ],
+        "mycobacterium_avium_hominissuis": [
+          435,
+          355,
+          439
+        ],
+        "mycobacterium_tuberculosis_h37rv": [
+          2270,
+          1551,
+          2321
+        ],
+        "neisseria_gonorrhoeae": [
+          462,
+          353,
+          473
+        ],
+        "neisseria_meningitidis": [
+          535,
+          418,
+          549
+        ],
+        "nitratidesulfovibrio_vulgaris_dp4": [
+          378,
+          330,
+          379
+        ],
+        "nostoc_punctiforme_pcc_73102": [
+          320,
+          280,
+          327
+        ],
+        "oleidesulfovibrio_alaskensis_g20": [
+          301,
+          260,
+          305
+        ],
+        "pediococcus_pentosaceus_atcc_25745": [
+          269,
+          264,
+          272
+        ],
+        "prochlorococcus_marinus_mit_9515": [
+          302,
+          271,
+          306
+        ],
+        "proteus_mirabilis_hi4320": [
+          513,
+          474,
+          514
+        ],
+        "pseudomonas_aeruginosa_pao1": [
+          1512,
+          1302,
+          1521
+        ],
+        "pseudomonas_entomophila_l48": [
+          499,
+          449,
+          503
+        ],
+        "pseudomonas_fluorescens": [
+          221,
+          197,
+          223
+        ],
+        "pseudomonas_protegens_cha0": [
+          546,
+          482,
+          550
+        ],
+        "pseudomonas_putida_nbrc_14164": [
+          416,
+          367,
+          418
+        ],
+        "pseudomonas_syringae_tomato_dc3000": [
+          678,
+          598,
+          682
+        ],
+        "rhodobacter_capsulatus_sb_1003": [
+          246,
+          209,
+          247
+        ],
+        "rhodopseudomonas_palustris": [
+          477,
+          412,
+          477
+        ],
+        "rickettsia_akari_hartford": [
+          238,
+          218,
+          238
+        ],
+        "rickettsia_bellii_rml369_c": [
+          437,
+          378,
+          438
+        ],
+        "rickettsia_conorii_malish_7": [
+          489,
+          423,
+          493
+        ],
+        "rickettsia_rickettsii_sheila_smith": [
+          244,
+          223,
+          244
+        ],
+        "rickettsia_typhi_wilmington": [
+          404,
+          373,
+          404
+        ],
+        "roseiflexus_castenholzii_dsm_13941": [
+          211,
+          186,
+          212
+        ],
+        "rubrobacter_xylanophilus_dsm_9941": [
+          25,
+          23,
+          26
+        ],
+        "salmonella_enterica_enterica_typhimurium": [
+          1829,
+          1612,
+          1852
+        ],
+        "sinorhizobium_meliloti": [
+          798,
+          672,
+          807
+        ],
+        "sorangium_cellulosum_so_ce56": [
+          212,
+          176,
+          213
+        ],
+        "staphylococcus_aureus_aureus_nctc": [
+          1009,
+          933,
+          1011
+        ],
+        "staphylococcus_epidermidis": [
+          755,
+          709,
+          756
+        ],
+        "staphylococcus_haemolyticus": [
+          577,
+          560,
+          581
+        ],
+        "staphylococcus_saprophyticus_saprophyticus_atcc": [
+          598,
+          578,
+          599
+        ],
+        "staphylococcus_xylosus": [
+          27,
+          26,
+          28
+        ],
+        "strawberry_lethal_yellows_phytoplasma": [
+          82,
+          77,
+          82
+        ],
+        "streptococcus_agalactiae": [
+          384,
+          364,
+          386
+        ],
+        "streptococcus_gordonii": [
+          240,
+          230,
+          241
+        ],
+        "streptococcus_pneumoniae": [
+          522,
+          480,
+          524
+        ],
+        "streptococcus_pyogenes": [
+          448,
+          421,
+          450
+        ],
+        "streptococcus_thermophilus": [
+          351,
+          317,
+          353
+        ],
+        "thermotoga_maritima_msb8": [
+          556,
+          459,
+          562
+        ],
+        "thermotoga_neapolitana_dsm_4359": [
+          193,
+          178,
+          193
+        ],
+        "thermotoga_petrophila_rku_1": [
+          288,
+          258,
+          289
+        ],
+        "thermus_aquaticus_y51mc23": [
+          30,
+          27,
+          30
+        ],
+        "thermus_thermophilus_hb8": [
+          472,
+          391,
+          478
+        ],
+        "treponema_denticola_atcc_35405": [
+          254,
+          233,
+          258
+        ],
+        "treponema_pallidum_pallidum_nichols": [
+          525,
+          354,
+          551
+        ],
+        "trichodesmium_erythraeum_ims101": [
+          320,
+          244,
+          345
+        ],
+        "trichormus_variabilis_0441": [
+          455,
+          393,
+          465
+        ],
+        "tropheryma_whipplei_tw08_27": [
+          211,
+          135,
+          214
+        ],
+        "vibrio_alginolyticus": [
+          30,
+          28,
+          30
+        ],
+        "vibrio_anguillarum": [
+          22,
+          20,
+          22
+        ],
+        "vibrio_cholerae": [
+          880,
+          754,
+          884
+        ],
+        "vibrio_parahaemolyticus_rimd_2210633": [
+          796,
+          731,
+          797
+        ],
+        "wolbachia_endosymbiont_of_culex": [
+          159,
+          131,
+          160
+        ],
+        "wolbachia_endosymbiont_of_drosophila": [
+          207,
+          171,
+          209
+        ],
+        "wolbachia_endosymbiont_strain_trs": [
+          193,
+          158,
+          194
+        ],
+        "xanthobacter_versatilis": [
+          218,
+          191,
+          218
+        ],
+        "yersinia_enterocolitica_palearctica_y11": [
+          620,
+          551,
+          626
+        ],
+        "yersinia_pestis_co92": [
+          1022,
+          849,
+          1029
+        ]
+      }
+    },
+    "Balrog": {
+      "method": "Balrog",
+      "start_F1_micro": 0.7958,
+      "start_F1_macro": 0.8112,
+      "start_acc_micro": 0.802,
+      "exact_recall_micro": 0.7898,
+      "detection_recall_micro": 0.9848,
+      "n_verified": 50183,
+      "n_detected": 49422,
+      "n_exact": 39635,
+      "n_genomes": 100,
+      "subset": false,
+      "per_genome": {
+        "agrobacterium_fabrum_c58": [
+          677,
+          518,
+          679
+        ],
+        "aliivibrio_fischeri_es114": [
+          584,
+          528,
+          585
+        ],
+        "aliivibrio_salmonicida_lfi1238": [
+          424,
+          377,
+          424
+        ],
+        "allorhizobium_ampelinum_s4": [
+          280,
+          238,
+          283
+        ],
+        "azotobacter_vinelandii": [
+          433,
+          329,
+          441
+        ],
+        "burkholderia_ambifaria_ammd": [
+          396,
+          306,
+          411
+        ],
+        "burkholderia_lata": [
+          455,
+          340,
+          475
+        ],
+        "burkholderia_thailandensis_e264": [
+          427,
+          304,
+          434
+        ],
+        "campylobacter_hominis_atcc_baa": [
+          227,
+          198,
+          230
+        ],
+        "campylobacter_jejuni_jejuni_nctc": [
+          476,
+          428,
+          479
+        ],
+        "caulobacter_vibrioides_na1000": [
+          585,
+          479,
+          594
+        ],
+        "chlamydia_caviae_gpic": [
+          266,
+          245,
+          268
+        ],
+        "chlamydia_felis_fe_c": [
+          221,
+          171,
+          224
+        ],
+        "chlamydia_muridarum_nigg": [
+          392,
+          304,
+          406
+        ],
+        "chlamydia_pneumoniae_tw_183": [
+          415,
+          343,
+          422
+        ],
+        "chlamydia_trachomatis_d_uw": [
+          406,
+          279,
+          413
+        ],
+        "clostridioides_difficile": [
+          317,
+          267,
+          317
+        ],
+        "colwellia_psychrerythraea_34h": [
+          435,
+          356,
+          440
+        ],
+        "coxiella_burnetii_rsa_493": [
+          398,
+          341,
+          400
+        ],
+        "deinococcus_deserti_vcd115": [
+          164,
+          118,
+          168
+        ],
+        "deinococcus_geothermalis_dsm_11300": [
+          258,
+          187,
+          261
+        ],
+        "deinococcus_radiodurans_r1_atcc": [
+          498,
+          357,
+          508
+        ],
+        "desulfatibacillum_aliphaticivorans": [
+          174,
+          159,
+          177
+        ],
+        "dichelobacter_nodosus_vcs1703a": [
+          242,
+          192,
+          243
+        ],
+        "escherichia_coli_k_12": [
+          4110,
+          3276,
+          4243
+        ],
+        "escherichia_coli_o157_h7": [
+          3338,
+          2652,
+          3427
+        ],
+        "formosa_agariphila_kmm_3901": [
+          39,
+          33,
+          39
+        ],
+        "gloeothece_citriformis_pcc_7424": [
+          263,
+          239,
+          271
+        ],
+        "haemophilus_influenzae": [
+          1103,
+          907,
+          1108
+        ],
+        "halothermothrix_orenii_h_168": [
+          178,
+          142,
+          179
+        ],
+        "helicobacter_acinonychis_sheeba": [
+          260,
+          219,
+          260
+        ],
+        "helicobacter_hepaticus_atcc_51449": [
+          320,
+          296,
+          320
+        ],
+        "helicobacter_pylori": [
+          259,
+          223,
+          261
+        ],
+        "histophilus_somni_2336": [
+          420,
+          360,
+          422
+        ],
+        "legionella_pneumophila": [
+          428,
+          370,
+          430
+        ],
+        "leptolyngbya_boryana_iam_m": [
+          21,
+          16,
+          21
+        ],
+        "leptothrix_cholodnii_6": [
+          258,
+          204,
+          260
+        ],
+        "listeria_monocytogenes_egd_e": [
+          633,
+          556,
+          634
+        ],
+        "magnetococcus_marinus_mc_1": [
+          270,
+          201,
+          275
+        ],
+        "martinezella_rhizogenes": [
+          294,
+          233,
+          295
+        ],
+        "methylococcus_capsulatus_bath": [
+          451,
+          330,
+          458
+        ],
+        "mycobacterium_avium_hominissuis": [
+          430,
+          325,
+          439
+        ],
+        "mycobacterium_tuberculosis_h37rv": [
+          2236,
+          1515,
+          2321
+        ],
+        "neisseria_gonorrhoeae": [
+          468,
+          353,
+          473
+        ],
+        "neisseria_meningitidis": [
+          547,
+          452,
+          549
+        ],
+        "nitratidesulfovibrio_vulgaris_dp4": [
+          373,
+          305,
+          379
+        ],
+        "nostoc_punctiforme_pcc_73102": [
+          313,
+          272,
+          327
+        ],
+        "oleidesulfovibrio_alaskensis_g20": [
+          300,
+          266,
+          305
+        ],
+        "pediococcus_pentosaceus_atcc_25745": [
+          271,
+          224,
+          272
+        ],
+        "prochlorococcus_marinus_mit_9515": [
+          295,
+          256,
+          306
+        ],
+        "proteus_mirabilis_hi4320": [
+          513,
+          472,
+          514
+        ],
+        "pseudomonas_aeruginosa_pao1": [
+          1510,
+          1092,
+          1521
+        ],
+        "pseudomonas_entomophila_l48": [
+          500,
+          426,
+          503
+        ],
+        "pseudomonas_fluorescens": [
+          221,
+          175,
+          223
+        ],
+        "pseudomonas_protegens_cha0": [
+          546,
+          443,
+          550
+        ],
+        "pseudomonas_putida_nbrc_14164": [
+          416,
+          338,
+          418
+        ],
+        "pseudomonas_syringae_tomato_dc3000": [
+          677,
+          520,
+          682
+        ],
+        "rhodobacter_capsulatus_sb_1003": [
+          246,
+          180,
+          247
+        ],
+        "rhodopseudomonas_palustris": [
+          475,
+          338,
+          477
+        ],
+        "rickettsia_akari_hartford": [
+          238,
+          207,
+          238
+        ],
+        "rickettsia_bellii_rml369_c": [
+          437,
+          373,
+          438
+        ],
+        "rickettsia_conorii_malish_7": [
+          484,
+          413,
+          493
+        ],
+        "rickettsia_rickettsii_sheila_smith": [
+          243,
+          210,
+          244
+        ],
+        "rickettsia_typhi_wilmington": [
+          403,
+          339,
+          404
+        ],
+        "roseiflexus_castenholzii_dsm_13941": [
+          209,
+          159,
+          212
+        ],
+        "rubrobacter_xylanophilus_dsm_9941": [
+          24,
+          23,
+          26
+        ],
+        "salmonella_enterica_enterica_typhimurium": [
+          1822,
+          1449,
+          1852
+        ],
+        "sinorhizobium_meliloti": [
+          800,
+          577,
+          807
+        ],
+        "sorangium_cellulosum_so_ce56": [
+          209,
+          149,
+          213
+        ],
+        "staphylococcus_aureus_aureus_nctc": [
+          1007,
+          871,
+          1011
+        ],
+        "staphylococcus_epidermidis": [
+          753,
+          602,
+          756
+        ],
+        "staphylococcus_haemolyticus": [
+          576,
+          462,
+          581
+        ],
+        "staphylococcus_saprophyticus_saprophyticus_atcc": [
+          598,
+          492,
+          599
+        ],
+        "staphylococcus_xylosus": [
+          25,
+          23,
+          28
+        ],
+        "strawberry_lethal_yellows_phytoplasma": [
+          82,
+          69,
+          82
+        ],
+        "streptococcus_agalactiae": [
+          384,
+          316,
+          386
+        ],
+        "streptococcus_gordonii": [
+          241,
+          221,
+          241
+        ],
+        "streptococcus_pneumoniae": [
+          521,
+          471,
+          524
+        ],
+        "streptococcus_pyogenes": [
+          446,
+          369,
+          450
+        ],
+        "streptococcus_thermophilus": [
+          351,
+          291,
+          353
+        ],
+        "thermotoga_maritima_msb8": [
+          557,
+          385,
+          562
+        ],
+        "thermotoga_neapolitana_dsm_4359": [
+          193,
+          175,
+          193
+        ],
+        "thermotoga_petrophila_rku_1": [
+          288,
+          227,
+          289
+        ],
+        "thermus_aquaticus_y51mc23": [
+          29,
+          24,
+          30
+        ],
+        "thermus_thermophilus_hb8": [
+          473,
+          400,
+          478
+        ],
+        "treponema_denticola_atcc_35405": [
+          257,
+          219,
+          258
+        ],
+        "treponema_pallidum_pallidum_nichols": [
+          506,
+          311,
+          551
+        ],
+        "trichodesmium_erythraeum_ims101": [
+          334,
+          282,
+          345
+        ],
+        "trichormus_variabilis_0441": [
+          449,
+          350,
+          465
+        ],
+        "tropheryma_whipplei_tw08_27": [
+          209,
+          151,
+          214
+        ],
+        "vibrio_alginolyticus": [
+          30,
+          27,
+          30
+        ],
+        "vibrio_anguillarum": [
+          22,
+          20,
+          22
+        ],
+        "vibrio_cholerae": [
+          882,
+          746,
+          884
+        ],
+        "vibrio_parahaemolyticus_rimd_2210633": [
+          794,
+          691,
+          797
+        ],
+        "wolbachia_endosymbiont_of_culex": [
+          159,
+          143,
+          160
+        ],
+        "wolbachia_endosymbiont_of_drosophila": [
+          207,
+          164,
+          209
+        ],
+        "wolbachia_endosymbiont_strain_trs": [
+          190,
+          166,
+          194
+        ],
+        "xanthobacter_versatilis": [
+          214,
+          160,
+          218
+        ],
+        "yersinia_enterocolitica_palearctica_y11": [
+          623,
+          469,
+          626
+        ],
+        "yersinia_pestis_co92": [
+          1021,
+          866,
+          1029
+        ]
+      }
+    }
+  }
+}

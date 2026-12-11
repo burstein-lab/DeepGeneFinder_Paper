@@ -1,0 +1,240 @@
+{
+  "lean_cl1_edge": {
+    "no": {
+      "micro": 0.8789,
+      "macro": 0.8725,
+      "bins": {
+        "0-150": 0.3301,
+        "150-240": 0.7032,
+        "240-360": 0.8292,
+        "360-600": 0.8793,
+        ">=600": 0.9055
+      },
+      "verified_F1": 0.9299
+    },
+    "gb": {
+      "micro": 0.8844,
+      "macro": 0.8784,
+      "bins": {
+        "0-150": 0.4165,
+        "150-240": 0.7503,
+        "240-360": 0.8454,
+        "360-600": 0.8844,
+        ">=600": 0.9066
+      },
+      "verified_F1": 0.9322
+    },
+    "provenance": {
+      "backend": "cpp",
+      "model_set": "edge",
+      "stem": "lean_cl1_edge",
+      "engine": "outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json",
+      "precision": "fp16",
+      "gbm_rule": ">= 100000 bp"
+    }
+  },
+  "lean_cl1_edge_fast_c048": {
+    "no": {
+      "micro": 0.8757,
+      "macro": 0.8695,
+      "bins": {
+        "0-150": 0.3138,
+        "150-240": 0.6992,
+        "240-360": 0.8238,
+        "360-600": 0.8753,
+        ">=600": 0.9021
+      },
+      "verified_F1": 0.9264
+    },
+    "gb": {
+      "micro": 0.8814,
+      "macro": 0.8756,
+      "bins": {
+        "0-150": 0.3973,
+        "150-240": 0.7459,
+        "240-360": 0.8403,
+        "360-600": 0.8816,
+        ">=600": 0.9038
+      },
+      "verified_F1": 0.9293
+    },
+    "provenance": {
+      "backend": "cpp",
+      "model_set": "edge",
+      "stem": "lean_cl1_edge_fast_c048",
+      "engine": "outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c048/lean_cl1_edge_fast_c048.singlepass.json",
+      "precision": "fp16",
+      "gbm_rule": ">= 100000 bp"
+    }
+  },
+  "lean_cl1_edge_fast_c032": {
+    "no": {
+      "micro": 0.8737,
+      "macro": 0.8671,
+      "bins": {
+        "0-150": 0.3024,
+        "150-240": 0.6848,
+        "240-360": 0.8191,
+        "360-600": 0.8733,
+        ">=600": 0.9023
+      },
+      "verified_F1": 0.9263
+    },
+    "gb": {
+      "micro": 0.8807,
+      "macro": 0.8748,
+      "bins": {
+        "0-150": 0.3943,
+        "150-240": 0.7439,
+        "240-360": 0.8403,
+        "360-600": 0.8802,
+        ">=600": 0.9034
+      },
+      "verified_F1": 0.9287
+    },
+    "provenance": {
+      "backend": "cpp",
+      "model_set": "edge",
+      "stem": "lean_cl1_edge_fast_c032",
+      "engine": "outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c032/lean_cl1_edge_fast_c032.singlepass.json",
+      "precision": "fp16",
+      "gbm_rule": ">= 100000 bp"
+    }
+  },
+  "lean_cl1_edge_fast_c016w24": {
+    "no": {
+      "micro": 0.8616,
+      "macro": 0.8558,
+      "bins": {
+        "0-150": 0.2628,
+        "150-240": 0.661,
+        "240-360": 0.8051,
+        "360-600": 0.8634,
+        ">=600": 0.8912
+      },
+      "verified_F1": 0.9189
+    },
+    "gb": {
+      "micro": 0.8714,
+      "macro": 0.8656,
+      "bins": {
+        "0-150": 0.3809,
+        "150-240": 0.7315,
+        "240-360": 0.8298,
+        "360-600": 0.8718,
+        ">=600": 0.8943
+      },
+      "verified_F1": 0.9225
+    },
+    "provenance": {
+      "backend": "cpp",
+      "model_set": "edge",
+      "stem": "lean_cl1_edge_fast_c016w24",
+      "engine": "outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c016w24/lean_cl1_edge_fast_c016w24.singlepass.json",
+      "precision": "fp16",
+      "gbm_rule": ">= 100000 bp"
+    }
+  },
+  "lean_cl1_edge_fast_c008w24": {
+    "no": {
+      "micro": 0.8499,
+      "macro": 0.8432,
+      "bins": {
+        "0-150": 0.2375,
+        "150-240": 0.6344,
+        "240-360": 0.781,
+        "360-600": 0.8494,
+        ">=600": 0.8834
+      },
+      "verified_F1": 0.9105
+    },
+    "gb": {
+      "micro": 0.8622,
+      "macro": 0.8554,
+      "bins": {
+        "0-150": 0.3749,
+        "150-240": 0.7211,
+        "240-360": 0.8176,
+        "360-600": 0.8625,
+        ">=600": 0.8866
+      },
+      "verified_F1": 0.9156
+    },
+    "provenance": {
+      "backend": "cpp",
+      "model_set": "edge",
+      "stem": "lean_cl1_edge_fast_c008w24",
+      "engine": "outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c008w24/lean_cl1_edge_fast_c008w24.singlepass.json",
+      "precision": "fp16",
+      "gbm_rule": ">= 100000 bp"
+    }
+  },
+  "lean_cl1_edge_fast_c008w12": {
+    "no": {
+      "micro": 0.853,
+      "macro": 0.8467,
+      "bins": {
+        "0-150": 0.2443,
+        "150-240": 0.6475,
+        "240-360": 0.7907,
+        "360-600": 0.8539,
+        ">=600": 0.8842
+      },
+      "verified_F1": 0.9132
+    },
+    "gb": {
+      "micro": 0.8641,
+      "macro": 0.8579,
+      "bins": {
+        "0-150": 0.3543,
+        "150-240": 0.726,
+        "240-360": 0.8202,
+        "360-600": 0.8641,
+        ">=600": 0.8872
+      },
+      "verified_F1": 0.9176
+    },
+    "provenance": {
+      "backend": "cpp",
+      "model_set": "edge",
+      "stem": "lean_cl1_edge_fast_c008w12",
+      "engine": "outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c008w12/lean_cl1_edge_fast_c008w12.singlepass.json",
+      "precision": "fp16",
+      "gbm_rule": ">= 100000 bp"
+    }
+  },
+  "lean_cl1_edge_fast_c004w16": {
+    "no": {
+      "micro": 0.8418,
+      "macro": 0.8363,
+      "bins": {
+        "0-150": 0.2048,
+        "150-240": 0.6278,
+        "240-360": 0.7793,
+        "360-600": 0.8442,
+        ">=600": 0.8725
+      },
+      "verified_F1": 0.903
+    },
+    "gb": {
+      "micro": 0.8528,
+      "macro": 0.8475,
+      "bins": {
+        "0-150": 0.3679,
+        "150-240": 0.7146,
+        "240-360": 0.8121,
+        "360-600": 0.8555,
+        ">=600": 0.8755
+      },
+      "verified_F1": 0.9082
+    },
+    "provenance": {
+      "backend": "cpp",
+      "model_set": "edge",
+      "stem": "lean_cl1_edge_fast_c004w16",
+      "engine": "outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge_fast_c004w16/lean_cl1_edge_fast_c004w16.singlepass.json",
+      "precision": "fp16",
+      "gbm_rule": ">= 100000 bp"
+    }
+  }
+}

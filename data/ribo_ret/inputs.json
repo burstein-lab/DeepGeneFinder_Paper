@@ -1,0 +1,60 @@
+{
+ "description": "Ribo-RET experimental TIS truth inputs (build_truth.py)",
+ "contig": "NZ_CP009273.1",
+ "genome_length": 4631469,
+ "bioproject": "PRJNA503765",
+ "library": "RET_BWK (retapamulin), E. coli BW25113",
+ "files": {
+  "genome": {
+   "path": "ref/genomic.fna",
+   "sha256": "68717167e3332c8a57faac6fe79d24aadd623a186f822f223f67bb9fd5600c5b"
+  },
+  "gff": {
+   "path": "ref/genomic.gff",
+   "sha256": "f078a6ea86150221332909846e513f472d0ce3f0c27e0a29ff67810efaba9e2e"
+  },
+  "psite_fwd": {
+   "path": "ribo/ret/psite_fwd.npy",
+   "sha256": "614beb6d71341b3aa1eaa62e762d3bd8b9d8fac0b51e56fd415202541719cded"
+  },
+  "psite_rev": {
+   "path": "ribo/ret/psite_rev.npy",
+   "sha256": "b76af200654bffca5fa5c5dc35142e0089e1262004f2cdffc13348e566378075"
+  },
+  "offsets": {
+   "path": "ribo/ret/offsets.tsv",
+   "sha256": "0a3917b51b897b61029b538e492e2a4d8467425a84a38e40c4c3428288e69179"
+  }
+ },
+ "ret_psites_total": 8065597,
+ "definition": {
+  "min_aa": 30,
+  "window_nt": 1,
+  "headline_min_reads": 20,
+  "headline_dominance": 0.7,
+  "grid_min_reads": [
+   10,
+   20,
+   40
+  ],
+  "grid_dominance": [
+   0.6,
+   0.7,
+   0.8
+  ]
+ },
+ "n_stops_with_candidate": 46144,
+ "n_stops_multi_candidate": 27399,
+ "n_resolved_headline": 1841,
+ "n_resolved_grid": {
+  "10_0.6": 2307,
+  "10_0.7": 2260,
+  "10_0.8": 2176,
+  "20_0.6": 1875,
+  "20_0.7": 1841,
+  "20_0.8": 1790,
+  "40_0.6": 1447,
+  "40_0.7": 1422,
+  "40_0.8": 1390
+ }
+}

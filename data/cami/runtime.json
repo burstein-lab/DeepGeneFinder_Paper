@@ -1,0 +1,968 @@
+{
+ "note": "Wall = process wall (spawn -> reaped) of ONE tool process on the whole contig FASTA, median of n_reps timed runs (fast tools 3, interleaved; slow tools 1); machine checked idle before each run, EXCEPT Balrog on GSA, Balrog on MEGAHIT, GeneLM on GSA, GeneLM on MEGAHIT (not_idle_reps: other CPU / GPU load, so that wall is an upper bound); input pre-read (warm page cache). DGF = the production C++/TensorRT engine (dgf_infer, fp16); the DGF table rows are the Python-path calls (agreement: data/dgf_partial/backend_check). peak_rss_mb = max(GNU time max RSS of one process, sampled RSS of the whole process tree). Producer: code/cami/run_callers.py (timing.py). rows[*].F1_all: over the contigs of the PAPER_SUBSET (novel_genus) genomes, as the manuscript tables.",
+ "sets": {
+  "gsa": {
+   "DGF v3": {
+    "seconds": 5.19,
+    "seconds_reps": [
+     5.179,
+     5.189,
+     5.186
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 49.009,
+    "threads": 12,
+    "threads_note": "GPU (TensorRT fp16) + OMP_NUM_THREADS=12, one pipeline (dgf_infer default)",
+    "rss_mb": 1111.1,
+    "tree_rss_peak_mb": 1110.4,
+    "gpu": true,
+    "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $PAPER_REPO/data/dgf_partial/lean_cl1_edge $PAPER_REPO/data/cami/contigs/gsa.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json $PAPER_REPO/data/cami/work/runs/gsa/dgf_cpp_lean_cl1_edge_v3/dgf.gff3",
+    "date": "2026-10-27",
+    "key": "dgf_cpp_lean_cl1_edge_v3",
+    "peak_rss_mb": 1111.1,
+    "gpu_mem_peak_mb": 1470.0,
+    "cpu_percent_median": 227.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "DIFFERS from the cached calls: 64 contigs, 58 only cached / 31 only rerun",
+    "single_thread": {
+     "seconds": 5.26,
+     "seconds_reps": [
+      5.256
+     ],
+     "mbp_per_s": 48.357,
+     "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $PAPER_REPO/data/dgf_partial/lean_cl1_edge $PAPER_REPO/data/cami/contigs/gsa.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json $PAPER_REPO/data/cami/work/runs/gsa/dgf_cpp_lean_cl1_edge_v3_t1/dgf.gff3",
+     "calls_identical": true
+    },
+    "table_row": "DGF lean_cl1_edge + v3 bundle"
+   },
+   "DGF v0": {
+    "seconds": 4.98,
+    "seconds_reps": [
+     5.0,
+     4.982,
+     4.951
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 51.075,
+    "threads": 12,
+    "threads_note": "GPU (TensorRT fp16) + OMP_NUM_THREADS=12, one pipeline (dgf_infer default)",
+    "rss_mb": 1100.9,
+    "tree_rss_peak_mb": 1098.0,
+    "gpu": true,
+    "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta $PAPER_REPO/data/cami/contigs/gsa.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json $PAPER_REPO/data/cami/work/runs/gsa/dgf_cpp_lean_cl1_edge_v0/dgf.gff3",
+    "date": "2026-10-27",
+    "key": "dgf_cpp_lean_cl1_edge_v0",
+    "peak_rss_mb": 1100.9,
+    "gpu_mem_peak_mb": 1448.0,
+    "cpu_percent_median": 189.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "DIFFERS from the cached calls: 54 contigs, 51 only cached / 19 only rerun",
+    "single_thread": {
+     "seconds": 5.05,
+     "seconds_reps": [
+      5.053
+     ],
+     "mbp_per_s": 50.367,
+     "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta $PAPER_REPO/data/cami/contigs/gsa.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json $PAPER_REPO/data/cami/work/runs/gsa/dgf_cpp_lean_cl1_edge_v0_t1/dgf.gff3",
+     "calls_identical": true
+    },
+    "table_row": "DGF lean_cl1_edge v0 (partial off)"
+   },
+   "Prodigal meta": {
+    "seconds": 54.84,
+    "seconds_reps": [
+     54.795,
+     54.976,
+     54.838
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 4.638,
+    "threads": 5,
+    "threads_note": "pyrodigal -j 5",
+    "rss_mb": 3486.7,
+    "tree_rss_peak_mb": 3491.1,
+    "gpu": false,
+    "cmd": "$DGF_VENV_DIR/bin/pyrodigal -p meta -j 5 -i $PAPER_REPO/data/cami/contigs/gsa.fa -o $PAPER_REPO/data/cami/work/runs/gsa/prodigal_meta/prodigal.gff",
+    "date": "2026-10-05",
+    "key": "prodigal_meta",
+    "peak_rss_mb": 3491.1,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 414.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "identical to the cached calls (same order)",
+    "single_thread": {
+     "seconds": 215.39,
+     "seconds_reps": [
+      215.39
+     ],
+     "mbp_per_s": 1.181,
+     "cmd": "$DGF_VENV_DIR/bin/pyrodigal -p meta -j 1 -i $PAPER_REPO/data/cami/contigs/gsa.fa -o $PAPER_REPO/data/cami/work/runs/gsa/prodigal_meta_t1/prodigal.gff",
+     "calls_identical": true
+    }
+   },
+   "MetaGeneMark2": {
+    "seconds": 422.54,
+    "seconds_reps": [
+     421.512,
+     422.538,
+     424.686
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 0.602,
+    "threads": 1,
+    "threads_note": "single-threaded",
+    "rss_mb": 721.8,
+    "tree_rss_peak_mb": 731.0,
+    "gpu": false,
+    "cmd": "$PAPER_REPO/external/MetaGeneMark2_linux/run_mgm2.pl --seq $PAPER_REPO/data/cami/contigs/gsa.fa --out $PAPER_REPO/data/cami/work/runs/gsa/metagenemark2/mgm2.gff --format gff3",
+    "date": "2026-10-05",
+    "key": "metagenemark2",
+    "peak_rss_mb": 731.0,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 99.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "DIFFERS from the cached calls: 174 contigs, 200 only cached / 201 only rerun. Cached calls KEPT: MGM2's output depends on which contigs share its input file; rerunning the study's ~20 Mb chunk that holds every differing contig, alone, reproduces the cached calls on every contig. Timing = the whole-file run (cmd)."
+   },
+   "FragGeneScan": {
+    "seconds": 71.04,
+    "seconds_reps": [
+     72.228,
+     70.2,
+     71.036
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 3.58,
+    "threads": 4,
+    "threads_note": "-thread=4",
+    "rss_mb": 1852.7,
+    "tree_rss_peak_mb": 1859.7,
+    "gpu": false,
+    "cmd": "$CONDA_ENVS/dgfbase/bin/run_FragGeneScan.pl -genome=$PAPER_REPO/data/cami/contigs/gsa.fa -out=$PAPER_REPO/data/cami/work/runs/gsa/fraggenescan/fgs -complete=1 -train=complete -thread=4",
+    "date": "2026-10-05",
+    "key": "fraggenescan",
+    "peak_rss_mb": 1859.7,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 180.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "same calls per contig as the cached file; cached order kept",
+    "single_thread": {
+     "seconds": 170.29,
+     "seconds_reps": [
+      170.291
+     ],
+     "mbp_per_s": 1.494,
+     "cmd": "$CONDA_ENVS/dgfbase/bin/run_FragGeneScan.pl -genome=$PAPER_REPO/data/cami/contigs/gsa.fa -out=$PAPER_REPO/data/cami/work/runs/gsa/fraggenescan_t1/fgs -complete=1 -train=complete -thread=1",
+     "calls_identical": true
+    }
+   },
+   "Prodigal single": {
+    "seconds": 41.14,
+    "seconds_reps": [
+     41.468,
+     41.136,
+     40.966
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 6.183,
+    "threads": 5,
+    "threads_note": "pyrodigal -p single -j 5 (training single-threaded)",
+    "rss_mb": 7614.3,
+    "tree_rss_peak_mb": 6706.4,
+    "gpu": false,
+    "cmd": "$DGF_VENV_DIR/bin/pyrodigal -p single -j 5 -i $PAPER_REPO/data/cami/contigs/gsa.fa -o $PAPER_REPO/data/cami/work/runs/gsa/prodigal_single/prodigal.gff",
+    "date": "2026-10-22",
+    "key": "prodigal_single",
+    "peak_rss_mb": 7614.3,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 142.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "identical to the cached calls (same order)"
+   },
+   "GeneMarkS-2": {
+    "seconds": 4133.06,
+    "seconds_reps": [
+     4133.056
+    ],
+    "n_reps": 1,
+    "mbp_per_s": 0.062,
+    "threads": 10,
+    "threads_note": "gms2.pl default --threads 10 (only biogem's motif search in each training iteration is multi-threaded; gmhmmp2 prediction is 1 thread)",
+    "rss_mb": 12634.2,
+    "tree_rss_peak_mb": 12644.5,
+    "gpu": false,
+    "cmd": "$PAPER_REPO/external/gms2_linux_64/gms2.pl --seq $PAPER_REPO/data/cami/contigs/gsa.fa --genome-type bacteria --gcode 11 --output $PAPER_REPO/data/cami/work/runs/gsa/genemarks2/gms2.gff --format gff",
+    "date": "2026-10-05",
+    "key": "genemarks2",
+    "peak_rss_mb": 12644.5,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 148.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "new"
+   },
+   "Glimmer3": {
+    "seconds": 1656.84,
+    "seconds_reps": [
+     1656.84
+    ],
+    "n_reps": 1,
+    "mbp_per_s": 0.154,
+    "threads": 1,
+    "threads_note": "single-threaded (long-orfs, build-icm, ELPH and glimmer3 are serial)",
+    "rss_mb": 516.9,
+    "tree_rss_peak_mb": 794.5,
+    "gpu": false,
+    "cmd": "$DGF_VENV_DIR/bin/python $PAPER_REPO/code/producers/glimmer3_iterated.py --in $PAPER_REPO/data/cami/contigs/gsa.fa --out $PAPER_REPO/data/cami/work/runs/gsa/glimmer3/glimmer3.gff --contigs --workdir $PAPER_REPO/data/cami/work/runs/gsa/glimmer3/g3work --report $PAPER_REPO/data/cami/work/runs/gsa/glimmer3/glimmer3_report.json",
+    "date": "2026-10-18",
+    "key": "glimmer3",
+    "peak_rss_mb": 794.5,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 100.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "new"
+   },
+   "Balrog": {
+    "seconds": 362476.35,
+    "seconds_reps": [
+     362476.351
+    ],
+    "n_reps": 1,
+    "mbp_per_s": 0.001,
+    "threads": 12,
+    "threads_note": "OMP_NUM_THREADS=12, one Balrog process at a time over 50-contig chunks (balrog_shards.py; balrog2 env, CPU-only torch)",
+    "rss_mb": 1909.3,
+    "tree_rss_peak_mb": 2236.2,
+    "gpu": false,
+    "cmd": "$DGF_VENV_DIR/bin/python $PAPER_REPO/code/cami/balrog_shards.py --in $PAPER_REPO/data/cami/contigs/gsa.fa --out $PAPER_REPO/data/cami/work/runs/gsa/balrog/balrog.gff --shards 1 --threads 12 --temp $PAPER_REPO/data/cami/work/balrog_tmp --report $PAPER_REPO/data/cami/work/runs/gsa/balrog/balrog_report.json",
+    "date": "2026-10-17",
+    "key": "balrog",
+    "peak_rss_mb": 2236.2,
+    "gpu_mem_peak_mb": 9254.0,
+    "cpu_percent_median": 180.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "80.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "low-power"
+    },
+    "calls_vs_cache": "new",
+    "gpu_any_process": true,
+    "not_idle_reps": {
+     "1": [
+      "other CUDA process(es) during the run",
+      "other CPU load during the run (mean 2.9 busy cores, max 10.86)"
+     ]
+    },
+    "driver": {
+     "n_crashed": 1726,
+     "crashed_bp": 314122,
+     "load_retries": 0,
+     "contigs_redone": 29261,
+     "invocations": 2
+    },
+    "resumed": [
+     {
+      "contigs_done_before": 4350,
+      "invocations": 2,
+      "last_invocation_wall_s": 338181.951,
+      "note": "wall_s = sum over the driver invocations (each up to its last finished segment); user_s / sys_s / RSS / CPU are of the last invocation only",
+      "previous_wall_s": 24294.4
+     }
+    ]
+   },
+   "GeneLM": {
+    "seconds": 128637.35,
+    "seconds_reps": [
+     128637.353
+    ],
+    "n_reps": 1,
+    "mbp_per_s": 0.002,
+    "threads": 12,
+    "threads_note": "GPU (cuda:0) + OMP_NUM_THREADS=12",
+    "rss_mb": 6078.0,
+    "tree_rss_peak_mb": 6092.8,
+    "gpu": true,
+    "cmd": "$PAPER_REPO/external/GeneLM/run-as-script/.genelm_env/bin/python run_single.py --in_fasta $PAPER_REPO/data/cami/work/runs/gsa/genelm/genelm_input.fa --format GFF --device cuda:0 --out_dir $PAPER_REPO/data/cami/work/runs/gsa/genelm --filename genelm",
+    "date": "2026-10-14",
+    "key": "genelm",
+    "peak_rss_mb": 6092.8,
+    "gpu_mem_peak_mb": 9094.0,
+    "cpu_percent_median": 102.0,
+    "input": {
+     "bp": 254355359,
+     "contigs": 73524,
+     "fasta": "data/cami/contigs/gsa.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "80.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "low-power"
+    },
+    "calls_vs_cache": "new",
+    "not_idle_reps": {
+     "1": [
+      "other CPU load during the run (mean 2.1 busy cores, max 11.0)"
+     ]
+    }
+   }
+  },
+  "megahit": {
+   "DGF v3": {
+    "seconds": 5.93,
+    "seconds_reps": [
+     5.926,
+     5.929,
+     5.924
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 52.367,
+    "threads": 12,
+    "threads_note": "GPU (TensorRT fp16) + OMP_NUM_THREADS=12, one pipeline (dgf_infer default)",
+    "rss_mb": 1207.2,
+    "tree_rss_peak_mb": 1201.3,
+    "gpu": true,
+    "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $PAPER_REPO/data/dgf_partial/lean_cl1_edge $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json $PAPER_REPO/data/cami/work/runs/megahit/dgf_cpp_lean_cl1_edge_v3/dgf.gff3",
+    "date": "2026-10-27",
+    "key": "dgf_cpp_lean_cl1_edge_v3",
+    "peak_rss_mb": 1207.2,
+    "gpu_mem_peak_mb": 1260.0,
+    "cpu_percent_median": 209.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "156.37 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "DIFFERS from the cached calls: 96 contigs, 92 only cached / 42 only rerun",
+    "single_thread": {
+     "seconds": 6.06,
+     "seconds_reps": [
+      6.058
+     ],
+     "mbp_per_s": 51.244,
+     "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta --partial-genes --partial-assets $PAPER_REPO/data/dgf_partial/lean_cl1_edge $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json $PAPER_REPO/data/cami/work/runs/megahit/dgf_cpp_lean_cl1_edge_v3_t1/dgf.gff3",
+     "calls_identical": true
+    },
+    "table_row": "DGF lean_cl1_edge + v3 bundle"
+   },
+   "DGF v0": {
+    "seconds": 5.83,
+    "seconds_reps": [
+     5.804,
+     5.844,
+     5.829
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 53.265,
+    "threads": 12,
+    "threads_note": "GPU (TensorRT fp16) + OMP_NUM_THREADS=12, one pipeline (dgf_infer default)",
+    "rss_mb": 1229.8,
+    "tree_rss_peak_mb": 1228.4,
+    "gpu": true,
+    "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json $PAPER_REPO/data/cami/work/runs/megahit/dgf_cpp_lean_cl1_edge_v0/dgf.gff3",
+    "date": "2026-10-27",
+    "key": "dgf_cpp_lean_cl1_edge_v0",
+    "peak_rss_mb": 1229.8,
+    "gpu_mem_peak_mb": 1242.0,
+    "cpu_percent_median": 193.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "156.37 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "DIFFERS from the cached calls: 90 contigs, 85 only cached / 35 only rerun",
+    "single_thread": {
+     "seconds": 5.94,
+     "seconds_reps": [
+      5.942
+     ],
+     "mbp_per_s": 52.279,
+     "cmd": "$DGF_REPO/gene_finder_cpp/build/dgf_infer -f gff3 --genetic-code 11 --meta $PAPER_REPO/data/cami/contigs/megahit.fa $DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json $PAPER_REPO/data/cami/work/runs/megahit/dgf_cpp_lean_cl1_edge_v0_t1/dgf.gff3",
+     "calls_identical": true
+    },
+    "table_row": "DGF lean_cl1_edge v0 (partial off)"
+   },
+   "Prodigal meta": {
+    "seconds": 65.93,
+    "seconds_reps": [
+     65.926,
+     65.871,
+     65.928
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 4.71,
+    "threads": 5,
+    "threads_note": "pyrodigal -j 5",
+    "rss_mb": 4228.3,
+    "tree_rss_peak_mb": 4231.3,
+    "gpu": false,
+    "cmd": "$DGF_VENV_DIR/bin/pyrodigal -p meta -j 5 -i $PAPER_REPO/data/cami/contigs/megahit.fa -o $PAPER_REPO/data/cami/work/runs/megahit/prodigal_meta/prodigal.gff",
+    "date": "2026-10-05",
+    "key": "prodigal_meta",
+    "peak_rss_mb": 4231.3,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 475.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "identical to the cached calls (same order)",
+    "single_thread": {
+     "seconds": 294.14,
+     "seconds_reps": [
+      294.138
+     ],
+     "mbp_per_s": 1.056,
+     "cmd": "$DGF_VENV_DIR/bin/pyrodigal -p meta -j 1 -i $PAPER_REPO/data/cami/contigs/megahit.fa -o $PAPER_REPO/data/cami/work/runs/megahit/prodigal_meta_t1/prodigal.gff",
+     "calls_identical": true
+    }
+   },
+   "MetaGeneMark2": {
+    "seconds": 467.68,
+    "seconds_reps": [
+     467.68,
+     465.202,
+     467.912
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 0.664,
+    "threads": 1,
+    "threads_note": "single-threaded",
+    "rss_mb": 501.6,
+    "tree_rss_peak_mb": 513.3,
+    "gpu": false,
+    "cmd": "$PAPER_REPO/external/MetaGeneMark2_linux/run_mgm2.pl --seq $PAPER_REPO/data/cami/contigs/megahit.fa --out $PAPER_REPO/data/cami/work/runs/megahit/metagenemark2/mgm2.gff --format gff3",
+    "date": "2026-10-05",
+    "key": "metagenemark2",
+    "peak_rss_mb": 513.3,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 99.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "DIFFERS from the cached calls: 128 contigs, 193 only cached / 197 only rerun. Cached calls KEPT: MGM2's output depends on which contigs share its input file; rerunning the study's ~20 Mb chunk that holds every differing contig, alone, reproduces the cached calls on every contig. Timing = the whole-file run (cmd)."
+   },
+   "FragGeneScan": {
+    "seconds": 74.4,
+    "seconds_reps": [
+     74.499,
+     72.705,
+     74.396
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 4.174,
+    "threads": 4,
+    "threads_note": "-thread=4",
+    "rss_mb": 407.5,
+    "tree_rss_peak_mb": 415.5,
+    "gpu": false,
+    "cmd": "$CONDA_ENVS/dgfbase/bin/run_FragGeneScan.pl -genome=$PAPER_REPO/data/cami/contigs/megahit.fa -out=$PAPER_REPO/data/cami/work/runs/megahit/fraggenescan/fgs -complete=1 -train=complete -thread=4",
+    "date": "2026-10-05",
+    "key": "fraggenescan",
+    "peak_rss_mb": 415.5,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 173.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "same calls per contig as the cached file; cached order kept",
+    "single_thread": {
+     "seconds": 155.35,
+     "seconds_reps": [
+      155.351
+     ],
+     "mbp_per_s": 1.999,
+     "cmd": "$CONDA_ENVS/dgfbase/bin/run_FragGeneScan.pl -genome=$PAPER_REPO/data/cami/contigs/megahit.fa -out=$PAPER_REPO/data/cami/work/runs/megahit/fraggenescan_t1/fgs -complete=1 -train=complete -thread=1",
+     "calls_identical": true
+    }
+   },
+   "Prodigal single": {
+    "seconds": 49.6,
+    "seconds_reps": [
+     49.604,
+     49.728,
+     49.473
+    ],
+    "n_reps": 3,
+    "mbp_per_s": 6.261,
+    "threads": 5,
+    "threads_note": "pyrodigal -p single -j 5 (training single-threaded)",
+    "rss_mb": 9320.5,
+    "tree_rss_peak_mb": 8369.0,
+    "gpu": false,
+    "cmd": "$DGF_VENV_DIR/bin/pyrodigal -p single -j 5 -i $PAPER_REPO/data/cami/contigs/megahit.fa -o $PAPER_REPO/data/cami/work/runs/megahit/prodigal_single/prodigal.gff",
+    "date": "2026-10-22",
+    "key": "prodigal_single",
+    "peak_rss_mb": 9320.5,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 145.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "identical to the cached calls (same order)"
+   },
+   "GeneMarkS-2": {
+    "seconds": 5346.33,
+    "seconds_reps": [
+     5346.33
+    ],
+    "n_reps": 1,
+    "mbp_per_s": 0.058,
+    "threads": 10,
+    "threads_note": "gms2.pl default --threads 10 (only biogem's motif search in each training iteration is multi-threaded; gmhmmp2 prediction is 1 thread)",
+    "rss_mb": 15487.3,
+    "tree_rss_peak_mb": 15497.4,
+    "gpu": false,
+    "cmd": "$PAPER_REPO/external/gms2_linux_64/gms2.pl --seq $PAPER_REPO/data/cami/contigs/megahit.fa --genome-type bacteria --gcode 11 --output $PAPER_REPO/data/cami/work/runs/megahit/genemarks2/gms2.gff --format gff",
+    "date": "2026-10-05",
+    "key": "genemarks2",
+    "peak_rss_mb": 15497.4,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 140.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "new"
+   },
+   "Glimmer3": {
+    "seconds": 2274.56,
+    "seconds_reps": [
+     2274.564
+    ],
+    "n_reps": 1,
+    "mbp_per_s": 0.137,
+    "threads": 1,
+    "threads_note": "single-threaded (long-orfs, build-icm, ELPH and glimmer3 are serial)",
+    "rss_mb": 618.6,
+    "tree_rss_peak_mb": 939.2,
+    "gpu": false,
+    "cmd": "$DGF_VENV_DIR/bin/python $PAPER_REPO/code/producers/glimmer3_iterated.py --in $PAPER_REPO/data/cami/contigs/megahit.fa --out $PAPER_REPO/data/cami/work/runs/megahit/glimmer3/glimmer3.gff --contigs --workdir $PAPER_REPO/data/cami/work/runs/megahit/glimmer3/g3work --report $PAPER_REPO/data/cami/work/runs/megahit/glimmer3/glimmer3_report.json",
+    "date": "2026-10-18",
+    "key": "glimmer3",
+    "peak_rss_mb": 939.2,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 100.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "150.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "performance"
+    },
+    "calls_vs_cache": "new"
+   },
+   "Balrog": {
+    "seconds": 104923.98,
+    "seconds_reps": [
+     104923.98
+    ],
+    "n_reps": 1,
+    "mbp_per_s": 0.003,
+    "threads": 12,
+    "threads_note": "OMP_NUM_THREADS=12, one Balrog process at a time over 50-contig chunks (balrog_shards.py; balrog2 env, CPU-only torch)",
+    "rss_mb": 1901.9,
+    "tree_rss_peak_mb": 2244.1,
+    "gpu": false,
+    "cmd": "$DGF_VENV_DIR/bin/python $PAPER_REPO/code/cami/balrog_shards.py --in $PAPER_REPO/data/cami/contigs/megahit.fa --out $PAPER_REPO/data/cami/work/runs/megahit/balrog/balrog.gff --shards 1 --threads 12 --temp $PAPER_REPO/data/cami/work/balrog_tmp --report $PAPER_REPO/data/cami/work/runs/megahit/balrog/balrog_report.json",
+    "date": "2026-10-18",
+    "key": "balrog",
+    "peak_rss_mb": 2244.1,
+    "gpu_mem_peak_mb": 0.0,
+    "cpu_percent_median": 214.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "55.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "low-power"
+    },
+    "calls_vs_cache": "new",
+    "not_idle_reps": {
+     "1": [
+      "other CPU load during the run (mean 2.3 busy cores, max 16.32)"
+     ]
+    },
+    "driver": {
+     "n_crashed": 0,
+     "crashed_bp": 0,
+     "load_retries": 0,
+     "contigs_redone": 0,
+     "invocations": 1
+    }
+   },
+   "GeneLM": {
+    "seconds": 174946.82,
+    "seconds_reps": [
+     174946.816
+    ],
+    "n_reps": 1,
+    "mbp_per_s": 0.002,
+    "threads": 12,
+    "threads_note": "GPU (cuda:0) + OMP_NUM_THREADS=12",
+    "rss_mb": 7238.1,
+    "tree_rss_peak_mb": 7248.6,
+    "gpu": true,
+    "cmd": "$PAPER_REPO/external/GeneLM/run-as-script/.genelm_env/bin/python run_single.py --in_fasta $PAPER_REPO/data/cami/contigs/megahit.fa --format GFF --device cuda:0 --out_dir $PAPER_REPO/data/cami/work/runs/megahit/genelm --filename genelm",
+    "date": "2026-10-16",
+    "key": "genelm",
+    "peak_rss_mb": 7248.6,
+    "gpu_mem_peak_mb": 9254.0,
+    "cpu_percent_median": 102.0,
+    "input": {
+     "bp": 310536225,
+     "contigs": 36677,
+     "fasta": "data/cami/contigs/megahit.fa"
+    },
+    "machine": {
+     "cpu": "Intel(R) Core(TM) i9-14900HX",
+     "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU, 580.178.04",
+     "gpu_power_limit": "55.00 W",
+     "logical_cpus": 32,
+     "mem_total_gb": 31.1,
+     "platform_profile": "low-power"
+    },
+    "calls_vs_cache": "new",
+    "not_idle_reps": {
+     "1": [
+      "not idle at start (CPU 7 % busy, 0 CUDA process(es); waited 307.9 s)",
+      "other CPU load during the run (mean 2.2 busy cores, max 11.96)"
+     ]
+    }
+   }
+  }
+ },
+ "rows": {
+  "DGF v3": {
+   "table_row": "DGF lean_cl1_edge + v3 bundle",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.6769287322519872,
+     "P1": 0.8677622665959828,
+     "P2": 0.8806412337662338
+    },
+    "megahit": {
+     "P0": 0.8340779182629343,
+     "P1": 0.8760742821513283,
+     "P2": 0.8784698141467594
+    }
+   }
+  },
+  "DGF v0": {
+   "table_row": "DGF lean_cl1_edge v0 (partial off)",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.8610918335293558,
+     "P1": 0.864559190259645,
+     "P2": 0.7070410654564249
+    },
+    "megahit": {
+     "P0": 0.8737475720686936,
+     "P1": 0.8747681545422457,
+     "P2": 0.8330052713367256
+    }
+   }
+  },
+  "Prodigal meta": {
+   "table_row": "Prodigal meta",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.644846164909447,
+     "P1": 0.8370299631653396,
+     "P2": 0.8531783236452278
+    },
+    "megahit": {
+     "P0": 0.802400419537079,
+     "P1": 0.845899167582849,
+     "P2": 0.8483121138683142
+    }
+   }
+  },
+  "MetaGeneMark2": {
+   "table_row": "MetaGeneMark2",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.644395858073538,
+     "P1": 0.8414599682615596,
+     "P2": 0.8452666449387809
+    },
+    "megahit": {
+     "P0": 0.8123408680684222,
+     "P1": 0.8608053504249686,
+     "P2": 0.8589495992206593
+    }
+   }
+  },
+  "FragGeneScan": {
+   "table_row": "FragGeneScan",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.5891540852575489,
+     "P1": 0.7486545772586527,
+     "P2": 0.7703428335398594
+    },
+    "megahit": {
+     "P0": 0.7259950661796101,
+     "P1": 0.7627883213497987,
+     "P2": 0.7674355464551964
+    }
+   }
+  },
+  "Prodigal single": {
+   "table_row": "Prodigal single",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.6229682213228952,
+     "P1": 0.807521965342774,
+     "P2": 0.8229505610443906
+    },
+    "megahit": {
+     "P0": 0.7775458378680559,
+     "P1": 0.8212076102181436,
+     "P2": 0.8226844860280007
+    }
+   }
+  },
+  "GeneMarkS-2": {
+   "table_row": "GeneMarkS-2",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.6306688018504926,
+     "P1": 0.8248032927556468,
+     "P2": 0.8303725905889806
+    },
+    "megahit": {
+     "P0": 0.7870980902725696,
+     "P1": 0.8343434985849207,
+     "P2": 0.8341300519201299
+    }
+   }
+  },
+  "Glimmer3": {
+   "table_row": "Glimmer3",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.5590293633515637,
+     "P1": 0.6850461330244786,
+     "P2": 0.723635171270361
+    },
+    "megahit": {
+     "P0": 0.6505416953824948,
+     "P1": 0.6814202222273557,
+     "P2": 0.6913931875481293
+    }
+   }
+  },
+  "Balrog": {
+   "table_row": "Balrog",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.5271269125582082,
+     "P1": 0.6036226670616615,
+     "P2": 0.554971976087644
+    },
+    "megahit": {
+     "P0": 0.6422340497369503,
+     "P1": 0.6620302988115879,
+     "P2": 0.6470677641116775
+    }
+   }
+  },
+  "GeneLM": {
+   "table_row": "GeneLM",
+   "F1_all": {
+    "gsa": {
+     "P0": 0.747181091414668,
+     "P1": 0.7847005227345735,
+     "P2": 0.6917890269363727
+    },
+    "megahit": {
+     "P0": 0.786450402178652,
+     "P1": 0.7955640779801854,
+     "P2": 0.770480671582148
+    }
+   }
+  }
+ },
+ "planned": {}
+}

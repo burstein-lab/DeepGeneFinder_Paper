@@ -1,0 +1,58 @@
+{
+  "GeneMarkS2": {
+    "disagr": 2805,
+    "dgf_pct": 63.9,
+    "rival_pct": 25.9,
+    "ratio": 2.47,
+    "p": 5.846241753893148e-103
+  },
+  "Prodigal single": {
+    "disagr": 2567,
+    "dgf_pct": 57.2,
+    "rival_pct": 33.5,
+    "ratio": 1.71,
+    "p": 1.0755308336194758e-36
+  },
+  "Prodigal meta": {
+    "disagr": 3131,
+    "dgf_pct": 65.8,
+    "rival_pct": 25.4,
+    "ratio": 2.59,
+    "p": 4.90224868624059e-128
+  },
+  "MetaGeneMark2": {
+    "disagr": 3023,
+    "dgf_pct": 70.0,
+    "rival_pct": 20.0,
+    "ratio": 3.5,
+    "p": 3.633131010330794e-195
+  },
+  "GeneLM": {
+    "disagr": 3303,
+    "dgf_pct": 66.8,
+    "rival_pct": 18.5,
+    "ratio": 3.61,
+    "p": 3.0598773784010175e-210
+  },
+  "FragGeneScan": {
+    "disagr": 6300,
+    "dgf_pct": 79.2,
+    "rival_pct": 13.7,
+    "ratio": 5.77,
+    "p": 0.0
+  },
+  "Glimmer3": {
+    "disagr": 5430,
+    "dgf_pct": 75.8,
+    "rival_pct": 15.9,
+    "ratio": 4.77,
+    "p": 0.0
+  },
+  "Balrog": {
+    "disagr": 9108,
+    "dgf_pct": 82.8,
+    "rival_pct": 10.2,
+    "ratio": 8.13,
+    "p": 0.0
+  }
+}

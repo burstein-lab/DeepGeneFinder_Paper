@@ -1,0 +1,58 @@
+#name	accession	taxid	species_taxid	ftp_path	proxy	actual_reviewed	organism	level
+rhodopseudomonas_palustris	GCF_016584445.1	1076	1076	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/584/445/GCF_016584445.1_ASM1658444v1/	8	2195	Rhodopseudomonas palustris	Complete Genome
+vibrio_cholerae	GCF_008369605.1	666	666	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/369/605/GCF_008369605.1_ASM836960v1/	13	1975	Vibrio cholerae	Complete Genome
+neisseria_meningitidis	GCF_022869645.1	487	487	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/869/645/GCF_022869645.1_ASM2286964v1/	14	1899	Neisseria meningitidis	Complete Genome
+sinorhizobium_fredii_ccbau_25509	GCF_003177055.1	1128330	380	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/177/055/GCF_003177055.1_ASM317705v1/	13	676	Sinorhizobium fredii CCBAU 25509	Complete Genome
+staphylococcus_haemolyticus	GCF_006094395.1	1283	1283	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/094/395/GCF_006094395.1_ASM609439v1/	13	627	Staphylococcus haemolyticus	Complete Genome
+pseudomonas_savastanoi	GCF_020917325.1	29438	29438	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/917/325/GCF_020917325.1_ASM2091732v1/	10	590	Pseudomonas savastanoi	Complete Genome
+pseudomonas_protegens_cha0	GCF_900560965.1	1124983	380021	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/560/965/GCF_900560965.1_PPRCHA0/	18	572	Pseudomonas protegens CHA0	Complete Genome
+limosilactobacillus_reuteri_simiae	GCF_020784875.1	3695466	1598	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/784/875/GCF_020784875.1_ASM2078487v1/	9	495	Limosilactobacillus reuteri subsp. simiae	Scaffold
+streptococcus_suis_bm407	GCF_000026745.1	568814	1307	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/026/745/GCF_000026745.1_ASM2674v1/	10	484	Streptococcus suis BM407	Complete Genome
+trichormus_variabilis_0441	GCF_009856605.1	375899	264691	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/856/605/GCF_009856605.1_ASM985660v1/	17	483	Trichormus variabilis 0441	Complete Genome
+streptococcus_sanguinis	GCF_900475505.1	1305	1305	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/475/505/GCF_900475505.1_42925_G01/	11	329	Streptococcus sanguinis	Complete Genome
+microcystis_aeruginosa_nies_88	GCF_001578075.1	449441	1126	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/578/075/GCF_001578075.1_ASM157807v1/	11	323	Microcystis aeruginosa NIES-88	Scaffold
+orientia_tsutsugamushi	GCF_900327255.1	784	784	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/327/255/GCF_900327255.1_UT76/	8	280	Orientia tsutsugamushi	Complete Genome
+limosilactobacillus_fermentum	GCF_005341425.1	1613	1613	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/005/341/425/GCF_005341425.1_ASM534142v1/	8	236	Limosilactobacillus fermentum	Chromosome
+rubrivivax_gelatinosus	GCF_004340905.1	28068	28068	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/340/905/GCF_004340905.1_ASM434090v1/	17	31	Rubrivivax gelatinosus	Scaffold
+streptococcus_salivarius_jim8777	GCF_000253315.1	347253	1304	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/253/315/GCF_000253315.1_ASM25331v1/	15	23	Streptococcus salivarius JIM8777	Complete Genome
+musicola_paradisiaca_ech703	GCF_000023545.1	579405	69223	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/023/545/GCF_000023545.1_ASM2354v1/	19	19	Musicola paradisiaca Ech703	Complete Genome
+methylophilus_methylotrophus_dsm_46235	GCF_000378225.1	1122236	17	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/378/225/GCF_000378225.1_ASM37822v1/	19	19	Methylophilus methylotrophus DSM 46235 = ATCC 53528	Scaffold
+pseudescherichia_vulneris	GCF_902164725.1	566	566	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/164/725/GCF_902164725.1_25426_7_251/	18	18	Pseudescherichia vulneris	Chromosome
+arthrobacter_globiformis_nbrc_12137	GCF_000238915.1	1077972	1665	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/238/915/GCF_000238915.1_ASM23891v2/	18	18	Arthrobacter globiformis NBRC 12137	Contig
+pseudomonas_chlororaphis_chlororaphis	GCF_036689615.1	333	587753	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/689/615/GCF_036689615.1_ASM3668961v1/	17	17	Pseudomonas chlororaphis subsp. chlororaphis	Complete Genome
+prodigiosinella_confusarubida	GCF_000463345.2	104623	104623	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/463/345/GCF_000463345.2_ASM46334v3/	16	16	Prodigiosinella confusarubida	Complete Genome
+mycobacterium_intracellulare_atcc_13950	GCF_000277125.1	487521	1767	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/277/125/GCF_000277125.1_ASM27712v1/	15	16	Mycobacterium intracellulare ATCC 13950	Complete Genome
+heliobacterium_mobile	GCF_009720735.1	28064	28064	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/720/735/GCF_009720735.1_ASM972073v1/	16	16	Heliobacterium mobile	Contig
+blastochloris_viridis	GCF_001402875.1	1079	1079	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/402/875/GCF_001402875.1_ASM140287v1/	15	15	Blastochloris viridis	Complete Genome
+catenulispora_acidiphila_dsm_44928	GCF_000024025.1	479433	304895	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/024/025/GCF_000024025.1_ASM2402v1/	15	15	Catenulispora acidiphila DSM 44928	Complete Genome
+neisseria_lactamica	GCF_003351565.1	486	486	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/351/565/GCF_003351565.1_ASM335156v1/	14	15	Neisseria lactamica	Complete Genome
+mesomycoplasma_hyorhinis	GCF_900476065.1	2100	2100	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/476/065/GCF_900476065.1_50465_F02/	14	15	Mesomycoplasma hyorhinis	Complete Genome
+allostigmatella_aurantiaca	GCF_900109545.1	41	41	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/109/545/GCF_900109545.1_IMG-taxon_2693429895_annotated_assembly/	9	15	Allostigmatella aurantiaca	Contig
+pseudogemmobacter_blasticus	GCF_003071405.1	1075	1075	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/071/405/GCF_003071405.1_ASM307140v1/	14	14	Pseudogemmobacter blasticus	Complete Genome
+photobacterium_phosphoreum	GCF_002954725.1	659	659	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/954/725/GCF_002954725.1_ASM295472v1/	14	14	Photobacterium phosphoreum	Scaffold
+thiocapsa_roseopersicina	GCF_900106925.1	1058	1058	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/106/925/GCF_900106925.1_IMG-taxon_2684622843_annotated_assembly/	14	14	Thiocapsa roseopersicina	Contig
+rhodoblastus_acidophilus	GCF_900187365.1	1074	1074	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/187/365/GCF_900187365.1_IMG-taxon_2724679731_annotated_assembly/	14	14	Rhodoblastus acidophilus	Contig
+proteus_hauseri	GCF_004116975.1	183417	183417	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/116/975/GCF_004116975.1_ASM411697v1/	13	13	Proteus hauseri	Complete Genome
+streptococcus_mitis	GCF_018603625.2	28037	28037	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/603/625/GCF_018603625.2_ASM1860362v2/	11	13	Streptococcus mitis	Complete Genome
+xanthobacter_flavus	GCF_027925205.1	281	281	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/925/205/GCF_027925205.1_ASM2792520v1/	13	13	Xanthobacter flavus	Scaffold
+rickettsia_sibirica_246	GCF_000166935.1	272951	35793	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/166/935/GCF_000166935.1_ASM16693v1/	11	12	Rickettsia sibirica 246	Complete Genome
+agrobacterium_radiobacter	GCF_040801995.1	362	362	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/040/801/995/GCF_040801995.1_ASM4080199v1/	12	12	Agrobacterium radiobacter	Contig
+rhodococcoides_fascians	GCF_030813815.1	1828	1828	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/813/815/GCF_030813815.1_ASM3081381v1/	12	12	Rhodococcoides fascians	Contig
+streptococcus_parasanguinis_atcc_15912	GCF_000164675.2	760570	1318	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/164/675/GCF_000164675.2_ASM16467v2/	11	11	Streptococcus parasanguinis ATCC 15912	Complete Genome
+streptococcus_oralis_atcc_35037	GCF_900637025.1	655813	1303	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/637/025/GCF_900637025.1_46338_H01/	10	11	Streptococcus oralis ATCC 35037	Complete Genome
+rhodocyclus_tenuis	GCF_009469755.1	1066	1066	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/469/755/GCF_009469755.1_ASM946975v1/	11	11	Rhodocyclus tenuis	Contig
+brevundimonas_diminuta	GCF_900445995.1	293	293	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/445/995/GCF_900445995.1_48290_B02/	10	11	Brevundimonas diminuta	Contig
+campylobacter_coli	GCF_009730395.1	195	195	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/730/395/GCF_009730395.1_ASM973039v1/	10	10	Campylobacter coli	Complete Genome
+vibrio_proteolyticus	GCF_053890595.1	671	671	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/053/890/595/GCF_053890595.1_ASM5389059v1/	10	10	Vibrio proteolyticus	Complete Genome
+methylosinus_trichosporium_ob3b	GCF_000178815.2	595536	426	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/178/815/GCF_000178815.2_ASM17881v2/	10	10	Methylosinus trichosporium OB3b	Contig
+pseudomonas_fragi	GCF_015476275.1	296	296	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/476/275/GCF_015476275.1_ASM1547627v1/	9	9	Pseudomonas fragi	Complete Genome
+pediococcus_acidilactici	GCF_016127815.1	1254	1254	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/127/815/GCF_016127815.1_ASM1612781v1/	9	9	Pediococcus acidilactici	Complete Genome
+streptococcus_equinus	GCF_049393805.1	1335	1335	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/049/393/805/GCF_049393805.1_ASM4939380v1/	9	9	Streptococcus equinus	Complete Genome
+listeria_ivanovii_ivanovii	GCF_000763515.1	202751	1638	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/763/515/GCF_000763515.1_ASM76351v1/	9	9	Listeria ivanovii subsp. ivanovii	Complete Genome
+treponema_phagedenis	GCF_008153345.1	162	162	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/153/345/GCF_008153345.1_ASM815334v1/	8	8	Treponema phagedenis	Complete Genome
+acidimicrobium_ferrooxidans_dsm_10331	GCF_000023265.1	525909	53635	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/023/265/GCF_000023265.1_ASM2326v1/	8	8	Acidimicrobium ferrooxidans DSM 10331	Complete Genome
+moritella_marina_atcc_15381	GCF_008931805.1	1202962	90736	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/931/805/GCF_008931805.1_ASM893180v1/	8	8	Moritella marina ATCC 15381	Complete Genome
+castellaniella_defragrans_65phen	GCF_000612685.1	1437824	75697	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/612/685/GCF_000612685.1_scf7180000000004/	8	8	Castellaniella defragrans 65Phen	Complete Genome
+vibrio_mimicus	GCF_900460385.1	674	674	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/460/385/GCF_900460385.1_42650_F01/	8	8	Vibrio mimicus	Contig
+malonomonas_rubra_dsm_5091	GCF_900142125.1	1122189	57040	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/142/125/GCF_900142125.1_IMG-taxon_2585428155_annotated_assembly/	8	8	Malonomonas rubra DSM 5091	Contig
+nostoc_commune_nies_4072	GCF_003113895.1	2005467	1178	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/113/895/GCF_003113895.1_ASM311389v1/	8	8	Nostoc commune NIES-4072	Scaffold

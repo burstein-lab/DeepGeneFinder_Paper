@@ -1,0 +1,42 @@
+{
+ "1-2kb": {
+  "target_not_eligible": 8741,
+  "ambiguous": 2075,
+  "low_identity": 17367,
+  "chimeric_or_supplementary": 696,
+  "clipped": 2274,
+  "kept": 8847
+ },
+ "2-5kb": {
+  "target_not_eligible": 5187,
+  "chimeric_or_supplementary": 883,
+  "ambiguous": 1589,
+  "clipped": 1604,
+  "low_identity": 6739,
+  "kept": 13998
+ },
+ "5-20kb": {
+  "chimeric_or_supplementary": 1213,
+  "target_not_eligible": 2999,
+  "clipped": 1351,
+  "low_identity": 407,
+  "ambiguous": 1079,
+  "kept": 11290
+ },
+ "20-100kb": {
+  "clipped": 381,
+  "ambiguous": 140,
+  "chimeric_or_supplementary": 638,
+  "target_not_eligible": 722,
+  "low_identity": 29,
+  "kept": 2178
+ },
+ ">=100kb": {
+  "chimeric_or_supplementary": 169,
+  "clipped": 83,
+  "target_not_eligible": 69,
+  "ambiguous": 10,
+  "low_identity": 4,
+  "kept": 364
+ }
+}

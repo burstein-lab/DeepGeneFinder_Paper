@@ -1,0 +1,49 @@
+{
+ "script": "code/ribo_ret/riboret_process.py",
+ "script_sha256": "98892c3d4ee2cfca3070225c3d6084d82298b083f934839cb3136e0d5f859eaf",
+ "reads": "SRR8156056 (RET_BWK), single-end 50 nt, from ENA",
+ "adapter": "CTGTAGGCACCATCAAT",
+ "adapter_pct_sampled": 93.1,
+ "cutadapt": {
+  "version": "5.2",
+  "options": "-a <adapter> -m 22 -M 45 (default error rate and overlap)"
+ },
+ "aligner": {
+  "name": "mappy (minimap2 Python binding)",
+  "version": "2.31",
+  "options": "preset sr, k=14, w=2, best_n=1; first hit only, primary, MAPQ >= 3, main contig"
+ },
+ "no_filtering": "no rRNA, tRNA or duplicate removal",
+ "trimmed_reads": 36500355,
+ "aligned_reads": 8077036,
+ "calibration_starts": 4235,
+ "min_reads_per_length": 20000,
+ "offset_search_nt": [
+  4,
+  21
+ ],
+ "kept_lengths_nt": [
+  28,
+  40
+ ],
+ "kept_reads": 8065597,
+ "offsets_nt": [
+  12,
+  21
+ ],
+ "offsets": {
+  "28": 12,
+  "29": 13,
+  "30": 14,
+  "31": 15,
+  "32": 16,
+  "33": 17,
+  "34": 18,
+  "35": 19,
+  "36": 20,
+  "37": 21,
+  "38": 21,
+  "39": 21,
+  "40": 19
+ }
+}

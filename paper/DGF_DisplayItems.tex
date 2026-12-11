@@ -1,0 +1,176 @@
+% =================================================================================================
+% DeepGeneFinder - display items of DGF.tex (3 figures + 3 tables, then Extended Data)
+% Build: bash build.sh (regenerates numbers*.tex and tab_*.tex from the result JSONs under data/,
+%        redraws the figures, then compiles the manuscript, its Supplementary Information and display items with pdflatex/bibtex)
+%
+% Every measured value is a macro from a generated numbers*.tex (numbers_article.tex keeps the few
+% documentation-sourced constants, each with its source). Do not type a number into the prose.
+% =================================================================================================
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{xr-hyper}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes. Display items},
+  pdfauthor={Asaf Zorea, David Burstein}}
+\externaldocument[S-]{DGF_Supplementary}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{microtype}
+\newcommand{\numword}[1]{\ifcase#1 zero\or one\or two\or three\or four\or five\or six\or seven\or eight\or nine\else #1\fi}
+
+\input{numbers}
+\input{numbers_article}
+\input{numbers_genus}   % genus-disjoint, table-11 primary-panel values (g-prefixed macros)
+\input{numbers_windowgrid}% the full window grid (make_window_grid.py)
+\input{numbers_archaea_f1}
+\input{numbers_gpuproj}% projected throughput on other GPUs (code/make_gpu_projection.py)
+
+\newcommand{\dgf}{DeepGeneFinder}
+
+\begin{document}
+% Display items of DGF.tex (main, then Extended Data); captions as in the manuscript.
+\begin{figure}[!htbp]
+\centering
+\makebox[\textwidth][c]{\includegraphics{diagrams/fig1_method_v7.pdf}}% native 172-mm size: labels stay >= 5 pt
+\caption{\textbf{DeepGeneFinder architecture and gene prediction.} \textbf{a},~Upstream and start-region encoders combine local sequence with ORF length and codon-position GC content. Upstream features are pooled over positions $-90$ to $-1$. Because the convolutions are dilated, these features depend on bases $-153$ to $+62$ relative to the start codon. The start-region encoder spans the first \ckptStartBp\,bp. \textbf{b},~Shared upstream encoding is followed by candidate scoring, start selection, overlap resolution and length-dependent thresholds. Conv, convolution; MLP, multilayer perceptron.}
+\label{fig:method}
+\end{figure}
+\clearpage
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Start-site prediction against start sites of curated Swiss-Prot proteins.} Precision, recall, micro-F$_1$ (F$_{1,\mu}$) and macro-F$_1$ (F$_{1,M}$) for start-site prediction across \gN\ genomes labeled using \gSpN\ start sites of curated Swiss-Prot proteins. Values are $\pm$ standard deviation (s.d.) over \ciNboot\ bootstrap resamples of genomes; for macro-F$_1$, $\pm$ s.d. among genomes.}
+\label{tab:starts}
+\small
+\renewcommand{\dgf}{DGF}% as in the manuscript's tables; the full name does not fit
+\input{tab_verified_starts_short}
+\end{table}
+\clearpage
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Gene and start-site prediction in \emph{E.~coli}.} Precision, recall and F$_1$ for \emph{E.~coli} gene prediction using two references: \ecoNgt\ EcoCyc-annotated genes in K-12 MG1655 and \rretN\ Ribo-RET-mapped initiation sites in BW25113. Values are $\pm$ s.d. over \ciNboot\ bootstrap resamples of genes (EcoCyc) or stops (Ribo-RET).}
+\label{tab:ecocyc}
+\footnotesize
+\setlength{\tabcolsep}{3pt}% P, R and F1 each +- s.d. in both blocks
+\renewcommand{\dgf}{DGF}% as in the manuscript's tables; the full name does not fit
+\input{tab_ecocyc_short}
+\end{table}
+\clearpage
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Accuracy and runtime on CAMI~II marine assemblies.} Gene-prediction F$_1$ and runtime on CAMI~II marine assemblies. P1 scores complete genes, and P2 also includes genes truncated at one contig edge. F$_1$ uses genus-disjoint gold-standard (\camiGsaNovelContigs\ contigs, \camiGsaNovelMbp\,Mbp) and MEGAHIT (\camiMhNovelContigs\ contigs, \camiMhNovelMbp\,Mbp) subsets. DGF's throughputs exclude its start-up, a constant \mtDgfStartupLo--\mtDgfStartupHi\,s per process (CUDA context and TensorRT engine loading). F$_1$ values are $\pm$ s.d. over 1,000 bootstrap resamples of source genomes.}
+\label{tab:cami}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\dgf}{DGF}% as in the manuscript's tables; the full name does not fit
+\input{../data/cami/tab_cami_main_tp}
+\end{table}
+\clearpage
+\begin{figure}[!htbp]
+\centering
+\includegraphics{figures/megahit_p2_short.pdf}
+\caption{\textbf{Accuracy and throughput on CAMI~II marine assemblies.} \textbf{a},~F$_1$ on MEGAHIT contigs from genera absent from DGF's training data, versus throughput on all contigs. Scores include genes truncated at one contig edge (protocol P2). The star marks the default model, and connected points show variants labeled by encoder width. \textbf{b},~Precision and recall on the same contigs, with F$_1$ contours.}
+\label{fig:speed}
+\end{figure}
+\clearpage
+\begin{figure}[!htbp]
+\centering
+\includegraphics{figures/mechanism_short.pdf}
+\caption{\textbf{Model responses to initiation-site perturbations.} \textbf{a},~Mean coding-score decrease after masking individual bases around \occlDevN\ annotated starts. Shading marks the Shine--Dalgarno region and start codon. \textbf{b},~Coding log-odds changes after motif insertion in \mechImplN\ genes. Spacing is measured from the motif's 3$'$ end to the start codon. The upper track shows how often annotated genes carry GGAGG at each spacing, relative to non-gene candidates.}
+\label{fig:mechanism}
+\end{figure}
+\clearpage
+\setcounter{figure}{0}\renewcommand{\figurename}{Extended Data Fig.}
+\begin{figure}[!htbp]
+\centering
+% Panel a: code/figures/fig_ablation_ab.py; panel b: code/figures/fig_ablation_ed.py. Side by side at native size
+% (labels stay >= 5 pt), tops aligned.
+\makebox[\textwidth][s]{\raisebox{-\height}{\includegraphics{figures/ablation_ed_ab.pdf}}\hfill
+\raisebox{-\height}{\includegraphics{figures/ablation_ed.pdf}}}
+\caption{\textbf{Design ablations evaluated by micro-F$_1$ against RefSeq.} \textbf{a},~All 15 combinations of the four encoder windows, trained with common settings and evaluated on 40 development genomes. \textbf{b},~F$_1$ gain from coding-potential rescoring on the \gN\ genus-disjoint genomes, by ORF length, by encoder width and window lengths.}
+\label{edfig:ablation}
+\end{figure}
+\clearpage
+\begin{figure}[!htbp]
+\centering
+\includegraphics{figures/pr_supp_genus.pdf}
+\caption{\textbf{Precision--recall curves against RefSeq annotations.} Evaluation on \gN\ genomes from genera absent from DGF training (exact matches, values in \hyperref[edtab:refseq]{Extended Data Table~\ref*{edtab:refseq}}). Each caller's curve ranks its calls by its own score and ends at its operating point (dot). The DeepGeneFinder curve (scores only) ranks candidates by DGF's score after selecting the best start per stop, including rescoring on contigs of 100\,kbp and larger, but before overlap resolution and length-dependent thresholds. The star marks DGF's final calls (full pipeline).}
+\label{edfig:refseq}
+\end{figure}
+\clearpage
+\begin{figure}[!htbp]
+\centering
+\includegraphics{figures/cami_length_ed.pdf}
+\caption{\textbf{CAMI~II performance by contig length.} F$_1$ on the gold-standard (\textbf{a},\,\textbf{b}) and MEGAHIT (\textbf{c},\,\textbf{d}) subsets for complete genes only (protocol P1; \textbf{a},\,\textbf{c}) and including genes truncated at one contig edge (protocol P2; \textbf{b},\,\textbf{d}). The vertical axis is logarithmic in 1\,$-$\,F$_1$. Numbers under the length labels give the contigs in each stratum. Evaluation follows \hyperref[tab:cami]{Table~\ref*{tab:cami}}.}
+\label{edfig:camilength}
+\end{figure}
+\clearpage
+\begin{figure}[!htbp]
+\centering
+\includegraphics{figures/runtime_ed_mh.pdf}
+\caption{\textbf{Runtime by processing stage.} Stage contributions to median process time over five runs on the MEGAHIT subsample. Partial-gene calling, coding-potential rescoring and automatic genetic-code selection are enabled.}
+\label{edfig:profile}
+\end{figure}
+
+\begin{figure}[p]
+\centering
+\includegraphics{figures/pr_ed.pdf}
+\caption{\textbf{Precision--recall curves.} \textbf{a},~Start sites of curated Swiss-Prot proteins in the \gN\ genus-disjoint genomes. \textbf{b},~The subset of starts linked to proteins with experimental evidence of existence. \textbf{c},~\emph{E.~coli} K-12 against the EcoCyc-linked annotation. \textbf{d},~Ribo-RET initiation sites in \emph{E.~coli} BW25113. \textbf{e},\,\textbf{f},~CAMI~II gold-standard and MEGAHIT assemblies, genus-disjoint subsets, P1. Panels a, b and d use the start-site metric and c, e and f exact gene matches. Each caller's curve ranks its calls by its own score and ends at its operating point (dot). The DeepGeneFinder curve (scores only) ranks candidates by DGF's score after selecting the best start per stop, including rescoring on contigs of 100\,kbp and larger, but before overlap resolution and length-dependent thresholds. The star marks DGF's final calls (full pipeline).}
+\label{edfig:pr}
+\end{figure}
+
+\clearpage
+\begin{figure}[!htbp]
+\centering
+\includegraphics{figures/mechanism_ed.pdf}
+\caption{\textbf{Start-codon and lineage effects on model scores.} \textbf{a},~Coding log-odds after setting the start codon to ATG, GTG or TTG in the \mechImplN\ genes from \hyperref[fig:mechanism]{Fig.~\ref*{fig:mechanism}b}, with or without AGGAGG at a \mechCodSpacer-nt spacer. Numbers give the motif's gain in log-odds. \textbf{b},~Upstream masking effects in \numword{\mechBactN} Bacteroidota genomes and \mechOtherGenomesN\ genomes from \numword{\mechOtherPhylaN} other phyla, with shaded 95\% bootstrap intervals (Bacteroidota) and ranges across phyla (other phyla). The bar marks the Shine--Dalgarno (SD) region.}
+\label{edfig:mechanism}
+\end{figure}
+
+\clearpage
+\setcounter{table}{0}\renewcommand{\tablename}{Extended Data Table}
+% The PE=1 subset of Table 1 (make_paper_genus.py -> tab_pe1_starts.tex)
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Start-site accuracy for proteins with experimental evidence.} Start-site precision, recall and micro-F$_1$ for \gPeN\ start sites of curated Swiss-Prot proteins with experimental evidence of existence (UniProt PE=1), spanning \gPeGenN\ genomes from \hyperref[tab:starts]{Table~\ref*{tab:starts}}. PE=1 supports protein existence, not necessarily the initiating residue. Values are $\pm$ s.d. over \ciNboot\ bootstrap resamples of genomes, as in \hyperref[tab:starts]{Table~\ref*{tab:starts}}.}
+\label{edtab:pe1}
+\small
+\renewcommand{\dgf}{DGF}% as in the manuscript's tables
+\input{tab_pe1_starts}
+\end{table}
+
+\begin{table}[p]
+\centering
+\caption{\textbf{Agreement with RefSeq annotations.} Exact-match precision, recall, micro-F$_1$ (F$_{1,\mu}$) and macro-F$_1$ (F$_{1,M}$) on \gN\ genomes from genera absent from DGF training, $\pm$ s.d. as in \hyperref[tab:starts]{Table~\ref*{tab:starts}}. RefSeq uses NCBI's annotation pipeline (PGAP), which combines protein homology with GeneMarkS-2+ predictions.}
+\label{edtab:refseq}
+\small
+\renewcommand{\dgf}{DGF}% as in the manuscript's tables
+\input{tab_gene_sets}
+\end{table}
+
+
+% Extended Data Table 3: computational resources of the Table 3 runs (CPUs, RAM, GPU; code/cami/build_tables.py,
+% write_resources_tex)
+\begin{table}[p]
+\centering
+\caption{\textbf{Computational resources on CAMI~II.} Mean number of logical CPUs in use (CPU time divided by wall time), peak resident memory (RAM) and peak GPU memory (--, no GPU) in the runs of \hyperref[tab:cami]{Table~\ref*{tab:cami}}. Callers that take a thread count were given all \mtMhDgfThreads\ logical CPUs. DGF's peak GPU memory was sampled every 20\,ms. Parameters, number of network parameters (--, no neural network).}
+\label{edtab:resources}
+\small
+\renewcommand{\dgf}{DGF}
+\input{../data/cami/tab_cami_resources}
+\end{table}
+
+% Archaea (code/archaea/make_ed_table.py -> tab_aoa_ed_short.tex)
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Generalization to archaea.} Mean exact-boundary F$_1$ ($\pm$ s.d. among genomes) against NCBI annotations for \arcN\ archaeal genomes, each from a different genus, and by NCBI class.}
+\label{edtab:archaea}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tab_aoa_ed_short}
+\end{table}
+% (no \bibliography: the display items cite no references)
+\end{document}

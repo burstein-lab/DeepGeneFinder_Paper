@@ -1,0 +1,1125 @@
+{
+ "description": "Wall-time breakdown of one dgf_infer process (production C++/TensorRT engine), medians of 5 interleaved reps; % = stage median / median process wall. Extended Data Fig. 4 draws megahit_on (MEGAHIT assembly, partial genes on; code/figures/fig_runtime_ed.py --megahit-only).",
+ "method": "(every segment is on the main thread's critical path, so they sum to the process wall):\n  * spawn -> reaped is the process wall (CLOCK_MONOTONIC; the startup trace uses the same clock).\n  * start-up from the DGF_STARTUP_TRACE marks: spawn -> `main` (exec + dynamic libraries), `main` ->\n    `ctx_warm_joined` (CUDA init + context, on a helper thread while the sidecar is read), `ctx_warm_joined` ->\n    `pipeline_ctor_end` (TensorRT engine deserialisation, buffers, re-ranker), -> `run_start` (warm-up inference).\n  * the run (`run_start` -> `run_end`) from the arrival time of each DGF_STAGE_PROFILE line on stderr (unbuffered;\n    a stage prints when it ends): a segment is the time from the previous stage group's last line to this group's\n    last line. The scoring segment (encoder + start tower, incl. prep/gaps) is one wall segment; the DGF\n    pooling/projection kernels' share of GPU kernel time (nsys run) is reported beside it, not as a wall segment. The exposed wait on the stream\n    worker (`scores_to_predictions`) is split by the worker's own component times (re-rank, partial genes, the rest =\n    per-stop argmax + WIS + length thresholds). After it: post-processing finish (`[pp] post_processing_ms`: the\n    partial-gene finish with partial genes on, the post-processing tail otherwise) and output writing (the rest).\n  * `run_end` -> reaped = teardown (flush + `_Exit` + reaping; the engine releases the GPU driver after the reap,\n    so a back-to-back next process overlaps it).\nWork that overlaps the critical path (FASTA prefetch during start-up, the stream workers) is reported separately\nunder \"overlapped\" and is not part of the bar.",
+ "reps": 5,
+ "model": "lean_cl1_edge",
+ "model_set": "edge",
+ "binary": "gene_finder_cpp/build/dgf_infer",
+ "binary_sha256": "9a54f7f3cd68e2e8725d81036c99a666f10ab14e411f1daaeaf3eba5e73926b1",
+ "repo_commit": "1eaac74",
+ "flags": "-q --pipelines 1 [--partial-genes], genetic code auto, GFF3 output",
+ "measured": {
+  "started": "2026-10-27 22:21:42",
+  "finished": "2026-10-27 22:23:33"
+ },
+ "power": {
+  "platform_profile": [
+   "performance"
+  ],
+  "enforced_power_limit": [
+   "156.18 W",
+   "158.60 W",
+   "158.99 W",
+   "159.01 W",
+   "166.83 W",
+   "167.40 W",
+   "167.88 W",
+   "170.44 W",
+   "170.79 W",
+   "174.84 W",
+   "174.98 W",
+   "175.00 W"
+  ],
+  "max_compute_apps_other": 0,
+  "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "driver": "580.178.04"
+ },
+ "inputs": {
+  "genome": {
+   "fasta": "data/external/runtime_rep/caldicellulosiruptor_saccharolyticus_dsm_8903.fasta",
+   "bp": 2970275,
+   "contigs": 1
+  },
+  "megahit": {
+   "fasta": "data/cami/contigs/megahit.fa",
+   "bp": 310536225,
+   "contigs": 36677
+  }
+ },
+ "stage_labels": [
+  {
+   "key": "startup_process",
+   "label": "Start-up: process + libraries",
+   "group": "startup",
+   "code": "spawn -> [trace] main"
+  },
+  {
+   "key": "startup_cuda",
+   "label": "Start-up: CUDA context",
+   "group": "startup",
+   "code": "[trace] main -> ctx_warm_joined (cuInit, context; sidecar / re-ranker / partial bundle read meanwhile)"
+  },
+  {
+   "key": "startup_engines",
+   "label": "Start-up: TensorRT engines",
+   "group": "startup",
+   "code": "[trace] ctx_warm_joined -> pipeline_ctor_end (sp_runtime_created, sp_enc_deserialized, sp_fus_deserialized, sp_engines_loaded, pipe_buffers, reranker_load)"
+  },
+  {
+   "key": "startup_warmup",
+   "label": "Start-up: warm-up",
+   "group": "startup",
+   "code": "[trace] pipeline_ctor_end -> run_start (warmup_seq_built ... warmup_end: one encoder tile + 4 kb)"
+  },
+  {
+   "key": "fasta",
+   "label": "FASTA read + clean",
+   "group": "input",
+   "code": "[stage] clean_sequences (exposed wait for the FASTA read + clean prefetched during start-up)"
+  },
+  {
+   "key": "classify",
+   "label": "Genetic-code classify",
+   "group": "input",
+   "code": "[stage] classify (codon-table classifier, GPU) plus, when the engine classifies during start-up ('classified in setup'), [trace] prefetch_joined -> preclassify_end, taken out of the warm-up"
+  },
+  {
+   "key": "orf",
+   "label": "ORF finder",
+   "group": "input",
+   "code": "[stage+] seq2bit_encode, orf_find_upload_d2h, [stage] n_filter, [stage+] canonical_sort (canon.*), sp_grouping"
+  },
+  {
+   "key": "scoring",
+   "label": "Scoring (upstream and start encoders, incl. input preparation)",
+   "group": "network",
+   "code": "[stage+] sp_prep_wait + sp_score (score_single_pass_total): TensorRT encoder and start-tower/fusion engines, the DGF pooling/projection kernels, input prep, launches, GPU gaps"
+  },
+  {
+   "key": "partial",
+   "label": "Partial genes",
+   "group": "post",
+   "code": "share of the exposed scores_to_predictions wait: [partial] total_ms / worker wall; plus [pp] post_processing_ms (the partial-gene finish) with partial genes on"
+  },
+  {
+   "key": "wis",
+   "label": "Post-processing (re-ranker, interval scheduling, threshold)",
+   "group": "post",
+   "code": "rest of the exposed scores_to_predictions wait (per-stop argmax, WIS, length thresholds) plus its re-rank share (streamed post-processing: >= 512 contigs or 12 Mbp); plus [pp] post_processing_ms with partial genes off (unstreamed: re-rank, WIS, thresholds in one step, not split by the engine)"
+  },
+  {
+   "key": "output",
+   "label": "Output writing",
+   "group": "output",
+   "code": "scores_to_predictions -> [trace] run_end minus post_processing_ms (GFF3 writer)"
+  },
+  {
+   "key": "teardown",
+   "label": "Teardown",
+   "group": "output",
+   "code": "[trace] run_end -> reaped (flush, _Exit; driver release deferred)"
+  }
+ ],
+ "configs": {
+  "genome_off": {
+   "input": "genome",
+   "input_label": "whole genome",
+   "partial_genes": false,
+   "n_runs": 5,
+   "pooling_gpu": {
+    "ms": 7.13,
+    "pct_of_gpu_kernel_time": 14.13,
+    "gpu_kernel_ms": 50.46,
+    "basis": "nsys GPU time of pool_amortized_* + project_rows_* / all kernels, one nsys run"
+   },
+   "wall_ms": 251.2,
+   "wall_min_ms": 229.24,
+   "run_ms": 62.87,
+   "sum_of_stage_medians_ms": 249.55,
+   "mbp_per_s_wall": 11.82,
+   "peak_rss_mb": 339.4,
+   "stages": [
+    {
+     "key": "startup_process",
+     "label": "Start-up: process + libraries",
+     "group": "startup",
+     "code": "spawn -> [trace] main",
+     "ms": 2.7,
+     "pct_wall": 1.07,
+     "min_ms": 1.87,
+     "max_ms": 3.0
+    },
+    {
+     "key": "startup_cuda",
+     "label": "Start-up: CUDA context",
+     "group": "startup",
+     "code": "[trace] main -> ctx_warm_joined (cuInit, context; sidecar / re-ranker / partial bundle read meanwhile)",
+     "ms": 136.93,
+     "pct_wall": 54.51,
+     "min_ms": 120.55,
+     "max_ms": 141.83
+    },
+    {
+     "key": "startup_engines",
+     "label": "Start-up: TensorRT engines",
+     "group": "startup",
+     "code": "[trace] ctx_warm_joined -> pipeline_ctor_end (sp_runtime_created, sp_enc_deserialized, sp_fus_deserialized, sp_engines_loaded, pipe_buffers, reranker_load)",
+     "ms": 27.33,
+     "pct_wall": 10.88,
+     "min_ms": 26.19,
+     "max_ms": 32.91
+    },
+    {
+     "key": "startup_warmup",
+     "label": "Start-up: warm-up",
+     "group": "startup",
+     "code": "[trace] pipeline_ctor_end -> run_start (warmup_seq_built ... warmup_end: one encoder tile + 4 kb)",
+     "ms": 17.59,
+     "pct_wall": 7.0,
+     "min_ms": 16.11,
+     "max_ms": 19.58
+    },
+    {
+     "key": "fasta",
+     "label": "FASTA read + clean",
+     "group": "input",
+     "code": "[stage] clean_sequences (exposed wait for the FASTA read + clean prefetched during start-up)",
+     "ms": 0.06,
+     "pct_wall": 0.02,
+     "min_ms": 0.04,
+     "max_ms": 0.1
+    },
+    {
+     "key": "classify",
+     "label": "Genetic-code classify",
+     "group": "input",
+     "code": "[stage] classify (codon-table classifier, GPU) plus, when the engine classifies during start-up ('classified in setup'), [trace] prefetch_joined -> preclassify_end, taken out of the warm-up",
+     "ms": 1.99,
+     "pct_wall": 0.79,
+     "min_ms": 1.82,
+     "max_ms": 3.2
+    },
+    {
+     "key": "orf",
+     "label": "ORF finder",
+     "group": "input",
+     "code": "[stage+] seq2bit_encode, orf_find_upload_d2h, [stage] n_filter, [stage+] canonical_sort (canon.*), sp_grouping",
+     "ms": 2.68,
+     "pct_wall": 1.07,
+     "min_ms": 2.21,
+     "max_ms": 2.93
+    },
+    {
+     "key": "scoring",
+     "label": "Scoring (upstream and start encoders, incl. input preparation)",
+     "group": "network",
+     "code": "[stage+] sp_prep_wait + sp_score (score_single_pass_total): TensorRT encoder and start-tower/fusion engines, the DGF pooling/projection kernels, input prep, launches, GPU gaps",
+     "ms": 47.49,
+     "pct_wall": 18.91,
+     "min_ms": 47.02,
+     "max_ms": 48.92
+    },
+    {
+     "key": "partial",
+     "label": "Partial genes",
+     "group": "post",
+     "code": "share of the exposed scores_to_predictions wait: [partial] total_ms / worker wall; plus [pp] post_processing_ms (the partial-gene finish) with partial genes on",
+     "ms": 0.0,
+     "pct_wall": 0.0,
+     "min_ms": 0.0,
+     "max_ms": 0.0
+    },
+    {
+     "key": "wis",
+     "label": "Post-processing (re-ranker, interval scheduling, threshold)",
+     "group": "post",
+     "code": "rest of the exposed scores_to_predictions wait (per-stop argmax, WIS, length thresholds) plus its re-rank share (streamed post-processing: >= 512 contigs or 12 Mbp); plus [pp] post_processing_ms with partial genes off (unstreamed: re-rank, WIS, thresholds in one step, not split by the engine)",
+     "ms": 8.94,
+     "pct_wall": 3.56,
+     "min_ms": 8.39,
+     "max_ms": 9.96
+    },
+    {
+     "key": "output",
+     "label": "Output writing",
+     "group": "output",
+     "code": "scores_to_predictions -> [trace] run_end minus post_processing_ms (GFF3 writer)",
+     "ms": 3.27,
+     "pct_wall": 1.3,
+     "min_ms": 1.25,
+     "max_ms": 3.65
+    },
+    {
+     "key": "teardown",
+     "label": "Teardown",
+     "group": "output",
+     "code": "[trace] run_end -> reaped (flush, _Exit; driver release deferred)",
+     "ms": 0.58,
+     "pct_wall": 0.23,
+     "min_ms": 0.48,
+     "max_ms": 0.73
+    }
+   ],
+   "overlapped_ms": {
+    "worker_wall_ms": 0.0,
+    "worker_rerank_ms": 0.0,
+    "worker_partial_ms": 0.0,
+    "pp_stream_worker_ms": 0.0,
+    "v3_stream_worker_ms": 0.0,
+    "fasta_clean_on_helper_ms": 6.55
+   },
+   "nsys": {
+    "recorded": true,
+    "pooling_kernels": {
+     "project_rows_kernel": {
+      "ms": 3.6037,
+      "n": 7
+     },
+     "pool_amortized_reg2_kernel": {
+      "ms": 3.5254,
+      "n": 10
+     }
+    },
+    "top_kernels": [
+     {
+      "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_wa",
+      "ms": 27.7726,
+      "n": 108
+     },
+     {
+      "name": "sm80_xmma_gemm_f16f16_f16f16_f16_nn_n_tilesize256x128x32_stage3_warpsize4x2x1_tensor16x8x1",
+      "ms": 3.6457,
+      "n": 54
+     },
+     {
+      "name": "project_rows_kernel",
+      "ms": 3.6037,
+      "n": 7
+     },
+     {
+      "name": "pool_amortized_reg2_kernel",
+      "ms": 3.5254,
+      "n": 10
+     },
+     {
+      "name": "sm75_xmma_fprop_implicit_gemm_indexed_wo_smem_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x",
+      "ms": 2.763,
+      "n": 54
+     },
+     {
+      "name": "rescore_seg",
+      "ms": 2.2732,
+      "n": 2
+     },
+     {
+      "name": "proj_kernel",
+      "ms": 1.8619,
+      "n": 10
+     },
+     {
+      "name": "tail_kernel",
+      "ms": 1.4849,
+      "n": 10
+     },
+     {
+      "name": "start_pool_kernel",
+      "ms": 0.8504,
+      "n": 10
+     },
+     {
+      "name": "_ZN3dgf56_GLOBAL__N__12e8c339__2...",
+      "ms": 0.4942,
+      "n": 2
+     },
+     {
+      "name": "copyPackedKernel",
+      "ms": 0.4629,
+      "n": 54
+     },
+     {
+      "name": "_ZN3dgf56_GLOBAL__N__12e8c339__1...",
+      "ms": 0.404,
+      "n": 2
+     }
+    ]
+   },
+   "power": [
+    {
+     "enforced_power_limit": "158.99 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "175.00 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "174.98 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "166.83 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "175.00 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    }
+   ]
+  },
+  "genome_on": {
+   "input": "genome",
+   "input_label": "whole genome",
+   "partial_genes": true,
+   "n_runs": 5,
+   "pooling_gpu": {
+    "ms": 8.28,
+    "pct_of_gpu_kernel_time": 12.68,
+    "gpu_kernel_ms": 65.33,
+    "basis": "nsys GPU time of pool_amortized_* + project_rows_* / all kernels, one nsys run"
+   },
+   "wall_ms": 247.73,
+   "wall_min_ms": 223.47,
+   "run_ms": 64.18,
+   "sum_of_stage_medians_ms": 242.1,
+   "mbp_per_s_wall": 11.99,
+   "peak_rss_mb": 344.8,
+   "stages": [
+    {
+     "key": "startup_process",
+     "label": "Start-up: process + libraries",
+     "group": "startup",
+     "code": "spawn -> [trace] main",
+     "ms": 2.88,
+     "pct_wall": 1.16,
+     "min_ms": 2.77,
+     "max_ms": 2.99
+    },
+    {
+     "key": "startup_cuda",
+     "label": "Start-up: CUDA context",
+     "group": "startup",
+     "code": "[trace] main -> ctx_warm_joined (cuInit, context; sidecar / re-ranker / partial bundle read meanwhile)",
+     "ms": 129.23,
+     "pct_wall": 52.17,
+     "min_ms": 114.95,
+     "max_ms": 138.9
+    },
+    {
+     "key": "startup_engines",
+     "label": "Start-up: TensorRT engines",
+     "group": "startup",
+     "code": "[trace] ctx_warm_joined -> pipeline_ctor_end (sp_runtime_created, sp_enc_deserialized, sp_fus_deserialized, sp_engines_loaded, pipe_buffers, reranker_load)",
+     "ms": 25.54,
+     "pct_wall": 10.31,
+     "min_ms": 21.9,
+     "max_ms": 28.68
+    },
+    {
+     "key": "startup_warmup",
+     "label": "Start-up: warm-up",
+     "group": "startup",
+     "code": "[trace] pipeline_ctor_end -> run_start (warmup_seq_built ... warmup_end: one encoder tile + 4 kb)",
+     "ms": 18.14,
+     "pct_wall": 7.32,
+     "min_ms": 17.47,
+     "max_ms": 27.89
+    },
+    {
+     "key": "fasta",
+     "label": "FASTA read + clean",
+     "group": "input",
+     "code": "[stage] clean_sequences (exposed wait for the FASTA read + clean prefetched during start-up)",
+     "ms": 0.04,
+     "pct_wall": 0.02,
+     "min_ms": 0.03,
+     "max_ms": 0.07
+    },
+    {
+     "key": "classify",
+     "label": "Genetic-code classify",
+     "group": "input",
+     "code": "[stage] classify (codon-table classifier, GPU) plus, when the engine classifies during start-up ('classified in setup'), [trace] prefetch_joined -> preclassify_end, taken out of the warm-up",
+     "ms": 1.95,
+     "pct_wall": 0.79,
+     "min_ms": 1.88,
+     "max_ms": 2.16
+    },
+    {
+     "key": "orf",
+     "label": "ORF finder",
+     "group": "input",
+     "code": "[stage+] seq2bit_encode, orf_find_upload_d2h, [stage] n_filter, [stage+] canonical_sort (canon.*), sp_grouping",
+     "ms": 2.78,
+     "pct_wall": 1.12,
+     "min_ms": 2.44,
+     "max_ms": 3.7
+    },
+    {
+     "key": "scoring",
+     "label": "Scoring (upstream and start encoders, incl. input preparation)",
+     "group": "network",
+     "code": "[stage+] sp_prep_wait + sp_score (score_single_pass_total): TensorRT encoder and start-tower/fusion engines, the DGF pooling/projection kernels, input prep, launches, GPU gaps",
+     "ms": 48.05,
+     "pct_wall": 19.39,
+     "min_ms": 46.93,
+     "max_ms": 48.4
+    },
+    {
+     "key": "partial",
+     "label": "Partial genes",
+     "group": "post",
+     "code": "share of the exposed scores_to_predictions wait: [partial] total_ms / worker wall; plus [pp] post_processing_ms (the partial-gene finish) with partial genes on",
+     "ms": 9.34,
+     "pct_wall": 3.77,
+     "min_ms": 8.46,
+     "max_ms": 10.73
+    },
+    {
+     "key": "wis",
+     "label": "Post-processing (re-ranker, interval scheduling, threshold)",
+     "group": "post",
+     "code": "rest of the exposed scores_to_predictions wait (per-stop argmax, WIS, length thresholds) plus its re-rank share (streamed post-processing: >= 512 contigs or 12 Mbp); plus [pp] post_processing_ms with partial genes off (unstreamed: re-rank, WIS, thresholds in one step, not split by the engine)",
+     "ms": 0.0,
+     "pct_wall": 0.0,
+     "min_ms": 0.0,
+     "max_ms": 0.0
+    },
+    {
+     "key": "output",
+     "label": "Output writing",
+     "group": "output",
+     "code": "scores_to_predictions -> [trace] run_end minus post_processing_ms (GFF3 writer)",
+     "ms": 3.45,
+     "pct_wall": 1.39,
+     "min_ms": 1.93,
+     "max_ms": 4.26
+    },
+    {
+     "key": "teardown",
+     "label": "Teardown",
+     "group": "output",
+     "code": "[trace] run_end -> reaped (flush, _Exit; driver release deferred)",
+     "ms": 0.7,
+     "pct_wall": 0.28,
+     "min_ms": 0.66,
+     "max_ms": 2.52
+    }
+   ],
+   "overlapped_ms": {
+    "worker_wall_ms": 0.0,
+    "worker_rerank_ms": 0.0,
+    "worker_partial_ms": 5.15,
+    "pp_stream_worker_ms": 0.0,
+    "v3_stream_worker_ms": 0.0,
+    "fasta_clean_on_helper_ms": 6.67
+   },
+   "nsys": {
+    "recorded": true,
+    "pooling_kernels": {
+     "project_rows_kernel": {
+      "ms": 4.2595,
+      "n": 7
+     },
+     "pool_amortized_reg2_kernel": {
+      "ms": 4.0211,
+      "n": 10
+     }
+    },
+    "top_kernels": [
+     {
+      "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_wa",
+      "ms": 37.9553,
+      "n": 108
+     },
+     {
+      "name": "project_rows_kernel",
+      "ms": 4.2595,
+      "n": 7
+     },
+     {
+      "name": "pool_amortized_reg2_kernel",
+      "ms": 4.0211,
+      "n": 10
+     },
+     {
+      "name": "sm80_xmma_gemm_f16f16_f16f16_f16_nn_n_tilesize256x128x32_stage3_warpsize4x2x1_tensor16x8x1",
+      "ms": 3.7263,
+      "n": 54
+     },
+     {
+      "name": "rescore_seg",
+      "ms": 3.5987,
+      "n": 2
+     },
+     {
+      "name": "sm75_xmma_fprop_implicit_gemm_indexed_wo_smem_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x",
+      "ms": 2.9409,
+      "n": 54
+     },
+     {
+      "name": "proj_kernel",
+      "ms": 2.0196,
+      "n": 10
+     },
+     {
+      "name": "tail_kernel",
+      "ms": 2.0132,
+      "n": 10
+     },
+     {
+      "name": "start_pool_kernel",
+      "ms": 1.1621,
+      "n": 10
+     },
+     {
+      "name": "_ZN3dgf56_GLOBAL__N__12e8c339__2...",
+      "ms": 0.7095,
+      "n": 2
+     },
+     {
+      "name": "copyPackedKernel",
+      "ms": 0.5951,
+      "n": 54
+     },
+     {
+      "name": "_ZN3dgf56_GLOBAL__N__12e8c339__1...",
+      "ms": 0.5813,
+      "n": 2
+     }
+    ]
+   },
+   "power": [
+    {
+     "enforced_power_limit": "167.88 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "167.40 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "174.98 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "158.60 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "175.00 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    }
+   ]
+  },
+  "megahit_off": {
+   "input": "megahit",
+   "input_label": "metagenome (CAMI II MEGAHIT)",
+   "partial_genes": false,
+   "n_runs": 5,
+   "pooling_gpu": {
+    "ms": 846.85,
+    "pct_of_gpu_kernel_time": 8.25,
+    "gpu_kernel_ms": 10268.55,
+    "basis": "nsys GPU time of pool_amortized_* + project_rows_* / all kernels, one nsys run"
+   },
+   "wall_ms": 5962.69,
+   "wall_min_ms": 5895.31,
+   "run_ms": 5767.19,
+   "sum_of_stage_medians_ms": 5965.26,
+   "mbp_per_s_wall": 52.08,
+   "peak_rss_mb": 1578.1,
+   "stages": [
+    {
+     "key": "startup_process",
+     "label": "Start-up: process + libraries",
+     "group": "startup",
+     "code": "spawn -> [trace] main",
+     "ms": 2.89,
+     "pct_wall": 0.05,
+     "min_ms": 2.65,
+     "max_ms": 2.95
+    },
+    {
+     "key": "startup_cuda",
+     "label": "Start-up: CUDA context",
+     "group": "startup",
+     "code": "[trace] main -> ctx_warm_joined (cuInit, context; sidecar / re-ranker / partial bundle read meanwhile)",
+     "ms": 149.65,
+     "pct_wall": 2.51,
+     "min_ms": 137.68,
+     "max_ms": 159.67
+    },
+    {
+     "key": "startup_engines",
+     "label": "Start-up: TensorRT engines",
+     "group": "startup",
+     "code": "[trace] ctx_warm_joined -> pipeline_ctor_end (sp_runtime_created, sp_enc_deserialized, sp_fus_deserialized, sp_engines_loaded, pipe_buffers, reranker_load)",
+     "ms": 25.74,
+     "pct_wall": 0.43,
+     "min_ms": 23.11,
+     "max_ms": 34.84
+    },
+    {
+     "key": "startup_warmup",
+     "label": "Start-up: warm-up",
+     "group": "startup",
+     "code": "[trace] pipeline_ctor_end -> run_start (warmup_seq_built ... warmup_end: one encoder tile + 4 kb)",
+     "ms": 14.04,
+     "pct_wall": 0.24,
+     "min_ms": 13.05,
+     "max_ms": 16.1
+    },
+    {
+     "key": "fasta",
+     "label": "FASTA read + clean",
+     "group": "input",
+     "code": "[stage] clean_sequences (exposed wait for the FASTA read + clean prefetched during start-up)",
+     "ms": 0.03,
+     "pct_wall": 0.0,
+     "min_ms": 0.03,
+     "max_ms": 0.05
+    },
+    {
+     "key": "classify",
+     "label": "Genetic-code classify",
+     "group": "input",
+     "code": "[stage] classify (codon-table classifier, GPU) plus, when the engine classifies during start-up ('classified in setup'), [trace] prefetch_joined -> preclassify_end, taken out of the warm-up",
+     "ms": 63.19,
+     "pct_wall": 1.06,
+     "min_ms": 62.25,
+     "max_ms": 65.73
+    },
+    {
+     "key": "orf",
+     "label": "ORF finder",
+     "group": "input",
+     "code": "[stage+] seq2bit_encode, orf_find_upload_d2h, [stage] n_filter, [stage+] canonical_sort (canon.*), sp_grouping",
+     "ms": 97.85,
+     "pct_wall": 1.64,
+     "min_ms": 92.87,
+     "max_ms": 108.85
+    },
+    {
+     "key": "scoring",
+     "label": "Scoring (upstream and start encoders, incl. input preparation)",
+     "group": "network",
+     "code": "[stage+] sp_prep_wait + sp_score (score_single_pass_total): TensorRT encoder and start-tower/fusion engines, the DGF pooling/projection kernels, input prep, launches, GPU gaps",
+     "ms": 5572.94,
+     "pct_wall": 93.46,
+     "min_ms": 5503.13,
+     "max_ms": 5621.52
+    },
+    {
+     "key": "partial",
+     "label": "Partial genes",
+     "group": "post",
+     "code": "share of the exposed scores_to_predictions wait: [partial] total_ms / worker wall; plus [pp] post_processing_ms (the partial-gene finish) with partial genes on",
+     "ms": 0.0,
+     "pct_wall": 0.0,
+     "min_ms": 0.0,
+     "max_ms": 0.0
+    },
+    {
+     "key": "wis",
+     "label": "Post-processing (re-ranker, interval scheduling, threshold)",
+     "group": "post",
+     "code": "rest of the exposed scores_to_predictions wait (per-stop argmax, WIS, length thresholds) plus its re-rank share (streamed post-processing: >= 512 contigs or 12 Mbp); plus [pp] post_processing_ms with partial genes off (unstreamed: re-rank, WIS, thresholds in one step, not split by the engine)",
+     "ms": 7.51,
+     "pct_wall": 0.13,
+     "min_ms": 6.73,
+     "max_ms": 8.46
+    },
+    {
+     "key": "output",
+     "label": "Output writing",
+     "group": "output",
+     "code": "scores_to_predictions -> [trace] run_end minus post_processing_ms (GFF3 writer)",
+     "ms": 30.25,
+     "pct_wall": 0.51,
+     "min_ms": 26.59,
+     "max_ms": 32.05
+    },
+    {
+     "key": "teardown",
+     "label": "Teardown",
+     "group": "output",
+     "code": "[trace] run_end -> reaped (flush, _Exit; driver release deferred)",
+     "ms": 1.17,
+     "pct_wall": 0.02,
+     "min_ms": 0.84,
+     "max_ms": 1.56
+    }
+   ],
+   "overlapped_ms": {
+    "worker_wall_ms": 1068.74,
+    "worker_rerank_ms": 761.83,
+    "worker_partial_ms": 0.0,
+    "pp_stream_worker_ms": 1068.73,
+    "v3_stream_worker_ms": 0.0,
+    "fasta_clean_on_helper_ms": 53.32
+   },
+   "nsys": {
+    "recorded": true,
+    "pooling_kernels": {
+     "project_rows_kernel": {
+      "ms": 405.7217,
+      "n": 627
+     },
+     "pool_amortized_reg2_kernel": {
+      "ms": 441.1301,
+      "n": 1145
+     }
+    },
+    "top_kernels": [
+     {
+      "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_wa",
+      "ms": 6050.4649,
+      "n": 111152
+     },
+     {
+      "name": "sm80_xmma_gemm_f16f16_f16f16_f16_nn_n_tilesize256x128x32_stage3_warpsize4x2x1_tensor16x8x1",
+      "ms": 690.7078,
+      "n": 55576
+     },
+     {
+      "name": "sm75_xmma_fprop_implicit_gemm_indexed_wo_smem_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x",
+      "ms": 584.8058,
+      "n": 55576
+     },
+     {
+      "name": "pool_amortized_reg2_kernel",
+      "ms": 441.1301,
+      "n": 1145
+     },
+     {
+      "name": "rescore_seg",
+      "ms": 406.3479,
+      "n": 147
+     },
+     {
+      "name": "project_rows_kernel",
+      "ms": 405.7217,
+      "n": 627
+     },
+     {
+      "name": "proj_kernel",
+      "ms": 258.8674,
+      "n": 1145
+     },
+     {
+      "name": "permutationKernelPLC3",
+      "ms": 237.6889,
+      "n": 55576
+     },
+     {
+      "name": "__myl_Gat_0xf3535bdcaf479c0280c85480960aa9a9",
+      "ms": 232.5273,
+      "n": 55348
+     },
+     {
+      "name": "copyPackedKernel",
+      "ms": 224.4283,
+      "n": 56284
+     },
+     {
+      "name": "tail_kernel",
+      "ms": 219.6737,
+      "n": 1145
+     },
+     {
+      "name": "start_pool_kernel",
+      "ms": 124.3742,
+      "n": 1145
+     }
+    ]
+   },
+   "power": [
+    {
+     "enforced_power_limit": "170.79 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "159.01 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "174.84 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "174.98 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "175.00 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    }
+   ]
+  },
+  "megahit_on": {
+   "input": "megahit",
+   "input_label": "metagenome (CAMI II MEGAHIT)",
+   "partial_genes": true,
+   "n_runs": 5,
+   "pooling_gpu": {
+    "ms": 882.66,
+    "pct_of_gpu_kernel_time": 8.49,
+    "gpu_kernel_ms": 10397.19,
+    "basis": "nsys GPU time of pool_amortized_* + project_rows_* / all kernels, one nsys run"
+   },
+   "wall_ms": 5974.21,
+   "wall_min_ms": 5821.78,
+   "run_ms": 5786.29,
+   "sum_of_stage_medians_ms": 5984.96,
+   "mbp_per_s_wall": 51.98,
+   "peak_rss_mb": 1562.8,
+   "stages": [
+    {
+     "key": "startup_process",
+     "label": "Start-up: process + libraries",
+     "group": "startup",
+     "code": "spawn -> [trace] main",
+     "ms": 2.85,
+     "pct_wall": 0.05,
+     "min_ms": 2.16,
+     "max_ms": 3.09
+    },
+    {
+     "key": "startup_cuda",
+     "label": "Start-up: CUDA context",
+     "group": "startup",
+     "code": "[trace] main -> ctx_warm_joined (cuInit, context; sidecar / re-ranker / partial bundle read meanwhile)",
+     "ms": 149.51,
+     "pct_wall": 2.5,
+     "min_ms": 143.43,
+     "max_ms": 180.16
+    },
+    {
+     "key": "startup_engines",
+     "label": "Start-up: TensorRT engines",
+     "group": "startup",
+     "code": "[trace] ctx_warm_joined -> pipeline_ctor_end (sp_runtime_created, sp_enc_deserialized, sp_fus_deserialized, sp_engines_loaded, pipe_buffers, reranker_load)",
+     "ms": 23.64,
+     "pct_wall": 0.4,
+     "min_ms": 21.12,
+     "max_ms": 30.11
+    },
+    {
+     "key": "startup_warmup",
+     "label": "Start-up: warm-up",
+     "group": "startup",
+     "code": "[trace] pipeline_ctor_end -> run_start (warmup_seq_built ... warmup_end: one encoder tile + 4 kb)",
+     "ms": 14.73,
+     "pct_wall": 0.25,
+     "min_ms": 13.08,
+     "max_ms": 17.4
+    },
+    {
+     "key": "fasta",
+     "label": "FASTA read + clean",
+     "group": "input",
+     "code": "[stage] clean_sequences (exposed wait for the FASTA read + clean prefetched during start-up)",
+     "ms": 0.04,
+     "pct_wall": 0.0,
+     "min_ms": 0.03,
+     "max_ms": 0.15
+    },
+    {
+     "key": "classify",
+     "label": "Genetic-code classify",
+     "group": "input",
+     "code": "[stage] classify (codon-table classifier, GPU) plus, when the engine classifies during start-up ('classified in setup'), [trace] prefetch_joined -> preclassify_end, taken out of the warm-up",
+     "ms": 64.53,
+     "pct_wall": 1.08,
+     "min_ms": 62.85,
+     "max_ms": 69.33
+    },
+    {
+     "key": "orf",
+     "label": "ORF finder",
+     "group": "input",
+     "code": "[stage+] seq2bit_encode, orf_find_upload_d2h, [stage] n_filter, [stage+] canonical_sort (canon.*), sp_grouping",
+     "ms": 101.13,
+     "pct_wall": 1.69,
+     "min_ms": 97.41,
+     "max_ms": 113.62
+    },
+    {
+     "key": "scoring",
+     "label": "Scoring (upstream and start encoders, incl. input preparation)",
+     "group": "network",
+     "code": "[stage+] sp_prep_wait + sp_score (score_single_pass_total): TensorRT encoder and start-tower/fusion engines, the DGF pooling/projection kernels, input prep, launches, GPU gaps",
+     "ms": 5579.69,
+     "pct_wall": 93.4,
+     "min_ms": 5396.14,
+     "max_ms": 5664.93
+    },
+    {
+     "key": "partial",
+     "label": "Partial genes",
+     "group": "post",
+     "code": "share of the exposed scores_to_predictions wait: [partial] total_ms / worker wall; plus [pp] post_processing_ms (the partial-gene finish) with partial genes on",
+     "ms": 8.43,
+     "pct_wall": 0.14,
+     "min_ms": 7.24,
+     "max_ms": 11.3
+    },
+    {
+     "key": "wis",
+     "label": "Post-processing (re-ranker, interval scheduling, threshold)",
+     "group": "post",
+     "code": "rest of the exposed scores_to_predictions wait (per-stop argmax, WIS, length thresholds) plus its re-rank share (streamed post-processing: >= 512 contigs or 12 Mbp); plus [pp] post_processing_ms with partial genes off (unstreamed: re-rank, WIS, thresholds in one step, not split by the engine)",
+     "ms": 5.58,
+     "pct_wall": 0.09,
+     "min_ms": 5.53,
+     "max_ms": 5.9
+    },
+    {
+     "key": "output",
+     "label": "Output writing",
+     "group": "output",
+     "code": "scores_to_predictions -> [trace] run_end minus post_processing_ms (GFF3 writer)",
+     "ms": 33.54,
+     "pct_wall": 0.56,
+     "min_ms": 32.0,
+     "max_ms": 35.32
+    },
+    {
+     "key": "teardown",
+     "label": "Teardown",
+     "group": "output",
+     "code": "[trace] run_end -> reaped (flush, _Exit; driver release deferred)",
+     "ms": 1.29,
+     "pct_wall": 0.02,
+     "min_ms": 0.99,
+     "max_ms": 1.93
+    }
+   ],
+   "overlapped_ms": {
+    "worker_wall_ms": 1002.07,
+    "worker_rerank_ms": 660.23,
+    "worker_partial_ms": 233.55,
+    "pp_stream_worker_ms": 0.0,
+    "v3_stream_worker_ms": 1002.07,
+    "fasta_clean_on_helper_ms": 53.31
+   },
+   "nsys": {
+    "recorded": true,
+    "pooling_kernels": {
+     "project_rows_kernel": {
+      "ms": 422.214,
+      "n": 627
+     },
+     "pool_amortized_reg2_kernel": {
+      "ms": 460.4452,
+      "n": 1177
+     }
+    },
+    "top_kernels": [
+     {
+      "name": "sm80_xmma_fprop_implicit_gemm_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize256x128x32_stage3_wa",
+      "ms": 6088.2242,
+      "n": 111176
+     },
+     {
+      "name": "sm80_xmma_gemm_f16f16_f16f16_f16_nn_n_tilesize256x128x32_stage3_warpsize4x2x1_tensor16x8x1",
+      "ms": 694.1102,
+      "n": 55588
+     },
+     {
+      "name": "sm75_xmma_fprop_implicit_gemm_indexed_wo_smem_f16f16_f16f16_f16_nhwckrsc_nhwc_tilesize128x",
+      "ms": 592.7882,
+      "n": 55588
+     },
+     {
+      "name": "pool_amortized_reg2_kernel",
+      "ms": 460.4452,
+      "n": 1177
+     },
+     {
+      "name": "project_rows_kernel",
+      "ms": 422.214,
+      "n": 627
+     },
+     {
+      "name": "rescore_seg",
+      "ms": 415.2265,
+      "n": 147
+     },
+     {
+      "name": "proj_kernel",
+      "ms": 261.5572,
+      "n": 1177
+     },
+     {
+      "name": "permutationKernelPLC3",
+      "ms": 242.003,
+      "n": 55588
+     },
+     {
+      "name": "__myl_Gat_0xf3535bdcaf479c0280c85480960aa9a9",
+      "ms": 234.1455,
+      "n": 55358
+     },
+     {
+      "name": "tail_kernel",
+      "ms": 231.4167,
+      "n": 1177
+     },
+     {
+      "name": "copyPackedKernel",
+      "ms": 225.9357,
+      "n": 56298
+     },
+     {
+      "name": "start_pool_kernel",
+      "ms": 131.3862,
+      "n": 1177
+     }
+    ]
+   },
+   "power": [
+    {
+     "enforced_power_limit": "175.00 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "175.00 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "175.00 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "170.44 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    },
+    {
+     "enforced_power_limit": "156.18 W",
+     "platform_profile": "performance",
+     "compute_apps": 0
+    }
+   ]
+  }
+ }
+}

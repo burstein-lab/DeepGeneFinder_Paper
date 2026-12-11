@@ -1,0 +1,9 @@
+{
+ "n_eligible_seqs": 980,
+ "n_eligible_genomes": 581,
+ "excluded_non_table11_genomes": [],
+ "sources": {
+  "GenBank": 5,
+  "RefSeq": 975
+ }
+}

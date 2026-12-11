@@ -1,0 +1,8 @@
+name,genus,genus_in_training,transl_table,verified_starts,refseq_cds,accession,taxid,organism
+malacoplasma_penetrans_hf_2,malacoplasma,False,4,55,1034,GCF_000011225.1,272633,Malacoplasma penetrans HF-2
+mesomycoplasma_hyopneumoniae_j,mesomycoplasma,False,4,53,687,GCF_000008205.1,262719,Mesomycoplasma hyopneumoniae J
+mesoplasma_florum_l1,mesoplasma,False,4,52,688,GCF_000008305.1,265311,Mesoplasma florum L1
+mycoplasma_capricolum_capricolum_atcc,mycoplasma,False,4,63,840,GCF_000012765.1,340047,Mycoplasma capricolum subsp. capricolum ATCC 27343
+mycoplasma_mobile_163k,mycoplasma,False,4,65,660,GCF_000008365.1,267748,Mycoplasma mobile 163K
+mycoplasmopsis_agalactiae_pg2,mycoplasmopsis,False,4,35,751,GCF_000063605.1,347257,Mycoplasmopsis agalactiae PG2
+ureaplasma_parvum_3_atcc,ureaplasma,False,4,86,609,GCF_000019345.1,505682,Ureaplasma parvum serovar 3 str. ATCC 27815

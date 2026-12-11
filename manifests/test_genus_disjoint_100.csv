@@ -1,0 +1,101 @@
+name,genus,genus_in_training,transl_table,verified_starts,refseq_cds,accession,taxid,organism
+agrobacterium_fabrum_c58,agrobacterium,False,11,679,5272,GCF_000092025.1,176299,Agrobacterium fabrum str. C58
+aliivibrio_fischeri_es114,aliivibrio,False,11,585,3794,GCF_000011805.1,312309,Aliivibrio fischeri ES114
+aliivibrio_salmonicida_lfi1238,aliivibrio,False,11,424,4400,GCF_000196495.1,316275,Aliivibrio salmonicida LFI1238
+allorhizobium_ampelinum_s4,allorhizobium,False,11,283,5764,GCF_000016285.1,311402,Allorhizobium ampelinum S4
+azotobacter_vinelandii,azotobacter,False,11,441,4867,GCF_055386615.1,354,Azotobacter vinelandii
+burkholderia_ambifaria_ammd,burkholderia,False,11,411,6684,GCF_000959545.1,339670,Burkholderia ambifaria AMMD
+burkholderia_lata,burkholderia,False,11,475,7786,GCF_000012945.1,482957,Burkholderia lata
+burkholderia_thailandensis_e264,burkholderia,False,11,434,5859,GCF_000012365.1,271848,Burkholderia thailandensis E264
+campylobacter_hominis_atcc_baa,campylobacter,False,11,230,1633,GCF_000017585.1,360107,Campylobacter hominis ATCC BAA-381
+campylobacter_jejuni_jejuni_nctc,campylobacter,False,11,479,1579,GCF_000009085.1,192222,Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819
+caulobacter_vibrioides_na1000,caulobacter,False,11,594,3886,GCF_000022005.1,565050,Caulobacter vibrioides NA1000
+chlamydia_caviae_gpic,chlamydia,False,11,268,1000,GCF_000007605.1,227941,Chlamydia caviae GPIC
+chlamydia_felis_fe_c,chlamydia,False,11,224,987,GCF_000009945.1,264202,Chlamydia felis Fe/C-56
+chlamydia_muridarum_nigg,chlamydia,False,11,406,899,GCF_000006685.1,243161,Chlamydia muridarum str. Nigg
+chlamydia_pneumoniae_tw_183,chlamydia,False,11,422,1050,GCF_000007205.1,182082,Chlamydia pneumoniae TW-183
+chlamydia_trachomatis_d_uw,chlamydia,False,11,413,888,GCF_000008725.1,272561,Chlamydia trachomatis D/UW-3/CX
+clostridioides_difficile,clostridioides,False,11,317,3612,GCF_018885085.1,1496,Clostridioides difficile
+colwellia_psychrerythraea_34h,colwellia,False,11,440,4472,GCF_000012325.1,167879,Colwellia psychrerythraea 34H
+coxiella_burnetii_rsa_493,coxiella,False,11,400,1833,GCF_000007765.2,227377,Coxiella burnetii RSA 493
+deinococcus_deserti_vcd115,deinococcus,False,11,168,3526,GCF_000020685.1,546414,Deinococcus deserti VCD115
+deinococcus_geothermalis_dsm_11300,deinococcus,False,11,261,3133,GCF_000196275.1,319795,Deinococcus geothermalis DSM 11300
+deinococcus_radiodurans_r1_atcc,deinococcus,False,11,508,3156,GCF_020546685.1,243230,Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539
+desulfatibacillum_aliphaticivorans,desulfatibacillum,False,11,177,5300,GCF_000021905.1,218208,Desulfatibacillum aliphaticivorans
+dichelobacter_nodosus_vcs1703a,dichelobacter,False,11,243,1294,GCF_000015345.1,246195,Dichelobacter nodosus VCS1703A
+escherichia_coli_k_12,escherichia,False,11,4243,4340,GCF_000005845.2,511145,Escherichia coli str. K-12 substr. MG1655
+escherichia_coli_o157_h7,escherichia,False,11,3427,5156,GCF_000008865.2,386585,Escherichia coli O157:H7 str. Sakai
+formosa_agariphila_kmm_3901,formosa,False,11,39,3565,GCF_000723205.1,1347342,Formosa agariphila KMM 3901
+gloeothece_citriformis_pcc_7424,gloeothece,False,11,271,5894,GCF_000021825.1,65393,Gloeothece citriformis PCC 7424
+haemophilus_influenzae,haemophilus,False,11,1108,1807,GCF_020736045.1,727,Haemophilus influenzae
+halothermothrix_orenii_h_168,halothermothrix,False,11,179,2425,GCF_000020485.1,373903,Halothermothrix orenii H 168
+helicobacter_acinonychis_sheeba,helicobacter,False,11,260,1494,GCF_000009305.1,382638,Helicobacter acinonychis str. Sheeba
+helicobacter_hepaticus_atcc_51449,helicobacter,False,11,320,1814,GCF_000007905.1,235279,Helicobacter hepaticus ATCC 51449
+helicobacter_pylori,helicobacter,False,11,261,1584,GCF_025998455.1,210,Helicobacter pylori
+histophilus_somni_2336,histophilus,False,11,422,2071,GCF_000019405.1,228400,Histophilus somni 2336
+legionella_pneumophila,legionella,False,11,430,3003,GCF_001941585.1,446,Legionella pneumophila
+leptolyngbya_boryana_iam_m,leptolyngbya,False,11,21,6389,GCF_002142475.1,411966,Leptolyngbya boryana IAM M-101
+leptothrix_cholodnii_6,leptothrix,False,11,260,4412,GCF_000019785.1,395495,Leptothrix cholodnii SP-6
+listeria_monocytogenes_egd_e,listeria,False,11,634,2867,GCF_000196035.1,169963,Listeria monocytogenes EGD-e
+magnetococcus_marinus_mc_1,magnetococcus,False,11,275,3803,GCF_000014865.1,156889,Magnetococcus marinus MC-1
+martinezella_rhizogenes,martinezella,False,11,295,5841,GCF_016864595.1,359,Martinezella rhizogenes
+methylococcus_capsulatus_bath,methylococcus,False,11,458,3048,GCF_000008325.1,243233,Methylococcus capsulatus str. Bath
+mycobacterium_avium_hominissuis,mycobacterium,False,11,439,4884,GCF_022175585.2,439334,Mycobacterium avium subsp. hominissuis
+mycobacterium_tuberculosis_h37rv,mycobacterium,False,11,2321,3906,GCF_000195955.2,83332,Mycobacterium tuberculosis H37Rv
+neisseria_gonorrhoeae,neisseria,False,11,473,2209,GCF_013030075.1,485,Neisseria gonorrhoeae
+neisseria_meningitidis,neisseria,False,11,549,2144,GCF_022869645.1,487,Neisseria meningitidis
+nitratidesulfovibrio_vulgaris_dp4,nitratidesulfovibrio,False,11,379,3083,GCF_000015485.1,391774,Nitratidesulfovibrio vulgaris DP4
+nostoc_punctiforme_pcc_73102,nostoc,False,11,327,7650,GCF_000020025.1,63737,Nostoc punctiforme PCC 73102
+oleidesulfovibrio_alaskensis_g20,oleidesulfovibrio,False,11,305,3305,GCF_000012665.1,207559,Oleidesulfovibrio alaskensis G20
+pediococcus_pentosaceus_atcc_25745,pediococcus,False,11,272,1746,GCF_000014505.1,278197,Pediococcus pentosaceus ATCC 25745
+prochlorococcus_marinus_mit_9515,prochlorococcus,False,11,306,1882,GCF_000015665.1,167542,Prochlorococcus marinus str. MIT 9515
+proteus_mirabilis_hi4320,proteus,False,11,514,3698,GCF_000069965.1,529507,Proteus mirabilis HI4320
+pseudomonas_aeruginosa_pao1,pseudomonas,False,11,1521,5573,GCF_000006765.1,208964,Pseudomonas aeruginosa PAO1
+pseudomonas_entomophila_l48,pseudomonas,False,11,503,5143,GCF_000026105.1,384676,Pseudomonas entomophila L48
+pseudomonas_fluorescens,pseudomonas,False,11,223,5921,GCF_900215245.1,294,Pseudomonas fluorescens
+pseudomonas_protegens_cha0,pseudomonas,False,11,550,6215,GCF_900560965.1,1124983,Pseudomonas protegens CHA0
+pseudomonas_putida_nbrc_14164,pseudomonas,False,11,418,5472,GCF_000412675.1,1211579,Pseudomonas putida NBRC 14164
+pseudomonas_syringae_tomato_dc3000,pseudomonas,False,11,682,5860,GCF_000007805.1,223283,Pseudomonas syringae pv. tomato str. DC3000
+rhodobacter_capsulatus_sb_1003,rhodobacter,False,11,247,3663,GCF_000021865.1,272942,Rhodobacter capsulatus SB 1003
+rhodopseudomonas_palustris,rhodopseudomonas,False,11,477,4980,GCF_016584445.1,1076,Rhodopseudomonas palustris
+rickettsia_akari_hartford,rickettsia,False,11,238,1257,GCF_000018205.1,293614,Rickettsia akari str. Hartford
+rickettsia_bellii_rml369_c,rickettsia,False,11,438,1500,GCF_000012385.1,336407,Rickettsia bellii RML369-C
+rickettsia_conorii_malish_7,rickettsia,False,11,493,1429,GCF_000007025.1,272944,Rickettsia conorii str. Malish 7
+rickettsia_rickettsii_sheila_smith,rickettsia,False,11,244,1393,GCF_000018225.1,392021,Rickettsia rickettsii str. 'Sheila Smith'
+rickettsia_typhi_wilmington,rickettsia,False,11,404,838,GCF_000008045.1,257363,Rickettsia typhi str. Wilmington
+roseiflexus_castenholzii_dsm_13941,roseiflexus,False,11,212,4586,GCF_000017805.1,383372,Roseiflexus castenholzii DSM 13941
+rubrobacter_xylanophilus_dsm_9941,rubrobacter,False,11,26,3162,GCF_019448335.1,266117,Rubrobacter xylanophilus DSM 9941
+salmonella_enterica_enterica_typhimurium,salmonella,False,11,1852,4555,GCF_000006945.2,99287,Salmonella enterica subsp. enterica serovar Typhimurium str. LT2
+sinorhizobium_meliloti,sinorhizobium,False,11,807,6457,GCF_037023865.1,382,Sinorhizobium meliloti
+sorangium_cellulosum_so_ce56,sorangium,False,11,213,9680,GCF_000067165.1,448385,Sorangium cellulosum So ce56
+staphylococcus_aureus_aureus_nctc,staphylococcus,False,11,1011,2767,GCF_000013425.1,93061,Staphylococcus aureus subsp. aureus NCTC 8325
+staphylococcus_epidermidis,staphylococcus,False,11,756,2285,GCF_006094375.1,1282,Staphylococcus epidermidis
+staphylococcus_haemolyticus,staphylococcus,False,11,581,2429,GCF_006094395.1,1283,Staphylococcus haemolyticus
+staphylococcus_saprophyticus_saprophyticus_atcc,staphylococcus,False,11,599,2463,GCF_000010125.1,342451,Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292
+staphylococcus_xylosus,staphylococcus,False,11,28,2557,GCF_900458755.1,1288,Staphylococcus xylosus
+strawberry_lethal_yellows_phytoplasma,strawberry,False,11,82,942,GCF_000397185.1,980422,Strawberry lethal yellows phytoplasma (CPA) str. NZSb11
+streptococcus_agalactiae,streptococcus,False,11,386,1945,GCF_949788565.1,1311,Streptococcus agalactiae
+streptococcus_gordonii,streptococcus,False,11,241,2055,GCF_019046945.1,1302,Streptococcus gordonii
+streptococcus_pneumoniae,streptococcus,False,11,524,2119,GCF_001457635.1,1313,Streptococcus pneumoniae
+streptococcus_pyogenes,streptococcus,False,11,450,1651,GCF_900475035.1,1314,Streptococcus pyogenes
+streptococcus_thermophilus,streptococcus,False,11,353,1775,GCF_903886475.1,1308,Streptococcus thermophilus
+thermotoga_maritima_msb8,thermotoga,False,11,562,1866,GCF_000230655.2,243274,Thermotoga maritima MSB8
+thermotoga_neapolitana_dsm_4359,thermotoga,False,11,193,1910,GCF_000018945.1,309803,Thermotoga neapolitana DSM 4359
+thermotoga_petrophila_rku_1,thermotoga,False,11,289,1819,GCF_000016785.1,390874,Thermotoga petrophila RKU-1
+thermus_aquaticus_y51mc23,thermus,False,11,30,2495,GCF_001399775.1,498848,Thermus aquaticus Y51MC23
+thermus_thermophilus_hb8,thermus,False,11,478,2231,GCF_000091545.1,300852,Thermus thermophilus HB8
+treponema_denticola_atcc_35405,treponema,False,11,258,2578,GCF_000008185.1,243275,Treponema denticola ATCC 35405
+treponema_pallidum_pallidum_nichols,treponema,False,11,551,988,GCF_000410535.2,243276,Treponema pallidum subsp. pallidum str. Nichols
+trichodesmium_erythraeum_ims101,trichodesmium,False,11,345,5407,GCF_000014265.1,203124,Trichodesmium erythraeum IMS101
+trichormus_variabilis_0441,trichormus,False,11,465,5928,GCF_009856605.1,375899,Trichormus variabilis 0441
+tropheryma_whipplei_tw08_27,tropheryma,False,11,214,846,GCF_000196075.1,218496,Tropheryma whipplei TW08/27
+vibrio_alginolyticus,vibrio,False,11,30,4542,GCF_023650915.1,663,Vibrio alginolyticus
+vibrio_anguillarum,vibrio,False,11,22,3365,GCF_003390515.1,55601,Vibrio anguillarum
+vibrio_cholerae,vibrio,False,11,884,3666,GCF_008369605.1,666,Vibrio cholerae
+vibrio_parahaemolyticus_rimd_2210633,vibrio,False,11,797,4550,GCF_000196095.1,223926,Vibrio parahaemolyticus RIMD 2210633
+wolbachia_endosymbiont_of_culex,wolbachia,False,11,160,1362,GCF_000073005.1,570417,Wolbachia endosymbiont of Culex quinquefasciatus Pel
+wolbachia_endosymbiont_of_drosophila,wolbachia,False,11,209,1237,GCF_947533255.1,163164,Wolbachia endosymbiont of Drosophila melanogaster
+wolbachia_endosymbiont_strain_trs,wolbachia,False,11,194,1034,GCF_000008385.1,292805,Wolbachia endosymbiont strain TRS of Brugia malayi
+xanthobacter_versatilis,xanthobacter,False,11,218,4406,GCF_043193975.1,78245,Xanthobacter versatilis
+yersinia_enterocolitica_palearctica_y11,yersinia,False,11,626,4147,GCF_000253175.1,930944,Yersinia enterocolitica subsp. palearctica Y11
+yersinia_pestis_co92,yersinia,False,11,1029,4322,GCF_000009065.1,214092,Yersinia pestis CO92

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"  ?>
+<SraRunInfo>
+<Row>
+<Run>SRR8156056</Run>
+<ReleaseDate>2019-03-05 16:26:13</ReleaseDate>
+<LoadDate>2018-11-04 23:16:21</LoadDate>
+<spots>36693777</spots>
+<bases>1834688850</bases>
+<spots_with_mates>0</spots_with_mates>
+<avgLength>50</avgLength>
+<size_MB>692</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos12/sra-pub-zq-1214/SRR008/156/SRR8156056.sralite.1</download_path>
+<Experiment>SRX4976959</Experiment>
+<LibraryStrategy>OTHER</LibraryStrategy>
+<LibrarySelection>other</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>SINGLE</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina HiSeq 2000</Model>
+<SRAStudy>SRP167803</SRAStudy>
+<BioProject>PRJNA503765</BioProject>
+<Study_Pubmed_id>3</Study_Pubmed_id>
+<ProjectID>503765</ProjectID>
+<Sample>SRS4014639</Sample>
+<BioSample>SAMN10373503</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>562</TaxID>
+<ScientificName>Escherichia coli</ScientificName>
+<SampleName>GSM3455900</SampleName>
+<Tumor>no</Tumor>
+<CenterName>GEO</CenterName>
+<Submission>SRA802867</Submission>
+<Consent>public</Consent>
+<RunHash>CE3737D4FCA7EBAA5E601A53810FC8FC</RunHash>
+<ReadHash>93471C26F917F46F386FF7B583545598</ReadHash>
+</Row>
+</SraRunInfo>

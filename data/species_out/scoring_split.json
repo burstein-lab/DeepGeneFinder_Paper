@@ -1,0 +1,139 @@
+{
+ "description": "Scoring split: upstream encoder (encode) vs per-candidate work (fusion: upstream-slice gather, attention pooling, start tower, head, transfers), [sp-profile] lines of dgf_infer with DGF_SP_PROFILE=1 (stream syncs: proportions only), partial genes on, --pipelines 1",
+ "command": "DGF_STAGE_PROFILE=1 DGF_SP_PROFILE=1 $DGF_REPO/gene_finder_cpp/build/dgf_infer -q --pipelines 1 --partial-genes $PAPER_REPO/data/cami/contigs/megahit.fa <sidecar> <gff3>",
+ "binary_sha256": "9a54f7f3cd68e2e8725d81036c99a666f10ab14e411f1daaeaf3eba5e73926b1",
+ "sidecar": "$DGF_REPO/outputs/rt_engines/NVIDIA_GeForce_RTX_4080_Laptop_GPU_sm89_trt10.8.0.43/lean_cl1_edge/lean_cl1_edge.singlepass.json",
+ "gpu": {
+  "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+  "power.draw": "28.21 W",
+  "power.limit": "[N/A]",
+  "enforced.power.limit": "164.98 W",
+  "clocks.max.sm": "3105 MHz",
+  "clocks.sm": "1845 MHz",
+  "temperature.gpu": "67",
+  "driver_version": "580.178.04",
+  "compute_apps": 0,
+  "compute_apps_dgf_teardown": 0,
+  "platform_profile": "performance"
+ },
+ "platform_profile": "performance",
+ "date": "2026-10-27",
+ "reps": 5,
+ "runs": {
+  "genome": [
+   {
+    "encode_ms": 39.128,
+    "fusion_ms": 7.701,
+    "sp_score_ms": 47.899,
+    "prep_wait_ms": 1.141,
+    "units": 2,
+    "encode_frac": 0.8168847653803435,
+    "fusion_frac": 0.16076644926386463
+   },
+   {
+    "encode_ms": 38.862,
+    "fusion_ms": 7.791,
+    "sp_score_ms": 47.49,
+    "prep_wait_ms": 0.96,
+    "units": 2,
+    "encode_frac": 0.8183171579641145,
+    "fusion_frac": 0.16404772383180424
+   },
+   {
+    "encode_ms": 37.53,
+    "fusion_ms": 7.59,
+    "sp_score_ms": 46.06,
+    "prep_wait_ms": 0.813,
+    "units": 2,
+    "encode_frac": 0.8148066130415432,
+    "fusion_frac": 0.16478653075845898
+   },
+   {
+    "encode_ms": 38.329,
+    "fusion_ms": 7.648,
+    "sp_score_ms": 46.933,
+    "prep_wait_ms": 1.352,
+    "units": 2,
+    "encode_frac": 0.816676965035263,
+    "fusion_frac": 0.16296529094666867
+   },
+   {
+    "encode_ms": 39.252,
+    "fusion_ms": 7.719,
+    "sp_score_ms": 48.294,
+    "prep_wait_ms": 1.072,
+    "units": 2,
+    "encode_frac": 0.8127775971706572,
+    "fusion_frac": 0.15982825988375343
+   }
+  ],
+  "megahit": [
+   {
+    "encode_ms": 4433.785,
+    "fusion_ms": 1071.308,
+    "sp_score_ms": 5569.54,
+    "prep_wait_ms": 0.165,
+    "units": 157,
+    "encode_frac": 0.7960773241596255,
+    "fusion_frac": 0.19235119058306435
+   },
+   {
+    "encode_ms": 4538.82,
+    "fusion_ms": 1096.523,
+    "sp_score_ms": 5693.87,
+    "prep_wait_ms": 0.124,
+    "units": 157,
+    "encode_frac": 0.7971414696858202,
+    "fusion_frac": 0.1925795583671563
+   },
+   {
+    "encode_ms": 4564.937,
+    "fusion_ms": 1101.983,
+    "sp_score_ms": 5726.8,
+    "prep_wait_ms": 0.122,
+    "units": 157,
+    "encode_frac": 0.7971183470699167,
+    "fusion_frac": 0.19242559544597335
+   },
+   {
+    "encode_ms": 4469.523,
+    "fusion_ms": 1075.427,
+    "sp_score_ms": 5608.42,
+    "prep_wait_ms": 0.128,
+    "units": 157,
+    "encode_frac": 0.7969307933428662,
+    "fusion_frac": 0.19175217440919193
+   },
+   {
+    "encode_ms": 4565.132,
+    "fusion_ms": 1100.545,
+    "sp_score_ms": 5723.53,
+    "prep_wait_ms": 0.107,
+    "units": 157,
+    "encode_frac": 0.7976078224452393,
+    "fusion_frac": 0.19228424765835067
+   }
+  ]
+ },
+ "median": {
+  "genome": {
+   "encode_ms": 38.862,
+   "fusion_ms": 7.701,
+   "sp_score_ms": 47.49,
+   "prep_wait_ms": 1.072,
+   "units": 2,
+   "encode_frac": 0.816676965035263,
+   "fusion_frac": 0.16296529094666867
+  },
+  "megahit": {
+   "encode_ms": 4538.82,
+   "fusion_ms": 1096.523,
+   "sp_score_ms": 5693.87,
+   "prep_wait_ms": 0.124,
+   "units": 157,
+   "encode_frac": 0.7971183470699167,
+   "fusion_frac": 0.19235119058306435
+  }
+ },
+ "producer": "code/producers/run_scoring_split.py"
+}

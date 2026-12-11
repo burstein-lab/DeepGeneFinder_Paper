@@ -1,0 +1,133 @@
+accession,transl_table,source,genus,organism,file_md5
+GCA_003638805.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate bin_16 NODE_1011_length_17380_cov_7.11486,28c9a551ca5da7bc819d2d145ab063f5
+GCA_003638815.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate bin_15 NODE_10022_length_5870_cov_4.54858,88a36627896d1a04842b1132046174ac
+GCA_010119095.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate INTA.CYC.027,185694dcba6166b41297fc7496a946d3
+GCA_012036295.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate CRU_1_4 NODE_10035_length_3668_cov_1.83169,fcd9c62dba4177aea0569a324e265422
+GCA_013268835.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate WB-IL-23 seq_1,f45a39ae925207049c6a1e536a461397
+GCA_016763975.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate NORP293 CoAssembly_1029022,a474c2ca3bbac973237cf5af092a5022
+GCA_018061975.1,25,GenBank,gracilibacteria,Candidatus Gracilibacteria bacterium isolate Gw_Eff_bin_370 Gw_Eff_105694_length_3619_cov_12.252864,791d36e381bfd6b04dd6a437d2425f7c
+GCA_023230505.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate SO_2016_LW3 bin 25,669f70979186a783aa83dd0080a8de03
+GCA_024232435.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate Cli_19 CliG_CONTIG1072,0086fb66775c1753838ec7ace4a3bd5a
+GCA_028688895.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate STC_129 NODE_10770_length_13113_cov_5.252734_Sandtown_C,89182c6d5b09085ca58be61a008f0948
+GCA_028692735.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate STD2_196 NODE_105332_length_4009_cov_10.768161_Sandtown_D2,d8980bf0a88ba5c8a95d0f1efa7ac010
+GCA_028704165.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate STF1_108 NODE_100576_length_3942_cov_2.493840_Sandtown_F1,b2660b146c5c3722c3b02a9bc35d9c41
+GCA_030683605.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate C10_metabat.bin.32_sub C10_k141_108366,505a6c26197c2dc779f2fccf079dc6d4
+GCA_030949885.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate Faavne_M6_B12 Faavne_M6_B12-contig_1009_pilon,78887b73994533d58eafef36389ff727
+GCA_030950465.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate GS19_ROV16_BS04-AMOR20_M0655 AMOR20_M0655_contig1,ddff511ec8f05e02476f22aecb94f480
+GCA_036541305.1,25,GenBank,absconditabacteria,MAG: Candidatus Absconditabacteria bacterium isolate Bin6Zod NODE_1007_length_9120_cov_15.103806,ab23fab3c9e0be11788b7c37c2eb253b
+GCA_041659405.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate SO_2017_GW1_79 NODE_413_length_235046_cov_6.641140_OW334_2017,837deb8f85671f3aba17f46b7f22e161
+GCA_041659965.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate SO_2017_GW1_5 NODE_3281_length_52371_cov_1.145854_OW334_2017,c95f5704cc75ffbf065eb23faae29ada
+GCA_041666465.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate SO_2016_GW1_135,52f05e60777744dd3417f1f153e05638
+GCA_041671445.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate SO_2017_GW1_112 NODE_4745_length_39366_cov_0.889345_OW334_2017,66e8814721b7a5e43048d2444cd5d0b5
+GCA_046314355.1,25,GenBank,gracilibacteria,MAG: Candidatus Gracilibacteria bacterium isolate 21I_056.bin.38 NODE_1_length_1619055_cov_5.072172,1de60072d10fb00bfc74618ea7a4065c
+GCA_050246795.1,25,GenBank,altimarinota,MAG: Candidatus Altimarinota bacterium isolate CA_2019_TPBF_91 NODE_217_length_380656_cov_14.436295_TPBF,7814bb94c61c02d8a5552d6cce7613a6
+GCA_050252855.1,25,GenBank,altimarinota,MAG: Candidatus Altimarinota bacterium isolate CA_2019_NHSR_34 NODE_48_length_343957_cov_11.804110_NHSR,ec463712aaf7485bf6b521cda493c092
+GCA_055692645.1,25,GenBank,strigamonas,MAG: Candidatus Strigamonas methylophilicida isolate SmRSA Bin_0_1_1,86bff37485a5ee2ec8a3b6bf31122f97
+GCA_055692665.1,25,GenBank,strigamonas,MAG: Candidatus Strigamonas methylophilicida isolate SmMG cMG_D30_Bin2_c83_R1_1,a541e89ab2dd7bbe110ff2274d3e5de6
+GCA_057146245.1,25,GenBank,altimarinota,MAG TPA_asm: Candidatus Altimarinota bacterium isolate MAG04906 SRR25158339_k127_2978432,bd09428f6c6df22becbe828808e15e7e
+GCA_058133005.1,25,GenBank,altimarinota,MAG: Candidatus Altimarinota bacterium isolate LAHBcpr1 3G25T2_contig_111,5424c06dd2f5e4427233f024700b2e9f
+GCF_000179035.2,4,RefSeq,mycoplasma,Mycoplasma suis str. Illinois,b0d297f0a175d18ed275c51b868d88e2
+GCF_000195875.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis pulmonis UAB CTIP,d98bcd314bec573f3603a7aa532ed040
+GCF_000203215.1,4,RefSeq,mycoplasma,Mycoplasma suis KI3806,595ec33ca8a9ec99f532b05cde6127a4
+GCF_000224105.1,4,RefSeq,mycoplasma,Mycoplasma putrefaciens KS1,e378708096dd67a92ad6eed514eedf20
+GCF_000277795.1,4,RefSeq,mycoplasma,Mycoplasma wenyonii str. Massachusetts,afe36e1fc8fa775be94b59cc7421d1e9
+GCF_000286775.1,4,RefSeq,mycoplasmoides,Mycoplasmoides gallisepticum NC06_2006.080-5-2P,01d1f0859c06155f328865b655fa4604
+GCF_000286815.1,4,RefSeq,mycoplasmoides,Mycoplasmoides gallisepticum NC08_2008.031-4-3P,02e36ba229eb7c1e602d9b430543dd4b
+GCF_000292505.1,4,RefSeq,mycoplasmoides,Mycoplasmoides genitalium M2288,521334d4ab30c4bda879a11da76a781f
+GCF_000439455.1,4,RefSeq,spiroplasma,Spiroplasma diminutum CUAS-1,f2c6ec89312cdc45f9b699e4ff2e52b6
+GCF_000477415.1,4,RefSeq,mycoplasma,Mycoplasma parvum str. Indiana,b1c45acd601fd73d63fc2ff841750c4d
+GCF_000500935.1,4,RefSeq,spiroplasma,Spiroplasma apis B31,f2ee59d804a792954080dbda05782884
+GCF_000508245.1,4,RefSeq,mycoplasma,Mycoplasma ovis str. Michigan,812d8c3430d649780ba56d5a9d487964
+GCF_000517365.1,4,RefSeq,spiroplasma,Spiroplasma mirum ATCC 29335,6bdcf6e0e7b60e520fcd77f4239ce023
+GCF_000565175.1,4,RefSeq,spiroplasma,Spiroplasma culicicola AES-1,032abf01a8d95c50da1f718c8c65e571
+GCF_000565195.1,4,RefSeq,spiroplasma,Spiroplasma mirum ATCC 29335 strain SMCA,95c9d95e59e9578b9de46ff472581b08
+GCF_000695835.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis californica strain ST-6,9591aaf822b5b94a9dba8dae3bffe51b
+GCF_000829335.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis californica HAZ160_1,ec8620e2707e000fcba578a8e0d03c2c
+GCF_000875755.1,4,RefSeq,mycoplasma,Mycoplasma yeatsii GM274B,073cb259a9b9bcdedcb69bfa1ce5ed18
+GCF_000941095.1,4,RefSeq,ureaplasma,Ureaplasma diversum strain ATCC 49782,e2910f8a843716c0f0b3aacfcaa44d7e
+GCF_000988065.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis canis strain LV,ccfa1d0d849d7560473ec233453f7e8f
+GCF_001029265.1,4,RefSeq,spiroplasma,Spiroplasma eriocheiris strain DSM 21848,49434698326ef35f70e3314400600c85
+GCF_001262715.1,4,RefSeq,spiroplasma,Spiroplasma turonicum strain Tab4c,b46a3c8a160af32a47bbb138cbccae0b
+GCF_001267155.1,4,RefSeq,spiroplasma,Spiroplasma litorale strain TN-1,e465cc45b999f7a32432b929c124d155
+GCF_001274875.1,4,RefSeq,spiroplasma,Spiroplasma kunkelii CR2-3x,8b37caf6948dd9d29d090e0586ecb669
+GCF_001281045.1,4,RefSeq,spiroplasma,Spiroplasma cantharicola strain CC-1,1c97397e90cd1180cb60c0fa665377cb
+GCF_001509195.1,4,RefSeq,mycoplasmoides,Mycoplasmoides pneumoniae strain S355,f942b083fc9df68d6062e78980bc37e9
+GCF_001513715.1,4,RefSeq,spiroplasma,Spiroplasma turonicum strain TAB4c,2828b8ea1d9b3ee143375a071529c08f
+GCF_001547975.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis arginini strain HAZ145_1 isolate Mycoplasma arginini #HAZ145_1,3c1db05ba3858da469dbe1adbd27d574
+GCF_001553195.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis canis PG 14,c76aa7758f463f11bf386c6438bcbc3c
+GCF_001715535.1,4,RefSeq,spiroplasma,Spiroplasma helicoides strain TABS-2,8775871361a55e1749bca3df673b77d9
+GCF_001886855.1,4,RefSeq,spiroplasma,Spiroplasma citri strain R8-A2,57e1490ad5127d0e3204d252c6e62e4b
+GCF_002009055.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis synoviae strain 86079-7NS,3a48a949047452cad0dd1822ee084ef9
+GCF_002028345.1,4,RefSeq,spiroplasma,Spiroplasma eriocheiris CCTCC M 207170,c030573a3bd96e6e090a9430d161af52
+GCF_002163565.1,4,RefSeq,spiroplasma,Spiroplasma clarkii strain CN-5,22d2846338dec7964a8562aa03ab3b46
+GCF_002205535.1,4,RefSeq,ureaplasma,Ureaplasma parvum strain hebnu3h05,f6492188e07d8067b43dfbed93ec9583
+GCF_002237575.1,4,RefSeq,spiroplasma,Spiroplasma corruscae strain EC-1,b476b64250a9643e29f1ec606e20cbd9
+GCF_002356075.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis bovigenitalium strain HAZ596,a17522266e75814243d7b258e619dbbe
+GCF_002688685.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis bovirhinis strain GS01,fc01652947849f7140863f7498f9e06f
+GCF_002795265.1,4,RefSeq,spiroplasma,Spiroplasma clarkii strain CN-5,021da04430d35a50c3a3cc03f1e5c810
+GCF_002813555.1,4,RefSeq,spiroplasma,Spiroplasma floricola 23-6,9fd8fca588330fb671b5390ed4018f72
+GCF_002865545.1,4,RefSeq,spiroplasma,Spiroplasma monobiae MQ-1,5084e84dfec7394382c72d216ffb4cb2
+GCF_003285045.1,4,RefSeq,mycoplasma,[Mycoplasma] anseris strain ATCC 49234,0b9dc56dc52b545e10bf521a66c4aa96
+GCF_003285065.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis anatis strain NCTC 10156,729d6f93349cd69d4179091fa88599be
+GCF_003339775.1,4,RefSeq,spiroplasma,Spiroplasma phoeniceum P40,06824955a261c8fac6ebc1a64bca1018
+GCF_003363775.1,4,RefSeq,spiroplasma,Spiroplasma alleghenense strain PLHS-1,b6a71209dec70e48997d74fd2c5df61b
+GCF_003855455.1,4,RefSeq,mycoplasma,Mycoplasma struthionis strain 237IA,3f73841f17f6cd47d711748dc893d871
+GCF_004216495.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis phocirhinis strain 852,79f2f2611f1a62668c968dbb711ed870
+GCF_004379335.1,4,RefSeq,spiroplasma,Spiroplasma gladiatoris strain TG-1,f93a6d18c7171c1290c75173d264acfa
+GCF_006716625.1,4,RefSeq,ureaplasma,Ureaplasma urealyticum strain 132,aa6d66bd5a42777364fa86b7eb71aee1
+GCF_008086545.1,4,RefSeq,spiroplasma,Spiroplasma chinense strain CCH,a4882a31b9c4e8b181a915742b1ceef6
+GCF_009730595.1,4,RefSeq,spiroplasma,Spiroplasma tabanidicola strain TAUS-1,73c2bf37bae7d51526392ea6d0580f8d
+GCF_009866525.1,4,RefSeq,spiroplasma,Spiroplasma poulsonii strain MSRO_BK,90276c6ac5628cb8b4e1f8b7a4b04768
+GCF_009936335.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis felis strain Myco-2,fe7946ac9dcf1da86c71db8e3d5dc46c
+GCF_009944725.1,4,RefSeq,mycoplasmoides,Mycoplasmoides pneumoniae strain 11-174,8abd458ffd268d959db2405554220c2e
+GCF_010365785.1,4,RefSeq,spiroplasma,Spiroplasma sp. TIUS-1,805427137901f312a53b095365b10882
+GCF_010365805.1,4,RefSeq,spiroplasma,Spiroplasma sp. BIUS-1,d0e78b77b008af0b55dd9e9c77568010
+GCF_010587175.1,4,RefSeq,spiroplasma,Spiroplasma citri strain C189,f9b65e7589036ff2206ea177b5ed5745
+GCF_012934855.1,4,RefSeq,mycoplasma,Mycoplasma phocoenae strain C264-GEN,99ff67808af0f20f1898d01cd7173094
+GCF_012934885.1,4,RefSeq,mycoplasma,Mycoplasma phocoeninasale strain C264-NAS,6b1e4ea1be4985b83b19cb4048808e92
+GCF_014068355.1,4,RefSeq,mycoplasma,Mycoplasma tullyi strain 56A97T,f471c51218a3cd8339bc19555bb5c14e
+GCF_016925555.1,4,RefSeq,mycoplasma,Mycoplasma tauri strain Zaradi2,563acd882fe3857fe30b85e498e98153
+GCF_019552405.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis agalactiae strain GrTh01,4740bb588e9edb1ac9dba6e512dff0d3
+GCF_021460055.1,4,RefSeq,ureaplasma,Ureaplasma urealyticum strain MIN-201,cddd363f040ce62b3e0941463d2abb64
+GCF_021460135.1,4,RefSeq,ureaplasma,Ureaplasma parvum strain MIN-198,14600fd5f54095091b051d57bb897155
+GCF_021496725.1,4,RefSeq,spiroplasma,Spiroplasma platyhelix PALS-1,3058e1102e678620cbe6dd3e6260e3dd
+GCF_022569815.1,4,RefSeq,spiroplasma,Spiroplasma poulsonii strain sHy,1ce04af29e6a8beceed975b09f301cd1
+GCF_024498215.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis caviae strain G122,b397cc13b18677f64b6022a3c99d8834
+GCF_024498235.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis citelli strain RG-2C,106f90f221746f832217f1b5677f73dd
+GCF_024498255.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis equigenitalium strain T37,50e5425fda91cb84b60cc17360a41f6a
+GCF_024498275.1,4,RefSeq,mycoplasmoides,Mycoplasmoides fastidiosum strain 4822,2cad620172c4a4fbbf3035eb6929e024
+GCF_025215395.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis cynos strain 18-030510-1,f8cb9b172d057a9c348d979f9ee2cbe5
+GCF_027627555.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis edwardii strain felid995,539fec6c607a379521e8b919a19e06e4
+GCF_033546915.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis verecunda strain 107,1112b45ce756d078268a2c8671eade0f
+GCF_034646055.2,4,RefSeq,mycoplasmopsis,Mycoplasmopsis felis strain 64570,0606f98a4054e9468672490f4cd2f1de
+GCF_034658015.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis cynos strain 78726,a5a21fd48be5b7ff5d308834e8176e6f
+GCF_036542405.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis agalactiae strain HOWD44,c80f294907622128bb0dcab775b7c16e
+GCF_037482225.1,4,RefSeq,mycoplasma,[Mycoplasma] gypis strain B1/T1,028a51a30432cec0931186c5f22a3abd
+GCF_037482235.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis felifaucium strain Z921,418fc752c7f3873510d33fefa1d5776b
+GCF_041022115.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis synoviae strain WH01,fc5e58ec5ea2685c09fb6a86b461102a
+GCF_041222705.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis arginini strain LGL1,964d65eee598172639ee6fc20815ff7f
+GCF_041379755.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis agassizii strain 55P4,6ad1417e075957d7b17ce4a28c40dfe8
+GCF_045276885.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis hyopharyngis strain H3-6B F,8c565a5ab99beeafafd5d5c74e99f4cc
+GCF_045276895.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis lipophila strain MaBy,3947a56dde18a17a7eaf415dd4844b30
+GCF_048069555.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis meleagridis strain W24_02583,40b8533ba9ef770c730aca54ca59fbd0
+GCF_048074515.1,4,RefSeq,mycoplasma,Mycoplasma sp. 654,0c6b49fd3eb8f977e95e76efc6437e37
+GCF_048076865.1,4,RefSeq,mycoplasma,Mycoplasma sp. 005V,bcf30a5dc924149c685d918ea9cc7ba1
+GCF_054086365.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis gallinarum strain K285,8eb0a6db23884d1231d9f89594fbbf11
+GCF_054355835.1,4,RefSeq,mycoplasma,Mycoplasma sp. 48589B,26618a449f2e8b2ae6387cea9e564d86
+GCF_054926215.1,4,RefSeq,mycoplasmoides,Mycoplasmoides genitalium strain MGA755,78a7538bcc915b0f29432ff2894b0732
+GCF_056388415.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis alligatoris A21JP2 strain ATCC 700619,b15c1c1989b2213b9cbaf2d310b54011
+GCF_059729505.1,4,RefSeq,spiroplasma,Spiroplasma ixodetis strain sAp_S9_MS31,d235d17c8af04f906e2288c0b3155061
+GCF_059729515.1,4,RefSeq,spiroplasma,Spiroplasma ixodetis strain sAp_S6_MS28,a041437ae8d1ba0d39c6b21701bb9078
+GCF_900476105.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis edwardii strain NCTC10132,32c7f0b31230b8d883ec5781eb58f9b0
+GCF_900476175.1,4,RefSeq,mycoplasma,Mycoplasma putrefaciens strain NCTC10155,9bd59b517c7aecebcc002d1cb80f0e71
+GCF_900660515.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis bovirhinis strain NCTC10118,87aede814948012165d9c5668adb7954
+GCF_900660525.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis bovigenitalium strain NCTC10122,df9a865bed1a826b5bfdf6dcd1435ca2
+GCF_900660575.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis pulmonis strain NCTC10139,d3af3931309808b890f71a34abad994d
+GCF_900660605.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis glycophila strain NCTC10194,6edd32ea7b96b5c9d006e0e10e5b3832
+GCF_900660645.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis citelli strain NCTC10181,a17e7ec22c0339741f7f20cc6c893269
+GCF_900660655.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis anatis strain NCTC10156,9587104f9136e679bb3c7115fc231661
+GCF_900660665.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis maculosa strain NCTC10168,b8f5675bdf21bc98498ea7859ac47e03
+GCF_900660675.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis columboralis strain NCTC10179,85ae54faadf463d12949d564117f4352
+GCF_900660685.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis columbina strain NCTC10178,7e6f1f62007a7e3f05f57e1e9b0ceb42
+GCF_900660695.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis meleagridis strain NCTC10153,63e6debf8c637f8c26004c4f2e51ab20
+GCF_900660705.1,4,RefSeq,mycoplasmopsis,Mycoplasmopsis columbinasalis strain NCTC10184,62a5a24d39196b31887038a39799da14

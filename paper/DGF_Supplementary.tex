@@ -1,0 +1,197 @@
+% Supplementary Information for DGF.tex, built by build.sh together with the manuscript (cross-references via xr-hyper).
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{array}  % the p-column layout of the tables
+\usepackage{authblk}
+\usepackage{xr-hyper}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Supplementary Information for DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes},
+  pdfauthor={Asaf Zorea, David Burstein}}
+\externaldocument[M-]{DGF}
+% \extref{text}{label}: "text N" as one link into the other PDF (xr-hyper records its file and anchor)
+\makeatletter
+\DeclareRobustCommand{\extref}[2]{\hyper@@link{\getrefbykeydefault{#2}{url}{}}{\getrefbykeydefault{#2}{anchor}{}}{#1~\ref*{#2}}}
+\makeatother
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{microtype}
+
+\input{numbers}
+\input{numbers_article}
+\input{numbers_genus}   % genus-disjoint, table-11 primary-panel values (g-prefixed macros)
+\input{numbers_windowgrid}% the full window grid (make_window_grid.py)
+\input{numbers_archaea_f1}
+\input{numbers_gpuproj}% projected throughput on other GPUs (code/make_gpu_projection.py)
+
+\newcommand{\dgf}{DGF}   % DeepGeneFinder (DGF), defined in the manuscript
+\title{\vspace{-2em}\bfseries Supplementary Information for\\ DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes}
+\author[1]{Asaf Zorea}
+\author[1,*]{David Burstein}
+\affil[1]{\small The Shmunis School of Biomedicine and Cancer Research, The George S. Wise Faculty
+of Life Sciences, Tel Aviv University, Tel Aviv, Israel}
+\date{\small *Correspondence: \href{mailto:davidbur@tauex.tau.ac.il}{davidbur@tauex.tau.ac.il}}
+
+\begin{document}
+\setlength{\emergencystretch}{3em}% accession numbers and genome names cannot be hyphenated
+\maketitle
+
+\renewcommand{\figurename}{Supplementary Fig.}
+\renewcommand{\tablename}{Supplementary Table}
+
+\noindent Supplementary Data~1 (separate CSV file) lists the accession of every genome used in this study and the
+sets it belongs to.
+
+
+
+
+\clearpage
+
+
+
+
+
+
+\begin{table}[p]
+\centering
+\caption{\textbf{Genes cut by a contig edge on the CAMI~II MEGAHIT assembly.} Recall under protocol P2, which scores complete
+genes and also credits genes truncated at one contig edge, by gene class, and false partial calls, over all contigs of the \camiMhNovelGenomes\ source genomes whose genus is absent from \dgf's training
+set, as in \extref{Table}{M-tab:cami}. --, no partial calls.}
+\label{suptab:cut}
+\small
+\input{../data/cami/tab_cami_cut}
+\end{table}
+
+
+
+
+
+
+
+
+
+
+
+% The translation-table classifier (in the DeepGeneFinder repository: gene_finder/codon_table/classifier.py,
+% constants checked against the code; design note wiki/Genetic-Code-Detection.md)
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Automatic selection of the translation table.} Stage~1 is a decision tree over long-ORF statistics
+of the input; stage~2 runs when stage~1 selects table 4 or 25. Long ORFs span at least 300 codons from the first
+ATG, GTG or TTG after the previous stop, in all six frames. Set~A uses the table-11 stops (TAA, TAG, TGA) and set~B
+ignores TGA (tables 4 and 25). The first matching rule applies.}
+\label{suptab:gcode}
+\small
+\begin{tabular}{@{}p{0.06\textwidth}p{0.62\textwidth}p{0.24\textwidth}@{}}
+\toprule
+\multicolumn{3}{@{}l}{\emph{Stage 1: decision tree}} \\
+\multicolumn{3}{@{}p{0.94\textwidth}@{}}{Features: $r$, long set-A ORFs divided by long set-B ORFs; $t$, internal in-frame
+TGA codons per codon in long set-B ORFs; $a$, length of the longest set-A ORF (codons).} \\
+\midrule
+Rule & Condition & Table \\
+\midrule
+1 & $a \geq 1{,}500$, unless $r < 0.43$ and $t < 0.0103$ & 11 \\
+2 & $t \geq 0.012$ & 25 \\
+3 & $t < 0.003$ & 11 \\
+4 & $r < 0.55$ & 4 \\
+5 & otherwise & 11 \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Stage 2: TGA read-through test}} \\
+\midrule
+\multicolumn{3}{@{}p{0.94\textwidth}@{}}{Each internal TGA of a long set-B ORF (at most about 512 ORFs, deterministic
+sample) is scored on the 80 codons on each side under six frame models and a noncoding model learned from the
+input's long set-B ORFs. A TGA continues the gene when the ORF's own frame scores best on both sides. The binomial
+log-likelihood ratio (LLR) of continuing TGAs, with probability 0.7 under sense and 0.2 under stop, decides the
+table.} \\
+\midrule
+ & LLR $\geq \ln 1000$ & 4 or 25 (stage 1) \\
+ & LLR $\leq -\ln 5$ & 11 \\
+ & in between: stage~1 table if it rests on $\geq$2 long set-B ORFs & otherwise 11 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\centering
+\caption{\textbf{Software, model and database versions.}}
+\label{suptab:versions}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{0.24\textwidth}p{0.70\textwidth}}
+\toprule
+Item & Version, release or date \\
+\midrule
+\multicolumn{2}{l}{\emph{Software}} \\
+\dgf\ (default model) & checkpoint \texttt{lean\_cl1\_edge.pt} (release 0.2.4; sha256 \texttt{be6a6606\ldots 069e5d}),
+\ckptParams\ parameters; PyTorch 2.7.1, \thrTrt, scikit-learn 1.7.1 \\
+\dgf\ C++ engine (timing) & release 0.2.4; CUDA 12.0, NVIDIA driver 580.178.04 \\
+Prodigal & \texttt{pyrodigal} 3.7.1 (single-genome and metagenomic modes) \\
+GeneMarkS-2 / MetaGeneMark-2 & drivers 1.15 / 1.01 \\
+Glimmer3, FragGeneScan, Balrog & 3.02, 1.32, 0.5.1 (Bioconda, installed 20 July 2026) \\
+Balrog dependencies & PyTorch 2.2.2 (CPU build), MMseqs2 18.8cc5c \\
+ELPH (Glimmer3's motif step) & 1.0.1 (source release of the University of Maryland CBCB) \\
+GeneLM & code commit \texttt{f05cabf} (11 March 2026), torch 2.13.0, transformers 5.14.1; Hugging Face checkpoints
+\texttt{BacteriaCDS-DNABERT-K6-89M} revision \texttt{\dvGlmCds} (weights from its safetensors conversion
+\texttt{\dvGlmCdsPr}) and \texttt{BacteriaTIS-DNABERT-K6-89M} revision \texttt{\dvGlmTis} (\texttt{\dvGlmTisPr}),
+downloaded \dvGlmDl; \glmParamsM\ million parameters each \\
+BLAST+ & 2.12.0 \\
+Ribo-RET read processing & cutadapt \rretCutadaptVer, mappy \rretMappyVer\ (minimap2) \\
+MEGAHIT reference-gene placement & minimap2 2.28-r1209 (static release binary) \\
+SciPy, NumPy & 1.13.1, 2.0.2 \\
+\midrule
+\multicolumn{2}{l}{\emph{Genome sets (NCBI RefSeq)}} \\
+Genus-disjoint panel & annotation releases \dvGenusRelLo\ to \dvGenusRelHi\ (\dvGenusNoRel\ of \gN\ GFFs without a
+release header); downloaded \dvGenusDl \\
+Training corpus & releases \dvTrainRelLo\ to \dvTrainRelHi; downloaded \dvTrainDl \\
+Development set & releases \dvDevRelLo\ to \dvDevRelHi; downloaded \dvDevDl \\
+Table-4/25 training slice & releases \dvSliceRelLo\ to \dvSliceRelHi\ (\dvSliceNoRel\ GenBank metagenome-assembled
+genomes without a RefSeq release); downloaded \dvSliceDl \\
+\emph{E.~coli} K-12 MG1655 & GCF\_000005845.2, downloaded \dvEcoDl \\
+\emph{E.~coli} BW25113 (Ribo-RET) & \rretAsm, annotation release \dvRiboRel \\
+Archaeal genomes (\extref{Extended Data Table}{M-edtab:archaea}) & \arcN\ complete genomes, one per genus, NCBI Datasets,
+downloaded 28 October 2026 (\path{manifests/archaea_one_per_genus_175.csv}) \\
+\midrule
+\multicolumn{2}{l}{\emph{Curated references}} \\
+UniProtKB/Swiss-Prot & reviewed proteins per organism via the UniProt REST API, downloaded \dvSpDl \\
+Ribo-RET reads & SRA BioProject PRJNA503765, library \texttt{RET\_BWK} \\
+CAMI~II & marine dataset, gold-standard assembly of sample~0 and the pooled MEGAHIT assembly \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\centering
+\caption{\textbf{Settings of the other callers.} Each caller ran as one process on a whole genome (the genus-disjoint
+panel and both \emph{E.~coli} genomes) or on a whole CAMI~II contig set, with translation table 11 where the tool
+takes one.}
+\label{suptab:callers}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.15\textwidth}>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.37\textwidth}}
+\toprule
+Caller & Genomes & CAMI~II contigs \\
+\midrule
+Prodigal (single) & \texttt{pyrodigal}, single-genome mode trained on the genome (records joined by
+\texttt{TTAATTAATTAA} spacers) & \texttt{pyrodigal -p single}, one model trained on all contigs \\
+Prodigal (meta) & \texttt{pyrodigal}, metagenomic mode & \texttt{pyrodigal -p meta} \\
+GeneMarkS-2 & self-trained on each genome (\texttt{-{}-genome-type bacteria -{}-gcode 11}) & one self-trained run on all
+contigs, same options \\
+MetaGeneMark-2 & pre-trained metagenomic models (\texttt{run\_mgm2.pl}, default options) & as for genomes \\
+Glimmer3 & the authors' iterated protocol (first pass, ELPH ribosome-binding-site motif and start-codon usage, second
+pass), circular genome, trained on all records joined as for Prodigal; fixed ELPH seed & as for genomes, with linear
+sequences and genes that run off a contig end reported (\texttt{-l -X}) \\
+FragGeneScan & \texttt{-complete=1 -train=complete} & as for genomes \\
+Balrog & \texttt{-{}-table 11} & as for genomes, in consecutive chunks of 50 contigs because a crash loses the whole
+run; it crashed on \camiBalCrashN{} gold-standard contigs of 150--488\,bp, which received no calls \\
+GeneLM & released weights (\texttt{run\_single.py}) on the GPU, with its own start codons (ATG, GTG, TTG, CTG) and
+complete genes only & as for genomes \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+\end{document}

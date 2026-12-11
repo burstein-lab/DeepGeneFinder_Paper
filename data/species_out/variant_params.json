@@ -1,0 +1,40 @@
+{
+ "lean_cl1_edge": {
+  "params": 631650,
+  "tower_dim": 128,
+  "upstream_bp": 90,
+  "start_bp": 60
+ },
+ "lean_cl1_edge_fast_c048": {
+  "params": 127010,
+  "tower_dim": 48,
+  "upstream_bp": 90,
+  "start_bp": 60
+ },
+ "lean_cl1_edge_fast_c016w24": {
+  "params": 31394,
+  "tower_dim": 16,
+  "upstream_bp": 24,
+  "start_bp": 16
+ },
+ "lean_cl1_edge_fast_c004w16": {
+  "params": 12606,
+  "tower_dim": 4,
+  "upstream_bp": 16,
+  "start_bp": 8
+ },
+ "Balrog": {
+  "params": 115482,
+  "models": {
+   "geneTCN": 80481,
+   "tisTCN": 35001
+  }
+ },
+ "GeneLM": {
+  "params": 178384900,
+  "models": {
+   "Genereux-akotenou/BacteriaCDS-DNABERT-K6-89M": 89192450,
+   "Genereux-akotenou/BacteriaTIS-DNABERT-K6-89M": 89192450
+  }
+ }
+}

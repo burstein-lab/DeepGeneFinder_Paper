@@ -1,0 +1,43 @@
+# tracked: manuscript sources, code, result JSONs, figures; not genome data, caches or LaTeX build products
+/data/external/
+/data/**/preds_cache/
+/data/**/*_cache/
+/data/**/*.fasta
+/data/**/*.fna
+/data/**/*.gff
+/data/**/*.gff3
+/data/**/*.faa
+/data/**/*.gz
+__pycache__/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+._*
+/data/**/sp_cache*/
+/data/**/ref/
+# the genus-panel selection inputs (NCBI assembly summary rows, UniProt reviewed taxids; 8 MB) are tracked
+!/data/heldout_g100/ref/
+# Ribo-RET inputs (reference genome + P-site arrays from the public reads; code/ribo_ret/riboret_process.py)
+/data/ribo_ret/source/
+# CAMI II marine stage: raw downloads, from-scratch intermediates and rebuilt contig FASTAs stay out of git
+# (code/cami/fetch_cami.sh + make_contigs.py recreate them, md5-checked)
+/data/cami/raw/
+/data/cami/work/
+/data/cami/contigs/
+# optional raw DGF scores written by code/dgf_partial/run_dgf.py --save-raw
+/data/**/raw_*.npz
+# C++-path calls of the backend agreement check (regenerate: code/dgf_partial/compare_backends.py); the agreement JSONs are kept
+data/dgf_partial/backend_check/**/*.npz
+# 33-MB cache of DGF candidate scores on the genus panel (code/producers/pr_ed.py rebuilds it; GPU)
+/data/pr_ed/dgf_candidates_panel100.npz
+# third-party gene callers (DGF_EXTERNAL default, code/paths.py)
+/external/
+# the Python environment of REPRODUCE.md, "Setup"
+/env/
+# genome downloads of the genus-panel scripts (code/REPRODUCE_G100.md; the tracked selection TSV/JSON files stay)
+/code/heldout_g100/genomes*/
+# checksum list unpacked with the study-data archive (DATA.md: unzip paper_data.zip at the repo root)
+/SHA256SUMS

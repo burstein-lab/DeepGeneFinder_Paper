@@ -1,0 +1,126 @@
+{
+ "gsa_build": {
+  "n_contigs_sample0": {
+   "<1kb": 1351536,
+   "1-2kb": 82448,
+   "2-5kb": 30383,
+   "5-20kb": 9768,
+   "20-100kb": 1610,
+   ">=100kb": 227
+  },
+  "excluded_not_eligible": {
+   "<1kb": 405847,
+   "1-2kb": 25879,
+   "2-5kb": 7705,
+   "5-20kb": 2398,
+   "20-100kb": 611,
+   ">=100kb": 72
+  },
+  "eligible": {
+   "<1kb": 945689,
+   "1-2kb": 56569,
+   "2-5kb": 22678,
+   "5-20kb": 7370,
+   "20-100kb": 999,
+   ">=100kb": 155
+  },
+  "selected": {
+   "5-20kb": 7370,
+   "1-2kb": 20000,
+   "<1kb": 30000,
+   "2-5kb": 15000,
+   "20-100kb": 999,
+   ">=100kb": 155
+  },
+  "genomes": 289,
+  "caps": {
+   "<1kb": 30000,
+   "1-2kb": 20000,
+   "2-5kb": 15000
+  },
+  "seed": 1
+ },
+ "megahit_build": {
+  "filter": {
+   "1-2kb": {
+    "target_not_eligible": 8741,
+    "ambiguous": 2075,
+    "low_identity": 17367,
+    "chimeric_or_supplementary": 696,
+    "clipped": 2274,
+    "kept": 8847
+   },
+   "2-5kb": {
+    "target_not_eligible": 5187,
+    "chimeric_or_supplementary": 883,
+    "ambiguous": 1589,
+    "clipped": 1604,
+    "low_identity": 6739,
+    "kept": 13998
+   },
+   "5-20kb": {
+    "chimeric_or_supplementary": 1213,
+    "target_not_eligible": 2999,
+    "clipped": 1351,
+    "low_identity": 407,
+    "ambiguous": 1079,
+    "kept": 11290
+   },
+   "20-100kb": {
+    "clipped": 381,
+    "ambiguous": 140,
+    "chimeric_or_supplementary": 638,
+    "target_not_eligible": 722,
+    "low_identity": 29,
+    "kept": 2178
+   },
+   ">=100kb": {
+    "chimeric_or_supplementary": 169,
+    "clipped": 83,
+    "target_not_eligible": 69,
+    "ambiguous": 10,
+    "low_identity": 4,
+    "kept": 364
+   }
+  },
+  "genes_lifted": {
+   "ok_with_snps": 118475,
+   "internal_stop": 18468,
+   "clipped_end": 24476,
+   "ok_identical": 146797,
+   "codon_snp": 4057,
+   "indel": 601
+  },
+  "selected": {
+   "5-20kb": 11290,
+   "2-5kb": 13998,
+   "1-2kb": 8847,
+   "20-100kb": 2178,
+   ">=100kb": 364
+  },
+  "genomes": 381
+ },
+ "eligible": {
+  "n_eligible_seqs": 980,
+  "n_eligible_genomes": 581,
+  "excluded_non_table11_genomes": [],
+  "sources": {
+   "GenBank": 5,
+   "RefSeq": 975
+  }
+ },
+ "n_unmatched_seqs": 81,
+ "training_overlap": {
+  "n_train_catalogue": 685,
+  "n_train_species_resolved": 685
+ },
+ "caller_times": {
+  "gsa": {},
+  "megahit": {
+   "Prodigal meta": {
+    "seconds": 153.83024835586548,
+    "n_calls": 323090
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "description": "Equal-budget screen of every combination of the four encoder windows (upstream, start, 3' end = 'end', downstream = 'down'): 4 M candidates sampled (seed 0) from the candidate cache ($DGF_ABLATION_CACHE, built by code/ablation_studies/window_grid/cache.py), 8 epochs, focal loss, EMA; exact-match micro-F1 on the first 40 development genomes, one start per stop -> WIS (30-bp budget) -> length-conditional thresholds tuned on held-out training genomes. code/ablation_studies/window_grid/run_grid.py (screen model: GridModel, code/ablation_studies/screen_models.py).",
+ "sources": {
+  "2026-06-22": "data/ablation_studies/window_grid/CONCLUSION.md (run_grid.py; 13 of 15 combinations, values as printed, 4 decimals)",
+  "2026-10-23": "data/ablation_studies/window_grid/missing_results.json (run_grid.py: the same script, cache, sample and evaluation)"
+ },
+ "screen": {
+  "up+start":           {"F1": 0.8634, "run": "2026-06-22"},
+  "up+start+end":       {"F1": 0.8635, "run": "2026-06-22"},
+  "up+start+down":      {"F1": 0.8639, "run": "2026-06-22"},
+  "up+start+end+down":  {"F1": 0.8632576495809784, "run": "2026-10-23"},
+  "up":                 {"F1": 0.8074, "run": "2026-06-22"},
+  "up+end":             {"F1": 0.8094, "run": "2026-06-22"},
+  "up+down":            {"F1": 0.8072, "run": "2026-06-22"},
+  "up+end+down":        {"F1": 0.8105, "run": "2026-06-22"},
+  "start":              {"F1": 0.5959, "run": "2026-06-22"},
+  "start+end":          {"F1": 0.6022, "run": "2026-06-22"},
+  "start+down":         {"F1": 0.6026, "run": "2026-06-22"},
+  "start+end+down":     {"F1": 0.6014403866940332, "run": "2026-10-23"},
+  "end":                {"F1": 0.4084, "run": "2026-06-22"},
+  "down":               {"F1": 0.4212, "run": "2026-06-22"},
+  "end+down":           {"F1": 0.4234, "run": "2026-06-22"}
+ },
+ "replicate": {"up+start": {"F1": 0.8621771178422909, "run": "2026-10-23", "note": "retrained on the same cache and sample as the first screen run (control for code drift and run-to-run variation)"}}
+}

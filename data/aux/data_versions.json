@@ -1,0 +1,173 @@
+{
+ "sets": {
+  "genus_panel": {
+   "name": "genus_panel",
+   "glob": "data/heldout_g100/genomes/*.gff",
+   "n_gff": 100,
+   "n_with_refseq_release": 89,
+   "n_without_release_header": 11,
+   "refseq_release_min": "2024-08-08",
+   "refseq_release_max": "2026-07-20",
+   "annotation_date_min": "2024-08-08",
+   "annotation_date_max": "2026-07-20",
+   "file_dates": {
+    "2026-07-24": 16,
+    "2026-08-15": 84
+   },
+   "note": "the 100 genus-disjoint genomes (manifests/test_genus_disjoint_100.csv)"
+  },
+  "ecoli_k12": {
+   "name": "ecoli_k12",
+   "glob": "data/external/eval_swissprot/ecoli_k12_mg1655.gff",
+   "n_gff": 1,
+   "n_with_refseq_release": 0,
+   "n_without_release_header": 1,
+   "refseq_release_min": null,
+   "refseq_release_max": null,
+   "annotation_date_min": null,
+   "annotation_date_max": null,
+   "file_dates": {
+    "2026-08-20": 1
+   },
+   "note": "GCF_000005845.2"
+  },
+  "development_set": {
+   "name": "development_set",
+   "glob": "$DGF_WORK/ncbi_eval_v3/*.gff",
+   "n_gff": 98,
+   "n_with_refseq_release": 98,
+   "n_without_release_header": 0,
+   "refseq_release_min": "2024-07-22",
+   "refseq_release_max": "2026-04-19",
+   "annotation_date_min": "2024-07-22",
+   "annotation_date_max": "2026-04-19",
+   "file_dates": {
+    "2026-04-28": 48,
+    "2026-04-29": 50
+   },
+   "note": "98-genome development set"
+  },
+  "training_corpus_v3": {
+   "name": "training_corpus_v3",
+   "glob": "$DGF_WORK/ncbi_train_v3/*.gff",
+   "n_gff": 684,
+   "n_with_refseq_release": 684,
+   "n_without_release_header": 0,
+   "refseq_release_min": "2024-07-03",
+   "refseq_release_max": "2026-04-23",
+   "annotation_date_min": "2024-07-03",
+   "annotation_date_max": "2026-04-23",
+   "file_dates": {
+    "2026-04-28": 47,
+    "2026-04-29": 637
+   },
+   "note": "table-11 training directory"
+  },
+  "table4_25_slice": {
+   "name": "table4_25_slice",
+   "glob": "$DGF_REPO/data/full_table/train/t*/*.gff",
+   "n_gff": 132,
+   "n_with_refseq_release": 105,
+   "n_without_release_header": 27,
+   "refseq_release_min": "2024-08-03",
+   "refseq_release_max": "2026-08-05",
+   "annotation_date_min": "2018-10-02",
+   "annotation_date_max": "2026-08-05",
+   "file_dates": {
+    "2026-08-23": 132
+   },
+   "note": "132-genome table-4/25 training slice"
+  },
+  "runtime_genome": {
+   "name": "runtime_genome",
+   "glob": "data/external/runtime_rep/*.gff",
+   "n_gff": 1,
+   "n_with_refseq_release": 1,
+   "n_without_release_header": 0,
+   "refseq_release_min": "2025-12-13",
+   "refseq_release_max": "2025-12-13",
+   "annotation_date_min": "2025-12-13",
+   "annotation_date_max": "2025-12-13",
+   "file_dates": {
+    "2026-08-24": 1
+   },
+   "note": "representative timing genome"
+  },
+  "ribo_ret_genome": {
+   "name": "ribo_ret_genome",
+   "glob": "$DGF_RIBORET_DIR/ref/genomic.gff",
+   "n_gff": 1,
+   "n_with_refseq_release": 1,
+   "n_without_release_header": 0,
+   "refseq_release_min": "2025-06-09",
+   "refseq_release_max": "2025-06-09",
+   "annotation_date_min": "2025-06-09",
+   "annotation_date_max": "2025-06-09",
+   "file_dates": {
+    "2026-10-01": 1
+   },
+   "note": "E. coli BW25113 (Ribo-RET benchmark)"
+  },
+  "swissprot_genus_panel": {
+   "name": "swissprot_genus_panel",
+   "glob": "data/heldout_g100/sp_cache/sp_faa/*.faa",
+   "n_files": 155,
+   "file_dates": {
+    "2026-08-15": 155
+   },
+   "note": "reviewed UniProtKB/Swiss-Prot proteins per organism (UniProt REST API); no release header"
+  }
+ },
+ "genelm_checkpoints": [
+  {
+   "repo": "Genereux-akotenou/BacteriaCDS-DNABERT-K6-89M",
+   "present": true,
+   "refs": {
+    "main": "f1adb8a661ee962db8a5975647dce573c5162a5e",
+    "refs/pr/3": "335c36763cdff91546faae2af7943f5afec9b812"
+   },
+   "snapshots": {
+    "335c36763cdff91546faae2af7943f5afec9b812": {
+     "files": [
+      "model.safetensors"
+     ],
+     "date": "2026-07-23"
+    },
+    "f1adb8a661ee962db8a5975647dce573c5162a5e": {
+     "files": [
+      "config.json",
+      "pytorch_model.bin",
+      "special_tokens_map.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.txt"
+     ],
+     "date": "2026-07-23"
+    }
+   }
+  },
+  {
+   "repo": "Genereux-akotenou/BacteriaTIS-DNABERT-K6-89M",
+   "present": true,
+   "refs": {
+    "main": "1e14ff0800221782996d24cf08d136f376821541",
+    "refs/pr/2": "88565ecab042c148912ad646ee9d438ed8e2ccd6"
+   },
+   "snapshots": {
+    "1e14ff0800221782996d24cf08d136f376821541": {
+     "files": [
+      "config.json",
+      "pytorch_model.bin"
+     ],
+     "date": "2026-07-23"
+    },
+    "88565ecab042c148912ad646ee9d438ed8e2ccd6": {
+     "files": [
+      "model.safetensors"
+     ],
+     "date": "2026-07-23"
+    }
+   }
+  }
+ ]
+}

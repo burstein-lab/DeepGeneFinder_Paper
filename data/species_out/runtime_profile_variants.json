@@ -1,0 +1,144 @@
+{
+ "description": "Stage profile of the released model and the speed variants of Table 3 on the CAMI II MEGAHIT assembly: each\nmodel's one-time start-up (left out of DGF's Table 3 times, its range in the Table 3 caption; code/cami/dgf_startup.py)\nand its scoring share (the GPU projection of code/make_gpu_projection.py, not printed in the paper).",
+ "reps": 5,
+ "measured": {
+  "started": "2026-10-29 14:35:12",
+  "finished": "2026-10-29 14:36:18"
+ },
+ "power": [
+  [
+   "performance",
+   "150.00 W"
+  ],
+  [
+   "performance",
+   "150.03 W"
+  ],
+  [
+   "performance",
+   "152.82 W"
+  ],
+  [
+   "performance",
+   "153.35 W"
+  ],
+  [
+   "performance",
+   "157.82 W"
+  ],
+  [
+   "performance",
+   "167.09 W"
+  ],
+  [
+   "performance",
+   "172.43 W"
+  ],
+  [
+   "performance",
+   "172.92 W"
+  ],
+  [
+   "performance",
+   "174.24 W"
+  ],
+  [
+   "performance",
+   "175.00 W"
+  ]
+ ],
+ "models": {
+  "cl1": {
+   "label": "released (128; 90/60 bp)",
+   "stem": "lean_cl1_edge",
+   "table3_seconds": 6.07,
+   "wall_ms": 5838.76,
+   "scoring_ms": 5507.77,
+   "scoring_share": 0.9433,
+   "non_scoring_ms": 330.99,
+   "stages_ms": {
+    "startup_process": 1.75,
+    "startup_cuda": 142.48,
+    "startup_engines": 21.41,
+    "startup_warmup": 13.66,
+    "fasta": 0.05,
+    "classify": 0.0,
+    "orf": 101.13,
+    "scoring": 5507.77,
+    "partial": 11.15,
+    "wis": 1.1,
+    "output": 30.52,
+    "teardown": 0.64
+   }
+  },
+  "c048": {
+   "label": "48; 90/60 bp",
+   "stem": "lean_cl1_edge_fast_c048",
+   "table3_seconds": 2.68,
+   "wall_ms": 2652.75,
+   "scoring_ms": 2332.34,
+   "scoring_share": 0.8792,
+   "non_scoring_ms": 320.4,
+   "stages_ms": {
+    "startup_process": 2.81,
+    "startup_cuda": 145.69,
+    "startup_engines": 22.36,
+    "startup_warmup": 4.56,
+    "fasta": 0.04,
+    "classify": 0.0,
+    "orf": 105.88,
+    "scoring": 2332.34,
+    "partial": 9.94,
+    "wis": 1.02,
+    "output": 29.68,
+    "teardown": 1.13
+   }
+  },
+  "c016w24": {
+   "label": "16; 24/16 bp",
+   "stem": "lean_cl1_edge_fast_c016w24",
+   "table3_seconds": 1.08,
+   "wall_ms": 1074.64,
+   "scoring_ms": 753.04,
+   "scoring_share": 0.7007,
+   "non_scoring_ms": 321.6,
+   "stages_ms": {
+    "startup_process": 2.72,
+    "startup_cuda": 145.19,
+    "startup_engines": 16.83,
+    "startup_warmup": 5.8,
+    "fasta": 0.03,
+    "classify": 0.0,
+    "orf": 102.22,
+    "scoring": 753.04,
+    "partial": 11.14,
+    "wis": 1.22,
+    "output": 29.37,
+    "teardown": 0.82
+   }
+  },
+  "c004w16": {
+   "label": "4; 16/8 bp",
+   "stem": "lean_cl1_edge_fast_c004w16",
+   "table3_seconds": 0.5,
+   "wall_ms": 502.78,
+   "scoring_ms": 194.49,
+   "scoring_share": 0.3868,
+   "non_scoring_ms": 308.29,
+   "stages_ms": {
+    "startup_process": 2.72,
+    "startup_cuda": 146.86,
+    "startup_engines": 1.67,
+    "startup_warmup": 4.84,
+    "fasta": 0.03,
+    "classify": 0.0,
+    "orf": 110.4,
+    "scoring": 194.49,
+    "partial": 15.02,
+    "wis": 1.53,
+    "output": 22.38,
+    "teardown": 1.15
+   }
+  }
+ }
+}
