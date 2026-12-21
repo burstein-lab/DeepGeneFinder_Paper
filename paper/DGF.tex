@@ -95,7 +95,7 @@ fragments at the cost of genome specificity. Deep-learning-based gene callers su
 and GeneLM\citep{akotenou2025genelm} learn sequence representations across genomes, but their low throughput makes
 them impractical for large datasets. Moreover, no single caller performs best across organisms\citep{dimonaco2022notool}.
 
-Identifying a coding region does not determine its translation start, because several in-frame start codons can share one stop codon,
+Detecting the start codons of genes is non-trivial, since several in-frame start codons can share one stop codon,
 creating alternative ORFs with different protein N termini. Choosing the correct start therefore requires
 distinguishing between closely related, overlapping candidates. Moreover, many sets of candidates sharing a stop codon
 contain no gene, so the caller must also determine whether any candidate is coding. Gene prediction must resolve
@@ -131,17 +131,18 @@ upstream sequence. To avoid recomputing it, the upstream encoder generates a sin
 per contig strand, from which every candidate reads its upstream features
 (\hyperref[fig:method]{Fig.~\ref*{fig:method}}).
 
+\enlargethispage{2\baselineskip}%
 DGF scores each candidate ORF with two convolutional encoders, which model the upstream region (\ckptUpBp\,bp before
 the start codon) and the start region (the first \ckptStartBp\,bp of the ORF), combined with ORF length and
-codon-position GC content into a single coding score
+the GC content at each of the three codon positions into a single coding score
 (\hyperref[fig:method]{Fig.~\ref*{fig:method}a}; \hyperref[meth:arch]{Methods}). We further developed three faster variants with narrower
 encoders (widths of 48, 16 and 4, compared with \ckptTowerDim\ in the default model); the latter two also use shorter upstream and start-region
 windows (24/16 and 16/8\,bp).
 
 To assess the contribution of each sequence region, we compared models using all 15 possible combinations of four
 sequence windows: upstream, start region, 3$'$ end and downstream. All were trained under a common budget and evaluated
-across development genomes
-(\hyperref[edfig:ablation]{Extended Data Fig.~\ref*{edfig:ablation}a}). Models with both upstream and start-region windows achieved the highest exact-match F$_1$
+across 40 development genomes
+(Supplementary Data~1, ablation\_screen; \hyperref[edfig:ablation]{Extended Data Fig.~\ref*{edfig:ablation}a}). Models with both upstream and start-region windows achieved the highest exact-match F$_1$
 (\gridBothLo--\gridBothHi). The best model without a start-region window reached F$_1$ of \gridUpOnlyHi, and the best without an
 upstream window \gridStartOnlyHi. Adding 3$'$-end and downstream windows did not improve F$_1$,
 supporting the two-window design. We tuned the window lengths to improve F$_1$ while keeping them short to reduce
@@ -152,7 +153,7 @@ After scoring, DGF turns candidate scores into gene calls in three steps (\hyper
 scheduling, allowing overlaps of up to \wisBudget\,bp, and (iii) it reports a gene only if its score exceeds a
 threshold set separately for each ORF-length range. Separate thresholds are needed because the score that best
 separates genes from other candidates differs between short and long ORFs. They were tuned to maximize exact-match
-F$_1$ on 32 training and validation genomes. On \decDevN\ development genomes, which were not used for training
+F$_1$ on 32 training and validation genomes. On \decDevN\ development genomes (Supplementary Data~1), which were not used for training
 or tuning and served to compare design choices, the default model reached F$_1$ of \decDevPre\ with a single score threshold, \decDevWis\ after
 overlap resolution and \decDevPost\ with length-specific thresholds. On contigs of 100\,kbp and larger, a rescoring step adds the
 coding potential of the ORF interior, measured by in-frame hexamer frequencies, which improved performance for short
@@ -252,7 +253,7 @@ Precision--recall curves for the whole-genome, \emph{E.~coli} and CAMI~II benchm
 \subsection*{Learned translation-initiation signals}
 
 % Control directions checked in make_numbers_article.py.
-We examined the sequence signals underlying model predictions in the \decDevN\ development genomes by masking
+We examined the sequence signals underlying model predictions in the \decDevN\ development genomes (Supplementary Data~1) by masking
 individual bases around \occlDevN\ annotated starts and measuring the change in coding score (\hyperref[fig:mechanism]{Fig.~\ref*{fig:mechanism}a}). Masking revealed sensitivity at the start
 codon and in the upstream Shine--Dalgarno region\citep{shine1974dalgarno}, which accounted for \occlDevShare\% of the
 summed positive mean upstream masking effect. To assess motif identity and spacing, we inserted AGGAGG and two controls,
@@ -530,7 +531,7 @@ The authors declare no competing interests.
 % (labels stay >= 5 pt), tops aligned.
 \makebox[\textwidth][s]{\raisebox{-\height}{\includegraphics{figures/ablation_ed_ab.pdf}}\hfill
 \raisebox{-\height}{\includegraphics{figures/ablation_ed.pdf}}}
-\caption{\textbf{Design ablations evaluated by micro-F$_1$ against RefSeq.} \textbf{a},~All 15 combinations of the four encoder windows, trained with common settings and evaluated on 40 development genomes. \textbf{b},~F$_1$ gain from coding-potential rescoring on the \gN\ genus-disjoint genomes, by ORF length, by encoder width and window lengths.}
+\caption{\textbf{Design ablations evaluated by micro-F$_1$ against RefSeq.} \textbf{a},~All 15 combinations of the four encoder windows, trained with common settings and evaluated on 40 development genomes (Supplementary Data~1, ablation\_screen). \textbf{b},~F$_1$ gain from coding-potential rescoring on the \gN\ genus-disjoint genomes, by ORF length, by encoder width and window lengths.}
 \label{edfig:ablation}
 \end{figure}
 
