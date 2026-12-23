@@ -134,10 +134,18 @@ for the machine's directories. The two scripts that replay recorded commands (`m
 `run_runtime_profile_variants.py`) map them to the local machine first (`code/producers/dgf_engines.py`, `local_cmd`:
 repository paths, this GPU's engines, `--meta` -> `--no-gbm`).
 
-**C++ engine.** The DGF measurements score through the C++/TensorRT engine: build `gene_finder_cpp` as the code
-repository's `wiki/Cpp-Engine.md` describes (CUDA, TensorRT), then deploy each model for the local GPU with
-`python -m gene_finder deploy --ckpt <stem>.pt` (from `$DGF_REPO`; one engine per model under
-`outputs/rt_engines/<gpu>/<stem>/`). `dgf_infer` also needs `$DGF_LD_LIBRARY_PATH` (TensorRT libraries).
+**C++ engine.** The DGF measurements score through the C++/TensorRT engine. Install it from pip with the code
+repository in a GPU environment of its own (the build's `constraints.txt` pins a CPU PyTorch):
+`pip install -e "$DGF_REPO[cuda13]"` (NVIDIA driver 580 or newer; `[cuda12]` for driver 525 or newer, as the code
+repository's `wiki/Installation.md` describes), then point the producers at its binary, with `DGF_LD_LIBRARY_PATH`
+left unset (the package brings TensorRT):
+```bash
+export DGF_INFER=$(python -c "from gene_finder.utils.default_paths import default_dgf_infer; print(default_dgf_infer())")
+```
+Or build `gene_finder_cpp` from source as the code repository's `wiki/Cpp-Engine.md` describes (CUDA, TensorRT); that
+`dgf_infer` also needs `$DGF_LD_LIBRARY_PATH` (TensorRT libraries). Either way, deploy each model for the local GPU
+with `python -m gene_finder deploy --ckpt <stem>.pt` (from `$DGF_REPO`; one engine per model under
+`outputs/rt_engines/<gpu>/<stem>/`).
 
 **DGF model set and backend.** Every DGF producer takes its models from `code/dgf_models.py`: role `cl1` is the
 released model `lean_cl1_edge`, `c048` .. `c004w16` the six speed presets `lean_cl1_edge_fast_*` (the paper shows
@@ -227,10 +235,10 @@ panel taxonomy `manifests/archaea_one_per_genus_175.csv`, and write `numbers_arc
 `code/archaea/run_f1.py` (GPU), which scores the deployed `lean_cl1_edge` engine with the `benchmark-genome
 --cpp-sidecar --rerank` protocol against the NCBI (PGAP) annotations: `run_f1.py archaea175` (175 complete RefSeq
 archaeal genomes, one per genus, NCBI Datasets, 28 October 2026, as `<name>.fasta` / `.gff` in
-`$DGF_ARCHAEA_GENOMES`, default `data/archaea/genomes`). It needs `dgf_infer`, a deployed engine and
-`$DGF_LD_LIBRARY_PATH`; after such a run, `--rescore` re-scores its saved predictions on the CPU. The genomes as
-used are in the data archive (`data/archaea/genomes/`, DATA.md); they were downloaded with the NCBI `datasets`
-command-line tool from the accessions in the manifest.
+`$DGF_ARCHAEA_GENOMES`, default `data/archaea/genomes`). It needs `dgf_infer` (`$DGF_INFER`) and a deployed
+engine (C++ engine paragraph above); after such a run, `--rescore` re-scores its saved predictions on the CPU. The
+genomes as used are in the data archive (`data/archaea/genomes/`, DATA.md); they were downloaded with the NCBI
+`datasets` command-line tool from the accessions in the manifest.
 
 **Window grid** (Extended Data Fig. 1a). `code/ablation_studies/` holds the equal-budget screen of all 15 encoder-window
 combinations (`window_grid/run_grid.py`, cache from `window_grid/cache.py`); `code/ablation_studies/README.md` maps it
