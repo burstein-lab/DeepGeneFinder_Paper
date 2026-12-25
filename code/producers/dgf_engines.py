@@ -37,7 +37,7 @@ def sidecar(variant: str) -> str:
     side = json.load(open(src))
     if side.get("export_config", {}).get("precision") != "fp16":
         raise SystemExit(f"{src}: precision {side.get('export_config', {}).get('precision')!r}, expected fp16")
-    problem = dgf_models.sidecar_reranker_problem(side)
+    problem = dgf_models.sidecar_reranker_problem(side, src)
     if problem:  # else dgf_infer warns, disables the re-ranker and the run times the wrong configuration
         raise SystemExit(f"{src}: {problem}")
     return src
@@ -46,14 +46,16 @@ def sidecar(variant: str) -> str:
 def local_cmd(cmd: str) -> list[str]:
     """A recorded dgf_infer command line as an argument list for this machine.
 
-    Maps $DGF_REPO / $PAPER_REPO to the two repositories, the engine directory to this GPU's and the pre-release flag
-    --meta to --no-gbm. The models must be deployed for this GPU first."""
+    Maps $DGF_REPO / $PAPER_REPO to the two repositories, dgf_infer to $DGF_INFER when set, the engine directory to
+    this GPU's and the pre-release flag --meta to --no-gbm. The models must be deployed for this GPU first."""
     from gene_finder.inference.deploy import gpu_info
 
     key = gpu_info(0)["key"]
     out = []
     for a in shlex.split(cmd):
         a = os.path.expandvars(a.replace("$PAPER_REPO", paths.PAPER_ROOT).replace("$DGF_REPO", REPO))
+        if not out and os.path.basename(a) == "dgf_infer":
+            a = os.environ.get("DGF_INFER") or a
         a = re.sub(r"(/outputs/rt_engines/)[^/]+/", lambda m: m.group(1) + key + "/", a)
         if a.endswith(".singlepass.json") and not os.path.exists(a):
             raise FileNotFoundError(f"{a} missing: deploy the model for this GPU "

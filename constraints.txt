@@ -1,5 +1,5 @@
 # Versions the committed outputs were built with (Python 3.12). Install with
-#   pip install -e "$DGF_REPO[analysis]" -c constraints.txt --extra-index-url https://download.pytorch.org/whl/cpu
+#   pip install -e "$DGF_REPO[analysis]" openpyxl -c constraints.txt --extra-index-url https://download.pytorch.org/whl/cpu
 # so that verify_build.sh can match the figure PNGs byte for byte (REPRODUCE.md, "Setup").
 archspec==0.2.5
 biopython==1.87

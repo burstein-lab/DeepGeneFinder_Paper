@@ -22,16 +22,14 @@ manifests/  genome accessions and panel definitions
    enough) and set `DGF_VENV` to that interpreter:
    ```bash
    export DGF_REPO=/path/to/DeepGeneFinder
-   python3.12 -m venv env && env/bin/pip install -e "$DGF_REPO[analysis]" -c constraints.txt \
+   python3.12 -m venv env && env/bin/pip install -e "$DGF_REPO[analysis]" openpyxl -c constraints.txt \
        --extra-index-url https://download.pytorch.org/whl/cpu
    export DGF_VENV=$PWD/env/bin/python
    ```
-   The `analysis` extra adds matplotlib (figures) and openpyxl (Source Data, Supplementary Data 1); NumPy, pandas
-   and SciPy come with the package itself. `constraints.txt` pins the versions the committed outputs were built with
-   (Python 3.12), so that the figure PNGs verify byte for byte. Its NumPy and SciPy versions have no wheels for
-   Python 3.13 or newer, hence `python3.12`. `pip install` needs `git` and a C/C++ compiler (for example
-   `sudo apt install git build-essential`): the code repository's `bioenc` dependency is installed from a pinned git
-   commit and builds a C++ extension. Re-running measurements needs more (below).
+   The `analysis` extra adds matplotlib (figures), openpyxl writes the Source Data and Supplementary Data 1, and
+   NumPy, pandas and SciPy come with the package itself. `constraints.txt` pins the versions the committed outputs
+   were built with (Python 3.12), so that the figure PNGs verify byte for byte. Its NumPy and SciPy versions have no
+   wheels for Python 3.13 or newer, hence `python3.12`. Re-running measurements needs more (below).
 2. **Data archive.** Download `paper_data.zip` from the Zenodo record (https://doi.org/10.5281/zenodo.25100477) and
    unzip it at the root of this repository (`unzip paper_data.zip`). Its members are `data/...`, so the files land
    at the paths DATA.md lists. `models.zip` from the same record is needed only to re-run measurements and for one
@@ -116,7 +114,7 @@ documentation-sourced constants, each with its source. Stage = `build.sh`'s.
 | `figures/runtime_ed_mh` (Extended Data Fig. 4) | `code/figures/fig_runtime_ed.py --megahit-only` | `data/species_out/runtime_profile.json` (stage 2: `code/producers/run_runtime_profile.py`), `scoring_split.json` (`code/producers/run_scoring_split.py`) | 5 |
 | `figures/pr_ed` (Extended Data Fig. 5) | `code/figures/fig_pr_ed.py` | `data/pr_ed/pr_ed.json` | 5 |
 | `figures/cami_length_ed` (Extended Data Fig. 3) | `code/figures/fig_cami_length_ed.py` | `data/cami/cami_p012.json` | 5 |
-| Supplementary Table 2 (translation-table selection) | written by hand in `DGF_Supplementary.tex` | the classifier of the code repository (`gene_finder/codon_table/`, `wiki/Genetic-Code-Detection.md`) | -- |
+| Supplementary Table 2 (translation-table selection) | written by hand in `DGF_Supplementary.tex` | the classifier of the code repository (`gene_finder/codon_table/`) | -- |
 | Supplementary Table 3 (software and data versions) | written by hand in `DGF_Supplementary.tex`; its release dates and revisions are `\dv*` macros of `numbers_article_gen.tex` | `data/aux/data_versions.json` | 4 |
 | Source Data (`paper/source_data_short/`) | `code/make_source_data_short.py` (its builders are in `make_source_data.py`) | the same JSONs + the figures' drawn-value JSONs | 6 |
 | Supplementary Data 1 (`data/supp/`) | `code/make_genome_sets.py` | `$DGF_REPO/scripts/data/genome_sets/{train_684,eval_98}.tsv`, `manifests/*.csv` | 6 |
@@ -134,10 +132,19 @@ for the machine's directories. The two scripts that replay recorded commands (`m
 `run_runtime_profile_variants.py`) map them to the local machine first (`code/producers/dgf_engines.py`, `local_cmd`:
 repository paths, this GPU's engines, `--meta` -> `--no-gbm`).
 
-**C++ engine.** The DGF measurements score through the C++/TensorRT engine: build `gene_finder_cpp` as the code
-repository's `wiki/Cpp-Engine.md` describes (CUDA, TensorRT), then deploy each model for the local GPU with
-`python -m gene_finder deploy --ckpt <stem>.pt` (from `$DGF_REPO`; one engine per model under
-`outputs/rt_engines/<gpu>/<stem>/`). `dgf_infer` also needs `$DGF_LD_LIBRARY_PATH` (TensorRT libraries).
+**C++ engine.** The DGF measurements score through the C++/TensorRT engine. Install it from pip with the code
+repository in a GPU environment of its own (the build's `constraints.txt` pins a CPU PyTorch):
+`pip install -e "$DGF_REPO[cuda13]"` (NVIDIA driver 580 or newer; `[cuda12]` for driver 525 or newer, as the code
+repository's `wiki/Installation.md` describes), then point the producers at its binary, with `DGF_LD_LIBRARY_PATH`
+left unset (the package brings TensorRT):
+```bash
+site=$(python -c "import sysconfig; print(sysconfig.get_path('platlib'))")
+export DGF_INFER=$site/deepgenefinder_cpp_cu13.scripts/dgf_infer      # cu12 with [cuda12]
+```
+Or build `gene_finder_cpp` from source as the code repository's `wiki/Cpp-Engine.md` describes (CUDA, TensorRT); that
+`dgf_infer` also needs `$DGF_LD_LIBRARY_PATH` (TensorRT libraries). Either way, deploy each model for the local GPU
+with `python -m gene_finder deploy --ckpt <stem>.pt --out-root "$DGF_REPO/outputs/rt_engines"` (one engine per model
+under `outputs/rt_engines/<gpu>/<stem>/`, where the producers look).
 
 **DGF model set and backend.** Every DGF producer takes its models from `code/dgf_models.py`: role `cl1` is the
 released model `lean_cl1_edge`, `c048` .. `c004w16` the six speed presets `lean_cl1_edge_fast_*` (the paper shows
@@ -227,10 +234,10 @@ panel taxonomy `manifests/archaea_one_per_genus_175.csv`, and write `numbers_arc
 `code/archaea/run_f1.py` (GPU), which scores the deployed `lean_cl1_edge` engine with the `benchmark-genome
 --cpp-sidecar --rerank` protocol against the NCBI (PGAP) annotations: `run_f1.py archaea175` (175 complete RefSeq
 archaeal genomes, one per genus, NCBI Datasets, 28 October 2026, as `<name>.fasta` / `.gff` in
-`$DGF_ARCHAEA_GENOMES`, default `data/archaea/genomes`). It needs `dgf_infer`, a deployed engine and
-`$DGF_LD_LIBRARY_PATH`; after such a run, `--rescore` re-scores its saved predictions on the CPU. The genomes as
-used are in the data archive (`data/archaea/genomes/`, DATA.md); they were downloaded with the NCBI `datasets`
-command-line tool from the accessions in the manifest.
+`$DGF_ARCHAEA_GENOMES`, default `data/archaea/genomes`). It needs `dgf_infer` (`$DGF_INFER`) and a deployed
+engine (C++ engine paragraph above); after such a run, `--rescore` re-scores its saved predictions on the CPU. The
+genomes as used are in the data archive (`data/archaea/genomes/`, DATA.md); they were downloaded with the NCBI
+`datasets` command-line tool from the accessions in the manifest.
 
 **Window grid** (Extended Data Fig. 1a). `code/ablation_studies/` holds the equal-budget screen of all 15 encoder-window
 combinations (`window_grid/run_grid.py`, cache from `window_grid/cache.py`); `code/ablation_studies/README.md` maps it

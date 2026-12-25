@@ -23,8 +23,8 @@ holds, where to unpack it and what is not distributed.
 companion code repository, https://github.com/burstein-lab/DeepGeneFinder (release tag v0.2.4).
 
 **Citation.** Zorea, A. & Burstein, D. DeepGeneFinder: a fast, accurate gene caller for prokaryotes and
-metagenomes (manuscript in preparation). Data and model files: Zorea, A. & Burstein, D. DeepGeneFinder 0.2.4: data
-and model files. Zenodo, https://doi.org/10.5281/zenodo.25100477 (2026).
+metagenomes. bioRxiv (2026), https://doi.org/10.64898/2026.12.12.773494. Data and model files: Zorea, A. &
+Burstein, D. DeepGeneFinder 0.2.4: data and model files. Zenodo, https://doi.org/10.5281/zenodo.25100477 (2026).
 
 **License.** Copyright (C) 2024-2026 Asaf Zorea and David Burstein. The code (`code/`, `build.sh`, `verify_build.sh`) is
 licensed under the GNU General Public License v3.0 or later ([LICENSE](LICENSE)). The manuscript text, figures, tables,
