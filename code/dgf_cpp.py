@@ -58,7 +58,7 @@ def check_engine(key: str) -> dict:
     prec = side.get("export_config", {}).get("precision")
     if prec != "fp16":
         raise SystemExit(f"{sc}: precision {prec!r}, expected fp16 (the paper's engine protocol): redeploy")
-    problem = M.sidecar_reranker_problem(side)
+    problem = M.sidecar_reranker_problem(side, sc)
     if problem:
         raise SystemExit(f"{sc}: {problem}")
     if os.path.basename(side.get("export_config", {}).get("checkpoint", s + ".pt")) != s + ".pt":

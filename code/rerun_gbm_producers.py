@@ -60,7 +60,7 @@ def _available(stage):
         pt, rr = M.ckpt(stem), M.reranker(stem)  # the released model dir
         (ok.__setitem__(k, stem) if (os.path.exists(pt) and os.path.exists(rr)) else missing.append(k))
     if "cl1" in missing:
-        raise SystemExit(f"the default model's checkpoint or .reranker.pkl is absent ({M.describe()})")
+        raise SystemExit(f"the default model's checkpoint or .reranker.bin is absent ({M.describe()})")
     if missing:
         print(f"  [note] speed presets not found: {', '.join(missing)} ({M.describe()}).\n"
               f"  [note] scoring the default model only; the presets' committed rows are kept unchanged. To rerun\n"

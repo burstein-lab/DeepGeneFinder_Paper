@@ -66,7 +66,7 @@ def thresholds(key: str) -> str:
 
 
 def reranker(key: str) -> str:
-    return asset(key, ".reranker.pkl")
+    return asset(key, ".reranker.bin")
 
 
 def gbm_min_len(key: str, backend: str | None = None) -> int:
@@ -79,14 +79,14 @@ def gbm_min_len(key: str, backend: str | None = None) -> int:
     return 100000 if (backend or BACKEND) == "cpp" else 0
 
 
-def sidecar_reranker_problem(side: dict) -> str | None:
-    """Why an engine sidecar's re-ranker cannot be loaded (its path is missing), or None when it can."""
+def sidecar_reranker_problem(side: dict, sidecar: str) -> str | None:
+    """Why an engine sidecar's re-ranker cannot be loaded (its path is missing), or None when it can. A relative path
+    is looked up next to the sidecar, where deploy copies it, as dgf_infer does."""
     rr = side.get("reranker")
     if not rr:
         return "no re-ranker in the sidecar"
-    p = rr if os.path.isabs(rr) else os.path.join(REPO, rr)
-    if not os.path.exists(p):
-        return f"re-ranker {rr} missing (moved model? the sidecar names an absolute path: redeploy or rewrite it)"
+    if not os.path.exists(rr if os.path.isabs(rr) else os.path.join(os.path.dirname(sidecar), rr)):
+        return f"re-ranker {rr} missing (moved model? redeploy or rewrite the sidecar)"
     return None
 
 

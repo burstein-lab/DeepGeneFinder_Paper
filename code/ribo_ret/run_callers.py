@@ -30,7 +30,7 @@ GENELM_DIR = os.environ.get("DGF_GENELM_DIR", os.path.join(os.environ.get("DGF_E
 CKPT = os.path.join(os.environ.get("DGF_MODELS", os.path.join(GENES, "models", "genemodel")), "lean_cl1_edge.pt")
 
 DGF_COMMON = ["--device", "cpu", "--precision", "fp32", "--no-tensor-cores",
-              "--genetic-code", "11", "--out-format", "tsv", "--no-report", "--no-tqdm"]
+              "--genetic-code", "11", "--out-format", "tsv"]
 DGF_ARMS = {"DGF": [], "DGF_network_argmax": ["--no-gbm", "--no-wis", "--threshold", "0"]}
 DGF_VARIANTS = {f"DGF_{v}": os.path.join(os.path.dirname(CKPT), f"lean_cl1_edge_fast_{v}.pt")
                 for v in ("c048", "c016w24", "c004w16")}  # the speed variants of Table 2, run as the 'DGF' arm

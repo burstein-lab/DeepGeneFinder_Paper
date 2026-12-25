@@ -9,7 +9,8 @@ on contigs shorter than MIN_CONTIG (20 kb) are dropped, their reference genes st
                                                #   manifests/archaea_one_per_genus_175.csv -> data/archaea/f1_archaea175.json
     python code/archaea/run_f1.py <eval_dir> <out.json>
 
-Needs the deployed lean_cl1_edge engine (or --sidecar / $DGF_SIDECAR), dgf_infer ($DGF_INFER), $DGF_LD_LIBRARY_PATH.
+Needs the deployed lean_cl1_edge engine (or --sidecar / $DGF_SIDECAR), dgf_infer ($DGF_INFER) and, for a source
+build, $DGF_LD_LIBRARY_PATH.
 Writes <out stem>_pred/<i>.gff and the JSON (exact and stop P/R/F1, per genome); --rescore needs no GPU.
 """
 import argparse
